@@ -23,6 +23,7 @@ import type {
   ViolationRecord,
 } from '../types/curriculum';
 import { playClickSfx, playSuccessSfx, playWarnSfx } from '../utils/sfx';
+import { verifyTeacherOrPrintPassword } from '../utils/accessGate';
 import {
   appendExamLog,
   calculateStars,
@@ -510,8 +511,8 @@ export function SafeExamModal({
   };
 
   const handleTeacherUnlock = (action: 'resume' | 'stop') => {
-    if (teacherPinInput.trim() !== settings.teacherPin) {
-      setPinError('PIN Guru tidak cocok.');
+    if (!verifyTeacherOrPrintPassword(teacherPinInput)) {
+      setPinError('Sandi Guru tidak cocok.');
       return;
     }
     setPinError('');
@@ -732,13 +733,17 @@ export function SafeExamModal({
           {/* Pembahasan lengkap baru dibuka setelah dikumpulkan */}
           <div className="block-panel p-5 sm:p-6 space-y-4">
             <h2 className="font-pixel text-base sm:text-lg text-slate-900 dark:text-white">
-              Pembahasan 20 Soal Pilihan Ganda
+              Ringkasan Jawaban Kamu (20 Soal Pilihan Ganda)
             </h2>
-            <div className="space-y-4">
+            <p className="text-xs sm:text-sm p-3 bg-amber-50 dark:bg-amber-950/35 border-2 border-amber-600/40 text-amber-950 dark:text-amber-200 mb-4">
+              Kunci jawaban dan pembahasan lengkap hanya ditampilkan di halaman{' '}
+              <strong>Mode Guru (/guru)</strong> dengan sandi khusus.
+            </p>
+            <div className="space-y-3">
               {detail.map((item, idx) => (
                 <div
                   key={item.id}
-                  className="p-4 border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 space-y-2 text-sm"
+                  className="p-4 border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 space-y-1.5 text-sm"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <span className="font-bold text-slate-900 dark:text-white">
@@ -763,17 +768,14 @@ export function SafeExamModal({
                       )}
                     </span>
                   </div>
-                  {item.stimulus && (
-                    <p className="text-xs p-2.5 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 italic">
-                      {item.stimulus}
-                    </p>
-                  )}
                   <p className="font-medium text-slate-900 dark:text-slate-100">{item.soal}</p>
-                  <p className="text-xs text-slate-700 dark:text-slate-300">
-                    Kunci benar: <strong>{item.kunci}. {item.pilihan[item.kunci]}</strong>
-                  </p>
-                  <p className="text-xs text-slate-600 dark:text-slate-300 bg-emerald-50/70 dark:bg-emerald-950/30 p-2 border border-emerald-700/25">
-                    <strong>Pembahasan:</strong> {item.pembahasan}
+                  <p className="text-xs text-slate-600 dark:text-slate-300">
+                    Jawaban kamu:{' '}
+                    <strong>
+                      {item.jawabanSiswa
+                        ? `${item.jawabanSiswa}. ${item.pilihan[item.jawabanSiswa]}`
+                        : 'Tidak dijawab'}
+                    </strong>
                   </p>
                 </div>
               ))}
@@ -1052,14 +1054,14 @@ export function SafeExamModal({
                 <div className="p-3.5 block-slot space-y-2">
                   <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900 dark:text-white">
                     <KeyRound className="w-4 h-4" />
-                    Buka Kunci oleh Guru (PIN Default: 1234)
+                    Buka Kunci oleh Guru
                   </div>
                   <div className="flex gap-2">
                     <input
                       type="password"
                       value={teacherPinInput}
                       onChange={(e) => setTeacherPinInput(e.target.value)}
-                      placeholder="Masukkan PIN Guru"
+                      placeholder="Masukkan sandi guru"
                       className="flex-1 px-3 py-2 text-sm border-2 border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
                     />
                     <button

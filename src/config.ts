@@ -7,7 +7,7 @@ export const LOGO_PATH = '/assets/aistudio/logo_maupintar_282e2273.png';
 export const SK_CP_BERLAKU =
   'Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025 (16 Juli 2025, mencabut SK 032/H/KR/2024)';
 
-export const DEFAULT_TEACHER_PIN = '1234';
+export const DEFAULT_TEACHER_PIN = '';
 export const DEFAULT_MAX_VIOLATIONS = 3;
 export const DEFAULT_EXAM_MINUTES = 25;
 

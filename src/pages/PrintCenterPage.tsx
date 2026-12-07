@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { CheckSquare, Download, Printer, Square } from 'lucide-react';
+import { CheckSquare, Download, Lock, Printer, Square } from 'lucide-react';
 import { loadAllAvailableSubBab } from '../data/loader';
 import type { SubBabContent } from '../types/curriculum';
 import { useVoice } from '../utils/voiceContext';
+import { verifyTeacherOrPrintPassword } from '../utils/accessGate';
 import { PrintDocument, type PrintDocType, type PrintOptions } from '../components/PrintDocument';
 
 interface Props {
@@ -14,13 +15,16 @@ export function PrintCenterPage({ onClickSound }: Props) {
   const [params] = useSearchParams();
   const { speakClip, stop } = useVoice();
 
+  const [unlocked, setUnlocked] = useState(false);
+  const [password, setPassword] = useState('');
+  const [authErr, setAuthErr] = useState('');
+
   const [allItems, setAllItems] = useState<SubBabContent[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [selectedKeys, setSelectedKeys] = useState<string[]>([]);
   const [docType, setDocType] = useState<PrintDocType>(
     (params.get('type') as PrintDocType) || 'paket-hafalan'
   );
-  const [includeKeys, setIncludeKeys] = useState(false);
   const [includeRewriteSheet, setIncludeRewriteSheet] = useState(true);
   const [includeCombinedUraian, setIncludeCombinedUraian] = useState(false);
   const [studentName, setStudentName] = useState('');
@@ -30,6 +34,8 @@ export function PrintCenterPage({ onClickSound }: Props) {
   );
 
   useEffect(() => {
+    if (!unlocked) return;
+    setLoading(true);
     speakClip('layarCetak');
     loadAllAvailableSubBab().then((list) => {
       setAllItems(list);
@@ -41,7 +47,49 @@ export function PrintCenterPage({ onClickSound }: Props) {
       }
       setLoading(false);
     });
-  }, [params, speakClip]);
+  }, [unlocked, params, speakClip]);
+
+  const handleUnlock = (e: React.FormEvent) => {
+    e.preventDefault();
+    onClickSound();
+    if (verifyTeacherOrPrintPassword(password)) {
+      setUnlocked(true);
+      setAuthErr('');
+      setPassword('');
+    } else {
+      setAuthErr('Sandi salah. Akses Pusat Cetak ditolak.');
+    }
+  };
+
+  if (!unlocked) {
+    return (
+      <div className="no-print max-w-md mx-auto block-panel p-6 sm:p-8 space-y-4">
+        <div className="flex items-center gap-2.5">
+          <Lock className="w-6 h-6 text-amber-600" />
+          <h1 className="font-pixel text-lg text-slate-900 dark:text-white">
+            Pusat Cetak Terkunci
+          </h1>
+        </div>
+        <p className="text-sm text-slate-600 dark:text-slate-300">
+          Masukkan sandi akses untuk membuka Pusat Cetak A4 &amp; Paket Belajar Hafalan.
+        </p>
+        <form onSubmit={handleUnlock} className="space-y-3">
+          <input
+            type="password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            placeholder="Masukkan sandi akses cetak"
+            autoComplete="current-password"
+            className="w-full px-3 py-2.5 border-2 border-slate-700 dark:border-slate-500 bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
+          />
+          {authErr && <p className="text-xs text-red-600 font-bold">{authErr}</p>}
+          <button type="submit" className="w-full block-btn block-btn-primary text-sm">
+            Buka Pusat Cetak
+          </button>
+        </form>
+      </div>
+    );
+  }
 
   const toggleKey = (key: string) => {
     onClickSound();
@@ -54,7 +102,7 @@ export function PrintCenterPage({ onClickSound }: Props) {
 
   const options: PrintOptions = {
     type: docType,
-    includeKeys,
+    includeKeys: false,
     includeRewriteSheet,
     includeCombinedUraian,
     studentName,
@@ -101,6 +149,17 @@ export function PrintCenterPage({ onClickSound }: Props) {
             >
               <Download className="w-4 h-4" />
               Simpan sebagai PDF
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                onClickSound();
+                setUnlocked(false);
+              }}
+              className="block-btn text-sm"
+            >
+              <Lock className="w-4 h-4" />
+              Kunci
             </button>
           </div>
         </div>
@@ -230,17 +289,6 @@ export function PrintCenterPage({ onClickSound }: Props) {
           </div>
 
           <div className="flex flex-wrap items-center gap-4 text-xs">
-            {docType !== 'materi' && (
-              <label className="flex items-center gap-2 cursor-pointer font-semibold">
-                <input
-                  type="checkbox"
-                  checked={includeKeys}
-                  onChange={(e) => setIncludeKeys(e.target.checked)}
-                  className="w-4 h-4 accent-emerald-600"
-                />
-                Sertakan Kunci Jawaban (halaman terpisah, Guru)
-              </label>
-            )}
             {docType === 'paket-hafalan' && (
               <>
                 <label className="flex items-center gap-2 cursor-pointer font-semibold">
@@ -269,7 +317,8 @@ export function PrintCenterPage({ onClickSound }: Props) {
         <p className="text-[11px] text-slate-500 dark:text-slate-400">
           Tips cetak PDF: Pada dialog cetak browser, pilih ukuran kertas <strong>A4</strong>,
           margin <strong>Default</strong>, dan matikan &quot;Headers and footers&quot; browser agar
-          margin 20/15/20/20 mm tetap rapi.
+          margin 20/15/20/20 mm tetap rapi. Kunci jawaban tidak disertakan di halaman ini dan hanya
+          tersedia di menu <strong>Mode Guru</strong> dengan sandi khusus.
         </p>
       </section>
 

@@ -227,9 +227,8 @@ export function HomePage({ progress, onClickSound }: Props) {
           </p>
           <p className="text-xs text-slate-600 dark:text-slate-400">
             Catatan kejujuran: Modul pendamping siswa khusus Kecamatan Porong belum diunggah,
-            sehingga urutan sementara mengikuti CP/ATP nasional dan buku SIBI. Guru dapat
-            mengakses laporan ujian, ekspor CSV, dan kunci jawaban uraian di menu Mode Guru (PIN
-            bawaan: <span className="font-code font-bold">1234</span>).
+            sehingga urutan sementara mengikuti CP/ATP nasional dan buku SIBI. Akses pusat cetak,
+            laporan ujian, ekspor CSV, dan kunci jawaban dilindungi sandi khusus di menu Mode Guru.
           </p>
           <div className="pt-1">
             <Link to="/guru" onClick={onClickSound} className="block-btn text-xs">

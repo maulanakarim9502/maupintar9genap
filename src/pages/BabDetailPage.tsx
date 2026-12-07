@@ -5,9 +5,9 @@ import {
   BookOpen,
   FileText,
   KeyRound,
+  Lock,
   Printer,
   ShieldCheck,
-  Unlock,
 } from 'lucide-react';
 import kurikulum from '../data/kurikulum.json';
 import { isSubBabAvailable, loadSubBab } from '../data/loader';
@@ -18,6 +18,7 @@ import type {
   SubBabProgress,
 } from '../types/curriculum';
 import { useVoice } from '../utils/voiceContext';
+import { verifyTeacherOrPrintPassword } from '../utils/accessGate';
 import { MateriRenderer } from '../components/MateriRenderer';
 import { PixelStar } from '../components/PixelIcons';
 
@@ -48,10 +49,10 @@ export function BabDetailPage({
   const [content, setContent] = useState<SubBabContent | null>(null);
   const [loading, setLoading] = useState(true);
 
-  // Teacher PIN mode for viewing Uraian answer keys
-  const [teacherUnlocked, setTeacherUnlocked] = useState(false);
-  const [pinInput, setPinInput] = useState('');
-  const [pinErr, setPinErr] = useState('');
+  // Sandi akses untuk Tab Cetak Cepat
+  const [printUnlocked, setPrintUnlocked] = useState(false);
+  const [printPwd, setPrintPwd] = useState('');
+  const [printErr, setPrintErr] = useState('');
 
   const mapel = kurData.mapel.find((m) => m.id === mapelId);
   const bab = mapel?.bab.find((b) => b.id === babId);
@@ -62,9 +63,8 @@ export function BabDetailPage({
     let alive = true;
     setLoading(true);
     setContent(null);
-    setTeacherUnlocked(false);
-    setPinInput('');
-    setPinErr('');
+    setPrintPwd('');
+    setPrintErr('');
 
     if (!isSubBabAvailable(subKey)) {
       setLoading(false);
@@ -93,14 +93,15 @@ export function BabDetailPage({
     if (next === 'cetak') speakClip('layarCetak');
   };
 
-  const handleUnlockTeacher = (e: React.FormEvent) => {
+  const handleUnlockPrint = (e: React.FormEvent) => {
     e.preventDefault();
-    if (pinInput.trim() === settings.teacherPin) {
-      setTeacherUnlocked(true);
-      setPinErr('');
-      setPinInput('');
+    onClickSound();
+    if (verifyTeacherOrPrintPassword(printPwd)) {
+      setPrintUnlocked(true);
+      setPrintErr('');
+      setPrintPwd('');
     } else {
-      setPinErr('PIN Guru salah. (Default: 1234, dapat diubah di Pengaturan/Mode Guru)');
+      setPrintErr('Sandi salah. Akses cetak ditolak.');
     }
   };
 
@@ -258,8 +259,8 @@ export function BabDetailPage({
               <p className="text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed">
                 Sesuai aturan pembelajaran, latihan pilihan ganda selalu berjalan dalam{' '}
                 <strong>Mode Ujian Aman</strong>: layar penuh wajib, soal &amp; pilihan diacak,
-                anti salin/tempel, tahan refresh, deteksi pindah tab, dan kunci jawaban baru dimuat
-                setelah ujian dikumpulkan.
+                anti salin/tempel, tahan refresh, dan deteksi pindah tab. Kunci jawaban serta
+                pembahasan hanya ditampilkan di halaman <strong>Mode Guru</strong>.
               </p>
 
               <div className="grid grid-cols-3 gap-3 text-center font-code text-xs sm:text-sm">
@@ -350,108 +351,116 @@ export function BabDetailPage({
                     <p className="text-[11px] text-slate-500 dark:text-slate-400">
                       Indikator: {u.indikator}
                     </p>
-
-                    {teacherUnlocked && (
-                      <div className="mt-2 p-3 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-700/40 text-xs sm:text-sm space-y-1">
-                        <p className="text-emerald-950 dark:text-emerald-200">
-                          <strong>Kunci Jawaban:</strong> {u.kunci}
-                        </p>
-                        <p className="text-slate-700 dark:text-slate-300">
-                          <strong>Pedoman Penskoran:</strong> {u.pedoman}
-                        </p>
-                      </div>
-                    )}
                   </li>
                 ))}
               </ol>
 
-              {/* Mode Guru PIN Box */}
+              {/* Arahkan guru ke halaman Mode Guru untuk kunci jawaban */}
               <div className="p-4 block-slot flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="flex items-center gap-2 text-sm font-bold">
-                  {teacherUnlocked ? (
-                    <>
-                      <Unlock className="w-4 h-4 text-emerald-600" />
-                      <span>Mode Guru Aktif — Kunci &amp; pedoman skor ditampilkan</span>
-                    </>
-                  ) : (
-                    <>
-                      <KeyRound className="w-4 h-4 text-amber-600" />
-                      <span>Kunci Jawaban &amp; Pedoman Skor (Khusus Guru)</span>
-                    </>
-                  )}
+                <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
+                  <KeyRound className="w-4 h-4 text-amber-600 shrink-0" />
+                  <span>
+                    Kunci jawaban &amp; pedoman penskoran hanya ditampilkan di halaman Mode Guru
+                    dengan sandi khusus.
+                  </span>
                 </div>
-
-                {teacherUnlocked ? (
-                  <button
-                    type="button"
-                    onClick={() => setTeacherUnlocked(false)}
-                    className="block-btn text-xs py-1.5 min-h-[38px]"
-                  >
-                    Sembunyikan Kunci
-                  </button>
-                ) : (
-                  <form onSubmit={handleUnlockTeacher} className="flex items-center gap-2">
-                    <input
-                      type="password"
-                      value={pinInput}
-                      onChange={(e) => setPinInput(e.target.value)}
-                      placeholder="PIN Guru (1234)"
-                      className="px-3 py-1.5 text-sm border-2 border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white w-36"
-                    />
-                    <button type="submit" className="block-btn block-btn-amber text-xs py-1.5 min-h-[38px]">
-                      Buka Kunci
-                    </button>
-                  </form>
-                )}
+                <Link
+                  to="/guru"
+                  onClick={onClickSound}
+                  className="block-btn block-btn-amber text-xs py-1.5 min-h-[38px] shrink-0"
+                >
+                  Buka Mode Guru
+                </Link>
               </div>
-              {pinErr && <p className="text-xs text-red-600 font-bold">{pinErr}</p>}
             </div>
           )}
 
-          {/* TAB 4: CETAK CEPAT */}
+          {/* TAB 4: CETAK CEPAT (TERKUNCI SANDI) */}
           {tab === 'cetak' && (
             <div className="space-y-4">
-              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-                Cetak Cepat A4 (Times New Roman 11 pt)
-              </h2>
-              <p className="text-sm text-slate-600 dark:text-slate-300">
-                Semua dokumen cetak otomatis mematikan tema game (latar putih polos, teks hitam,
-                hemat tinta, ukuran kertas A4 potret).
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <Link
-                  to={`/cetak?key=${encodeURIComponent(subKey)}&type=paket-hafalan`}
-                  onClick={onClickSound}
-                  className="block-btn block-btn-primary text-sm justify-start"
-                >
-                  <Printer className="w-4 h-4" />
-                  Paket Belajar Hafalan (Materi + Uraian)
-                </Link>
-                <Link
-                  to={`/cetak?key=${encodeURIComponent(subKey)}&type=materi`}
-                  onClick={onClickSound}
-                  className="block-btn text-sm justify-start"
-                >
-                  <Printer className="w-4 h-4" />
-                  Materi Lengkap Sub Bab Ini
-                </Link>
-                <Link
-                  to={`/cetak?key=${encodeURIComponent(subKey)}&type=uraian`}
-                  onClick={onClickSound}
-                  className="block-btn text-sm justify-start"
-                >
-                  <Printer className="w-4 h-4" />
-                  10 Soal Uraian + Garis Jawaban
-                </Link>
-                <Link
-                  to={`/cetak?key=${encodeURIComponent(subKey)}&type=pilgan`}
-                  onClick={onClickSound}
-                  className="block-btn text-sm justify-start"
-                >
-                  <Printer className="w-4 h-4" />
-                  20 Soal Pilihan Ganda (A–D)
-                </Link>
-              </div>
+              {!printUnlocked ? (
+                <div className="max-w-md mx-auto block-slot p-5 sm:p-6 space-y-3 text-center">
+                  <Lock className="w-8 h-8 mx-auto text-amber-600" />
+                  <h2 className="font-pixel text-base text-slate-900 dark:text-white">
+                    Menu Cetak Terkunci
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+                    Masukkan sandi akses cetak untuk membuka pilihan dokumen A4 sub bab ini.
+                  </p>
+                  <form onSubmit={handleUnlockPrint} className="space-y-2.5 text-left">
+                    <input
+                      type="password"
+                      value={printPwd}
+                      onChange={(e) => setPrintPwd(e.target.value)}
+                      placeholder="Masukkan sandi akses cetak"
+                      autoComplete="current-password"
+                      className="w-full px-3 py-2 text-sm border-2 border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
+                    />
+                    {printErr && <p className="text-xs text-red-600 font-bold">{printErr}</p>}
+                    <button type="submit" className="w-full block-btn block-btn-primary text-xs sm:text-sm">
+                      Buka Menu Cetak
+                    </button>
+                  </form>
+                </div>
+              ) : (
+                <>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                      Cetak Cepat A4 (Times New Roman 11 pt)
+                    </h2>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        onClickSound();
+                        setPrintUnlocked(false);
+                      }}
+                      className="block-btn text-xs py-1.5 min-h-[36px]"
+                    >
+                      <Lock className="w-3.5 h-3.5" />
+                      Kunci
+                    </button>
+                  </div>
+                  <p className="text-sm text-slate-600 dark:text-slate-300">
+                    Semua dokumen cetak otomatis mematikan tema game (latar putih polos, teks hitam,
+                    hemat tinta, ukuran kertas A4 potret). Kunci jawaban hanya tersedia di halaman
+                    Mode Guru.
+                  </p>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <Link
+                      to={`/cetak?key=${encodeURIComponent(subKey)}&type=paket-hafalan`}
+                      onClick={onClickSound}
+                      className="block-btn block-btn-primary text-sm justify-start"
+                    >
+                      <Printer className="w-4 h-4" />
+                      Paket Belajar Hafalan (Materi + Uraian)
+                    </Link>
+                    <Link
+                      to={`/cetak?key=${encodeURIComponent(subKey)}&type=materi`}
+                      onClick={onClickSound}
+                      className="block-btn text-sm justify-start"
+                    >
+                      <Printer className="w-4 h-4" />
+                      Materi Lengkap Sub Bab Ini
+                    </Link>
+                    <Link
+                      to={`/cetak?key=${encodeURIComponent(subKey)}&type=uraian`}
+                      onClick={onClickSound}
+                      className="block-btn text-sm justify-start"
+                    >
+                      <Printer className="w-4 h-4" />
+                      10 Soal Uraian + Garis Jawaban
+                    </Link>
+                    <Link
+                      to={`/cetak?key=${encodeURIComponent(subKey)}&type=pilgan`}
+                      onClick={onClickSound}
+                      className="block-btn text-sm justify-start"
+                    >
+                      <Printer className="w-4 h-4" />
+                      20 Soal Pilihan Ganda (A–D)
+                    </Link>
+                  </div>
+                </>
+              )}
             </div>
           )}
         </section>

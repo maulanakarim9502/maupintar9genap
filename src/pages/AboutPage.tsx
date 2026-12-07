@@ -111,7 +111,7 @@ export function AboutPage() {
           Mode Ujian Aman dilengkapi pengamanan berlapis: layar penuh wajib, deteksi pindah tab/fokus/split-screen,
           blokir klik kanan/salin/tempel/pintasan keyboard, jebakan tombol Back, sesi tahan refresh
           via <span className="font-code">localStorage</span>, pengacakan soal &amp; pilihan, serta
-          kunci jawaban yang baru dimuat setelah tombol Selesai ditekan.
+          kunci jawaban yang disimpan terpisah dan hanya ditampilkan di halaman Mode Guru dengan sandi khusus.
         </p>
         <p className="text-slate-700 dark:text-slate-200 font-semibold">
           Batas teknis yang jujur disampaikan:
