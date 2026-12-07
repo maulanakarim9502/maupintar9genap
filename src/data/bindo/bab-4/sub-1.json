@@ -1,0 +1,569 @@
+{
+  "key": "bindo/bab-4/sub-1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 4,
+  "babJudul": "Dari Hobi Menjadi Pundi-Pundi",
+  "subBabNo": 1,
+  "subBabJudul": "Memahami Teks Eksplanasi dan Ide Pokok",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Membaca dan Memirsa Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik menganalisis informasi berupa gagasan, pikiran, perasaan, pandangan, atau pesan yang akurat dari teks eksplanasi serta menelaah struktur dan kaidah kebahasaannya."
+  ],
+  "atp": [
+    "Menjelaskan pengertian, tujuan, dan ciri utama teks eksplanasi secara akurat.",
+    "Mengidentifikasi tiga struktur teks eksplanasi (pernyataan umum, deretan penjelas, interpretasi).",
+    "Menemukan ide pokok, konjungsi kausalitas, dan konjungsi kronologis pada teks eksplanasi bertema kewirausahaan lokal."
+  ],
+  "petaBab": [
+    {
+      "subBab": "4.1 Memahami Teks Eksplanasi dan Ide Pokok",
+      "cp": "Menganalisis struktur, ide pokok, dan kaidah bahasa teks eksplanasi.",
+      "tujuan": "Membedakan pernyataan umum, deretan penjelas, dan interpretasi serta menemukan hubungan sebab-akibat."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Teks Eksplanasi",
+      "arti": "Teks yang menjelaskan proses 'mengapa' dan 'bagaimana' suatu peristiwa alam, sosial, budaya, atau ekonomi dapat terjadi.",
+      "contohKalimat": "Teks eksplanasi itu menguraikan bagaimana usaha kerupuk udang rumahan berkembang hingga menembus pasar luar kota."
+    },
+    {
+      "istilah": "Ide Pokok",
+      "arti": "Gagasan utama yang menjadi inti pembahasan dalam sebuah paragraf.",
+      "contohKalimat": "Ide pokok paragraf pertama terletak pada kalimat utama di awal paragraf."
+    },
+    {
+      "istilah": "Konjungsi Kausalitas",
+      "arti": "Kata penghubung yang menyatakan hubungan sebab-akibat, seperti karena, sebab, sehingga, oleh karena itu.",
+      "contohKalimat": "Kemasan kedap udara dipilih sehingga kerupuk tetap renyah lebih lama."
+    },
+    {
+      "istilah": "Konjungsi Kronologis",
+      "arti": "Kata penghubung yang menyatakan urutan waktu atau proses, seperti kemudian, lalu, setelah itu, akhirnya.",
+      "contohKalimat": "Adonan diiris tipis, kemudian dijemur hingga kadar airnya menurun."
+    },
+    {
+      "istilah": "Fakta",
+      "arti": "Informasi atau kenyataan yang benar-benar terjadi dan dapat dibuktikan kebenarannya.",
+      "contohKalimat": "Kabupaten Sidoarjo memiliki kawasan tambak pesisir yang menghasilkan udang dan bandeng."
+    },
+    {
+      "istilah": "Interpretasi",
+      "arti": "Bagian penutup teks eksplanasi yang berisi kesimpulan atau tanggapan singkat penulis atas proses yang dijelaskan.",
+      "contohKalimat": "Pada bagian interpretasi, penulis menyimpulkan bahwa ketekunan mengubah hobi menjadi usaha mandiri."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu melihat hobi sederhana—seperti memasak, menggambar, atau merakit kerajinan—berkembang menjadi usaha keluarga di sekitar Porong?",
+    "Apa bedanya cerita yang menjelaskan 'mengapa hujan turun' atau 'bagaimana usaha UMKM tumbuh' dengan cerita dongeng?",
+    "Bagaimana cara cepat menemukan inti utama dari sebuah paragraf yang panjang saat ujian?"
+  ],
+  "pengertian": {
+    "definisi": "Teks eksplanasi adalah teks nonfiksi yang memaparkan proses terjadinya atau terbentuknya suatu fenomena alam, sosial, budaya, ilmu pengetahuan, maupun ekonomi secara logis berdasarkan hubungan sebab-akibat (mengapa) dan urutan kejadian (bagaimana).",
+    "contoh": [
+      "Di rumah: artikel yang menjelaskan mengapa makanan cepat basi jika disimpan di tempat lembap dan hangat.",
+      "Di sekolah: bacaan di buku pelajaran yang menerangkan bagaimana proses daur ulang kertas bekas menjadi buku catatan baru.",
+      "Di lingkungan Sidoarjo/Porong: teks eksplanasi tentang bagaimana hobi mengolah hasil tambak udang dan petis berkembang menjadi UMKM kerupuk udang khas Sidoarjo yang dikenal luas."
+    ],
+    "penerapan": "Kemampuan membaca teks eksplanasi membantu siswa memahami bacaan ilmiah, berita ekonomi, serta menulis laporan atau proposal wirausaha remaja secara runtut dan berbasis fakta.",
+    "kaitanKonsep": "Teks eksplanasi erat kaitannya dengan teks prosedur (sama-sama membahas urutan), namun eksplanasi menjelaskan sebab-akibat terjadinya fenomena, sedangkan prosedur memandu langkah melakukan suatu pekerjaan."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Teks Bacaan: Dari Dapur Keluarga ke Usaha Kerupuk Udang"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Contoh Teks Eksplanasi Singkat (Konteks Sidoarjo)",
+      "isi": "[Paragraf 1 - Pernyataan Umum] Usaha kerupuk udang di Kabupaten Sidoarjo tumbuh pesat sebagai salah satu produk unggulan masyarakat pesisir. Wilayah delta yang kaya hasil tambak menyediakan bahan baku udang segar secara berkelanjutan. [Paragraf 2 - Deretan Penjelas] Kerenyahan kerupuk udang terjadi karena perpaduan takaran tepung tapioka, udang giling, dan proses pengeringan yang tepat. Adonan mula-mula dikukus hingga matang, kemudian didinginkan, diiris tipis, dan dijemur di bawah sinar matahari. Oleh karena kadar air berkurang drastis, irisan kerupuk dapat mengembang sempurna ketika digoreng dalam minyak panas. Selain itu, penggunaan toples kedap udara membuat produk tahan lebih lama sehingga mudah dipasarkan ke luar daerah. [Paragraf 3 - Interpretasi] Dengan demikian, ketelatenan menjaga mutu bahan, kebersihan dapur, dan inovasi kemasan mampu mengubah keterampilan memasak keluarga menjadi sumber penghasilan yang berkelanjutan."
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "bindo-4-1-img1"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tiga Struktur Utama Teks Eksplanasi"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Struktur Teks Eksplanasi",
+      "kolom": ["Bagian Struktur", "Fungsi Utama", "Ciri Isi"],
+      "baris": [
+        ["1. Pernyataan Umum (Identifikasi Fenomena)", "Memperkenalkan topik/fenomena yang akan dijelaskan.", "Berisi definisi singkat, gambaran umum, dan latar konteks."],
+        ["2. Deretan Penjelas (Penggambaran Rangkaian Kejadian)", "Menguraikan proses sebab-akibat atau urutan waktu secara rinci.", "Memuat fakta, penjelasan ilmiah/logis, konjungsi kausalitas & kronologis."],
+        ["3. Interpretasi (Ulasan / Penutup)", "Menyimpulkan atau memberi intisari akhir (bersifat opsional).", "Menegaskan kembali makna penting fenomena secara objektif."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Kaidah Kebahasaan Teks Eksplanasi"
+    },
+    {
+      "tipe": "daftar",
+      "urut": false,
+      "judul": "Ciri kebahasaan yang paling sering diujikan:",
+      "item": [
+        "Menggunakan konjungsi kausalitas (sebab-akibat): sebab, karena, oleh sebab itu, akibatnya, sehingga.",
+        "Menggunakan konjungsi kronologis (urutan waktu): mula-mula, kemudian, lalu, setelah itu, pada akhirnya.",
+        "Banyak menggunakan kalimat pasif (kata kerja berimbuhan di- atau ter-): adonan dikukus, irisan dijemur, produk dikemas.",
+        "Menggunakan istilah teknis sesuai bidang topik (misalnya: kadar air, UMKM, kemasan kedap udara, penguapan).",
+        "Bersifat informatif dan objektif, berdasarkan fakta, bukan rekaan atau ajakan promosi berlebihan."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Menentukan Ide Pokok Paragraf"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Untuk menemukan ide pokok dengan cepat, bacalah seluruh paragraf lalu temukan kalimat utama yang bersifat paling umum. Kalimat lain yang memberi rincian, angka, atau contoh disebut kalimat penjelas. Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi deduktif (di awal), induktif (di akhir), dan campuran (di awal lalu ditegaskan kembali di akhir)."
+    }
+  ],
+  "hafalkan": [
+    "Teks eksplanasi adalah teks nonfiksi yang menjelaskan mengapa (sebab-akibat) dan bagaimana (proses) suatu fenomena alam, sosial, budaya, atau ekonomi terjadi.",
+    "Tiga struktur teks eksplanasi: (1) Pernyataan Umum, (2) Deretan Penjelas, dan (3) Interpretasi (opsional).",
+    "Konjungsi kausalitas menyatakan sebab-akibat: sebab, karena, sehingga, akibatnya, oleh karena itu.",
+    "Konjungsi kronologis menyatakan urutan waktu: mula-mula, kemudian, lalu, setelah itu, akhirnya.",
+    "Kaidah bahasa lain: banyak memakai kalimat pasif (di-/ter-), istilah teknis bidang topik, serta bahasa baku dan objektif berbasis fakta.",
+    "Perbedaan eksplanasi dan prosedur: eksplanasi menjelaskan proses & sebab-akibat fenomena; prosedur memandu langkah membuat/melakukan sesuatu.",
+    "Jenis paragraf berdasarkan letak kalimat utama: deduktif (awal), induktif (akhir), dan campuran (awal dan akhir)."
+  ],
+  "tahukahKamu": "Kata 'eksplanasi' diserap dari bahasa Inggris 'explanation' yang berarti penjelasan. Dalam Asesmen Akhir Jenjang Bahasa Indonesia, soal teks eksplanasi sangat sering menguji ketepatan menemukan ide pokok, struktur, dan konjungsi sebab-akibat.",
+  "rangkuman": [
+    "Teks eksplanasi menjawab pertanyaan 'mengapa' dan 'bagaimana' berdasarkan fakta dan penalaran logis.",
+    "Strukturnya tersusun atas pernyataan umum, deretan penjelas, dan interpretasi.",
+    "Kaidah bahasanya ditandai oleh konjungsi kausalitas, konjungsi kronologis, kalimat pasif, dan istilah teknis.",
+    "Ide pokok ditemukan pada kalimat utama (deduktif, induktif, atau campuran) dan didukung kalimat penjelas."
+  ],
+  "gambar": [
+    {
+      "id": "bindo-4-1-img1",
+      "file": "/src/assets/images/bindo_umkm_kerupuk_1796637554429.jpg",
+      "caption": "Ilustrasi kegiatan pengemasan kerupuk udang rumahan secara higienis ke dalam toples kedap udara sebagai konteks teks eksplanasi kewirausahaan Sidoarjo.",
+      "alt": "Ilustrasi empat pengrajin fiktif mengemas kerupuk kuning keemasan ke dalam toples kaca bersih di atas meja kayu terang.",
+      "prompt": "Clean semi-realistic educational textbook illustration of a tidy hygienic Indonesian home micro-business workspace packing golden prawn crackers into clear jars, no text.",
+      "model": "gemini-2.5-flash-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 4 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Bahasa Indonesia",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo! Di Bahasa Indonesia Bab 4, kita belajar mengubah hobi menjadi peluang karya lewat teks eksplanasi. Kita akan menyimak contoh usaha kerupuk udang khas Sidoarjo dan memahami struktur sebab-akibatnya.",
+  "pilgan": [
+    {
+      "id": "bindo-4-1-pg-01",
+      "indikator": "Menjelaskan tujuan utama teks eksplanasi.",
+      "soal": "Tujuan utama penulisan teks eksplanasi adalah ....",
+      "pilihan": {
+        "A": "menghibur pembaca dengan kisah tokoh khayalan",
+        "B": "menjelaskan mengapa dan bagaimana suatu fenomena terjadi",
+        "C": "membujuk pembaca agar segera membeli suatu barang",
+        "D": "menggambarkan keindahan warna suatu benda secara puitis"
+      },
+      "kunci": "B",
+      "pembahasan": "Teks eksplanasi memaparkan proses (bagaimana) dan sebab-akibat (mengapa) suatu peristiwa alam, sosial, budaya, atau ekonomi terjadi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-4-1-pg-02",
+      "indikator": "Mengurutkan struktur teks eksplanasi.",
+      "soal": "Urutan struktur teks eksplanasi yang benar adalah ....",
+      "pilihan": {
+        "A": "orientasi – komplikasi – resolusi",
+        "B": "tujuan – alat dan bahan – langkah-langkah",
+        "C": "pernyataan umum – deretan penjelas – interpretasi",
+        "D": "tesis – argumen – penegasan ulang"
+      },
+      "kunci": "C",
+      "pembahasan": "Struktur baku teks eksplanasi terdiri dari pernyataan umum, deretan penjelas, dan interpretasi (penutup opsional).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-4-1-pg-03",
+      "indikator": "Mengidentifikasi konjungsi kausalitas.",
+      "soal": "Kelompok kata berikut yang seluruhnya merupakan konjungsi kausalitas (sebab-akibat) adalah ....",
+      "pilihan": {
+        "A": "karena, sehingga, oleh sebab itu",
+        "B": "kemudian, lalu, setelah itu",
+        "C": "tetapi, melainkan, sedangkan",
+        "D": "dan, serta, atau"
+      },
+      "kunci": "A",
+      "pembahasan": "Konjungsi kausalitas menandai sebab-akibat, seperti karena, sebab, sehingga, akibatnya, dan oleh sebab itu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-4-1-pg-04",
+      "indikator": "Mengidentifikasi letak kalimat utama paragraf deduktif.",
+      "soal": "Paragraf yang kalimat utamanya terletak di awal paragraf disebut paragraf ....",
+      "pilihan": {
+        "A": "induktif",
+        "B": "ineratif",
+        "C": "deskriptif",
+        "D": "deduktif"
+      },
+      "kunci": "D",
+      "pembahasan": "Paragraf deduktif menempatkan kalimat utama di awal, lalu diikuti kalimat-kalimat penjelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-4-1-pg-05",
+      "indikator": "Mengenali sifat dasar informasi teks eksplanasi.",
+      "soal": "Informasi yang disajikan dalam teks eksplanasi harus bersifat ....",
+      "pilihan": {
+        "A": "fiktif dan imajinatif",
+        "B": "faktual dan objektif",
+        "C": "rahasia dan subjektif",
+        "D": "berlebihan dan emosional"
+      },
+      "kunci": "B",
+      "pembahasan": "Sebagai teks nonfiksi ilmiah/informatif, eksplanasi menyajikan fakta secara objektif.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-4-1-pg-06",
+      "indikator": "Mengidentifikasi bagian pernyataan umum.",
+      "soal": "Bagian teks eksplanasi yang memperkenalkan gambaran umum serta definisi singkat fenomena yang dibahas disebut ....",
+      "pilihan": {
+        "A": "pernyataan umum",
+        "B": "deretan penjelas",
+        "C": "koda",
+        "D": "abstrak"
+      },
+      "kunci": "A",
+      "pembahasan": "Pernyataan umum (identifikasi fenomena) berfungsi memperkenalkan topik secara garis besar sebelum masuk ke rincian proses.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-07",
+      "indikator": "Menemukan konjungsi kronologis dalam kalimat.",
+      "soal": "Perhatikan kalimat: 'Adonan kerupuk dikukus hingga matang, kemudian didinginkan sebelum diiris tipis.' Kata 'kemudian' merupakan konjungsi ....",
+      "pilihan": {
+        "A": "pertentangan",
+        "B": "perbandingan",
+        "C": "kausalitas",
+        "D": "kronologis"
+      },
+      "kunci": "D",
+      "pembahasan": "Kata 'kemudian' menunjukkan urutan waktu antara proses mengukus dan mendinginkan, sehingga termasuk konjungsi kronologis.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-08",
+      "indikator": "Mengidentifikasi kalimat pasif.",
+      "soal": "Manakah kalimat berikut yang merupakan kalimat pasif khas teks eksplanasi?",
+      "pilihan": {
+        "A": "Ibu menggoreng kerupuk udang di dapur pagi ini.",
+        "B": "Pengrajin mencatat jumlah pesanan setiap sore.",
+        "C": "Irisan kerupuk dijemur di bawah sinar matahari hingga kering.",
+        "D": "Kami mengunjungi sentra UMKM di Sidoarjo kemarin."
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat pasif ditandai subjek dikenai pekerjaan dan predikat berimbuhan di- ('dijemur').",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-09",
+      "indikator": "Membedakan teks eksplanasi dan teks prosedur.",
+      "soal": "Perbedaan utama antara teks eksplanasi dan teks prosedur adalah ....",
+      "pilihan": {
+        "A": "eksplanasi berisi puisi, sedangkan prosedur berisi drama",
+        "B": "eksplanasi menjelaskan proses dan sebab-akibat fenomena, sedangkan prosedur memandu langkah melakukan sesuatu",
+        "C": "eksplanasi memakai kalimat perintah, sedangkan prosedur tanpa urutan",
+        "D": "eksplanasi hanya membahas alam, sedangkan prosedur hanya membahas masakan"
+      },
+      "kunci": "B",
+      "pembahasan": "Teks eksplanasi bersifat menjelaskan sebab-akibat fenomena, sedangkan teks prosedur menuntun pembaca melaksanakan langkah-langkah kerja.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-10",
+      "indikator": "Mengidentifikasi kalimat fakta.",
+      "soal": "Kalimat berikut yang merupakan fakta adalah ....",
+      "pilihan": {
+        "A": "Kerupuk udang dari dapur itu terasa paling enak sedunia.",
+        "B": "Sebaiknya semua remaja memilih hobi memasak saja.",
+        "C": "Kemasan berwarna merah muda pasti disukai seluruh pembeli.",
+        "D": "Pengeringan menurunkan kadar air adonan sebelum proses penggorengan."
+      },
+      "kunci": "D",
+      "pembahasan": "Penurunan kadar air akibat pengeringan adalah proses ilmiah yang dapat diamati dan dibuktikan, bukan opini.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-11",
+      "indikator": "Menentukan makna istilah teknis.",
+      "soal": "Dalam kalimat 'Produk disimpan dalam toples kedap udara agar tetap renyah', makna 'kedap udara' adalah ....",
+      "pilihan": {
+        "A": "tidak dapat dimasuki atau ditembus udara dari luar",
+        "B": "memiliki lubang kecil agar angin mudah masuk",
+        "C": "terbuat dari kertas tipis berwarna gelap",
+        "D": "hanya dapat dipakai di dalam lemari pendingin"
+      },
+      "kunci": "A",
+      "pembahasan": "Kedap udara berarti tertutup rapat sehingga udara dan uap air dari luar tidak dapat masuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-12",
+      "indikator": "Mengidentifikasi fungsi bagian interpretasi.",
+      "soal": "Kalimat 'Dengan demikian, ketelatenan menjaga mutu dan kebersihan mampu mengubah hobi memasak menjadi usaha berkelanjutan' tepat diletakkan pada bagian ....",
+      "pilihan": {
+        "A": "judul teks",
+        "B": "pernyataan umum",
+        "C": "interpretasi",
+        "D": "daftar pustaka"
+      },
+      "kunci": "C",
+      "pembahasan": "Penanda 'Dengan demikian' menunjukkan simpulan/ulasan akhir yang merupakan ciri bagian interpretasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-13",
+      "indikator": "Mengenali topik yang cocok untuk teks eksplanasi sosial-ekonomi.",
+      "soal": "Judul berikut yang paling tepat untuk teks eksplanasi bertema sosial-ekonomi adalah ....",
+      "pilihan": {
+        "A": "Kisah Petualangan Kancil di Tepi Sungai",
+        "B": "Mengapa Pemasaran Digital Meningkatkan Penjualan UMKM Lokal?",
+        "C": "Ayo Beli Tas Kulit Diskon Besar Hari Ini!",
+        "D": "Cara Mudah Membuat Teh Hangat Manis"
+      },
+      "kunci": "B",
+      "pembahasan": "Judul dengan pertanyaan 'Mengapa...' tentang fenomena ekonomi UMKM sangat khas teks eksplanasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-14",
+      "indikator": "Melengkapi konjungsi sebab-akibat yang tepat.",
+      "soal": "Hujan turun deras selama tiga hari berturut-turut, .... proses penjemuran kerupuk secara alami memerlukan waktu lebih lama.",
+      "pilihan": {
+        "A": "sehingga",
+        "B": "padahal",
+        "C": "melainkan",
+        "D": "walaupun"
+      },
+      "kunci": "A",
+      "pembahasan": "Hujan deras adalah sebab dan penjemuran lebih lama adalah akibat; konjungsi yang tepat adalah 'sehingga'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-4-1-pg-15",
+      "indikator": "Menentukan ide pokok paragraf berbasis stimulus (HOTS).",
+      "stimulus": "Banyak pelajar SMP di Sidoarjo mulai menyalurkan hobi menggambar menjadi desain stiker dan tote bag. Awalnya karya mereka hanya dibagikan kepada teman sekelas. Karena responsnya positif, mereka belajar menghitung modal cetak dan menawarkan pesanan terbatas saat bazar sekolah.",
+      "soal": "Ide pokok paragraf tersebut adalah ....",
+      "pilihan": {
+        "A": "harga tote bag di bazar sekolah sangat mahal",
+        "B": "teman sekelas wajib membeli karya seni pelajar",
+        "C": "semua siswa SMP harus memiliki mesin cetak sendiri",
+        "D": "perkembangan hobi menggambar pelajar menjadi peluang karya bernilai jual"
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat pertama menjadi inti paragraf (deduktif) yang menjelaskan penyaluran hobi menggambar menjadi karya produk.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-4-1-pg-16",
+      "indikator": "Menganalisis hubungan sebab-akibat (HOTS).",
+      "stimulus": "Pengurangan kadar air saat penjemuran sangat menentukan mutu kerupuk. Jika irisan kerupuk masih lembap ketika digoreng, bagian dalamnya sulit mengembang dan teksturnya menjadi keras. Selain itu, produk lembap lebih cepat ditumbuhi jamur saat disimpan.",
+      "soal": "Berdasarkan teks di atas, dua akibat yang muncul apabila proses pengeringan kurang sempurna adalah ....",
+      "pilihan": {
+        "A": "warna menjadi terlalu cerah dan rasa terlalu asin",
+        "B": "kerupuk lebih awet dan sangat renyah",
+        "C": "kerupuk sulit mengembang (keras) serta cepat berjamur",
+        "D": "ukuran irisan bertambah tebal dan minyak menjadi beku"
+      },
+      "kunci": "C",
+      "pembahasan": "Teks menyatakan secara eksplisit bahwa adonan lembap sulit mengembang (keras) dan lebih cepat berjamur.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-4-1-pg-17",
+      "indikator": "Mengevaluasi keefektifan kalimat baku (HOTS).",
+      "soal": "Perbaikan kalimat tidak efektif 'Karena akibat hujan deras sehingga membuat pasar menjadi sepi' agar baku adalah ....",
+      "pilihan": {
+        "A": "Akibat hujan deras, pasar menjadi sepi.",
+        "B": "Karena hujan deras, maka sehingga pasar sepi.",
+        "C": "Disebabkan karena hujan deras membuat pasar sepi sekali.",
+        "D": "Sebab akibat hujan deras sehingga pasar sepi."
+      },
+      "kunci": "A",
+      "pembahasan": "Penggunaan 'karena', 'akibat', dan 'sehingga' bersamaan bersifat mubazir (pleonasme). Cukup satu penanda sebab-akibat.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-4-1-pg-18",
+      "indikator": "Menentukan jenis paragraf campuran/induktif (HOTS).",
+      "stimulus": "Pencatatan modal memudahkan pemilik usaha mengetahui biaya bahan baku. Pencatatan pemasukan juga membantu memantau keuntungan setiap pekan. Selain itu, catatan rapi mencegah tercampurnya uang usaha dengan uang saku pribadi. Oleh karena itu, pembukuan sederhana sangat penting bagi wirausaha pemula.",
+      "soal": "Berdasarkan letak kalimat utamanya, paragraf tersebut termasuk jenis ....",
+      "pilihan": {
+        "A": "deduktif",
+        "B": "induktif",
+        "C": "naratif",
+        "D": "dialog"
+      },
+      "kunci": "B",
+      "pembahasan": "Rincian manfaat disampaikan lebih dulu, lalu disimpulkan pada kalimat terakhir dengan penanda 'Oleh karena itu' (induktif).",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-4-1-pg-19",
+      "indikator": "Mengurutkan kalimat acak menjadi deretan penjelas (HOTS).",
+      "stimulus": "(1) Irisan kerupuk dijemur hingga kadar airnya berkurang. (2) Adonan udang dan tapioka mula-mula dikukus sampai matang. (3) Setelah dingin, adonan padat diiris tipis secara merata. (4) Akhirnya, kerupuk kering siap digoreng dan dikemas rapat.",
+      "soal": "Urutan kalimat yang tepat agar membentuk paragraf eksplanasi kronologis adalah ....",
+      "pilihan": {
+        "A": "(1) – (2) – (3) – (4)",
+        "B": "(2) – (1) – (3) – (4)",
+        "C": "(2) – (3) – (1) – (4)",
+        "D": "(3) – (2) – (1) – (4)"
+      },
+      "kunci": "C",
+      "pembahasan": "Urutan proses logis: dikukus (2) → didinginkan & diiris (3) → dijemur (1) → digoreng & dikemas (4).",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-4-1-pg-20",
+      "indikator": "Menilai ketepatan kalimat opini vs fakta dalam teks eksplanasi (HOTS).",
+      "soal": "Seorang siswa menulis teks eksplanasi tentang banjir rob di pesisir. Kalimat mana yang SEBAIKNYA diperbaiki karena mengandung opini tanpa bukti?",
+      "pilihan": {
+        "A": "Banjir rob terjadi ketika permukaan air laut pasang melebihi ketinggian daratan pesisir.",
+        "B": "Penanaman mangrove membantu meredam energi gelombang air laut.",
+        "C": "Menurut data BMKG, pasang maksimum dipengaruhi gaya tarik bulan dan matahari.",
+        "D": "Semua warga pesisir pasti tidak peduli sama sekali terhadap lingkungan sekitar."
+      },
+      "kunci": "D",
+      "pembahasan": "Pernyataan 'semua warga pasti tidak peduli sama sekali' adalah generalisasi/opini subjektif tanpa bukti dan tidak sesuai prinsip objektif teks eksplanasi.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-4-1-ur-01",
+      "indikator": "Menuliskan kembali pengertian teks eksplanasi dan 3 contohnya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian teks eksplanasi dan berikan 3 contoh topiknya (di rumah, sekolah, atau lingkungan Sidoarjo)!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "Teks eksplanasi adalah teks nonfiksi yang menjelaskan mengapa (sebab-akibat) dan bagaimana (proses) suatu fenomena alam, sosial, budaya, atau ekonomi terjadi. Contoh: (1) mengapa makanan cepat basi di tempat lembap, (2) bagaimana daur ulang kertas di sekolah, (3) bagaimana usaha kerupuk udang/petis Sidoarjo berkembang.",
+      "pedoman": "Pengertian tepat = 6 poin; 3 contoh relevan = 6 poin (2 poin/contoh)."
+    },
+    {
+      "id": "bindo-4-1-ur-02",
+      "indikator": "Menuliskan kembali 3 struktur teks eksplanasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 bagian struktur teks eksplanasi beserta fungsi masing-masing!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "1) Pernyataan Umum: memperkenalkan fenomena/topik secara umum. 2) Deretan Penjelas: menguraikan proses sebab-akibat atau urutan kejadian secara rinci berbasis fakta. 3) Interpretasi: menyimpulkan atau memberi ulasan singkat penutup (opsional).",
+      "pedoman": "Setiap struktur (nama + fungsi tepat) = 4 poin (3 × 4 = 12 poin)."
+    },
+    {
+      "id": "bindo-4-1-ur-03",
+      "indikator": "Menyebutkan contoh konjungsi kausalitas dan kronologis.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali masing-masing 3 contoh konjungsi kausalitas dan 3 contoh konjungsi kronologis!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Kausalitas: karena, sebab, sehingga, akibatnya, oleh karena itu. Kronologis: mula-mula, kemudian, lalu, setelah itu, akhirnya.",
+      "pedoman": "3 konjungsi kausalitas benar = 4,5 poin (bulat 5); 3 kronologis benar = 4 poin (total 9)."
+    },
+    {
+      "id": "bindo-4-1-ur-04",
+      "indikator": "Menuliskan kembali perbedaan teks eksplanasi dan prosedur.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan utama antara teks eksplanasi dan teks prosedur!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Teks eksplanasi menjelaskan proses dan sebab-akibat terjadinya suatu fenomena secara informatif, sedangkan teks prosedur memandu langkah-langkah praktis agar pembaca dapat membuat atau melakukan sesuatu.",
+      "pedoman": "Penjelasan eksplanasi = 4 poin; penjelasan prosedur = 4 poin."
+    },
+    {
+      "id": "bindo-4-1-ur-05",
+      "indikator": "Menuliskan kembali 3 jenis paragraf berdasar letak kalimat utama.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 jenis paragraf berdasarkan letak kalimat utamanya (deduktif, induktif, campuran)!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Deduktif: kalimat utama di awal paragraf. Induktif: kalimat utama di akhir paragraf. Campuran: kalimat utama di awal lalu ditegaskan kembali di akhir paragraf.",
+      "pedoman": "Setiap jenis dijelaskan benar = 3 poin (3 × 3 = 9 poin)."
+    },
+    {
+      "id": "bindo-4-1-ur-06",
+      "indikator": "Menuliskan kembali 4 kaidah kebahasaan teks eksplanasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali minimal 4 kaidah kebahasaan yang umum ditemukan pada teks eksplanasi!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "1) Konjungsi kausalitas; 2) Konjungsi kronologis; 3) Kalimat pasif (imbuhan di-/ter-); 4) Istilah teknis sesuai topik; 5) Bahasa baku, informatif, dan objektif berbasis fakta.",
+      "pedoman": "4 kaidah tepat = 10 poin (2,5 poin/butir, dibulatkan ke bilangan bulat)."
+    },
+    {
+      "id": "bindo-4-1-ur-07",
+      "indikator": "Membuat kalimat dengan konjungsi kausalitas dan kalimat pasif.",
+      "tipeTulisKembali": false,
+      "soal": "Buatlah 2 kalimat efektif bertema usaha rumahan: (a) satu kalimat memakai konjungsi 'sehingga', dan (b) satu kalimat pasif berimbuhan 'di-'!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: (a) Kerupuk disimpan dalam toples kedap udara sehingga kerenyahannya bertahan lebih lama. (b) Adonan udang dikukus selama satu jam sebelum didinginkan.",
+      "pedoman": "Masing-masing kalimat efektif, ejaan benar, dan sesuai syarat = 5 poin."
+    },
+    {
+      "id": "bindo-4-1-ur-08",
+      "indikator": "Memperbaiki kalimat tidak efektif.",
+      "tipeTulisKembali": false,
+      "soal": "Perbaikilah kalimat tidak efektif berikut agar menjadi baku: 'Sebab karena kurang kering sehingga membuat kerupuk menjadi cepat berjamur.'",
+      "skor": 10,
+      "jumlahGaris": 2,
+      "kunci": "Karena kurang kering, kerupuk cepat berjamur. (Atau: Pengeringan yang kurang sempurna membuat kerupuk cepat berjamur.)",
+      "pedoman": "Menghilangkan pleonasme 'sebab/karena/sehingga' dan ejaan tepat = 10 poin."
+    },
+    {
+      "id": "bindo-4-1-ur-09",
+      "indikator": "Menemukan ide pokok dari teks bacaan.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan 3 langkah mudah yang kamu lakukan untuk menemukan ide pokok dalam sebuah paragraf panjang!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Membaca seluruh paragraf dengan saksama; 2) Menentukan kalimat utama (pernyataan paling umum, biasanya di awal atau akhir); 3) Menyaring inti kalimat utama tanpa memasukkan rincian/contoh penjelas.",
+      "pedoman": "3 langkah runtut & tepat = 10 poin."
+    },
+    {
+      "id": "bindo-4-1-ur-10",
+      "indikator": "Menulis paragraf eksplanasi singkat.",
+      "tipeTulisKembali": false,
+      "soal": "Tulislah 1 paragraf eksplanasi singkat (3–4 kalimat) yang menjelaskan mengapa mencatat pemasukan dan pengeluaran penting bagi usaha kecil!",
+      "skor": 10,
+      "jumlahGaris": 5,
+      "kunci": "Contoh: Pencatatan keuangan sederhana sangat penting bagi usaha kecil agar kondisi modal selalu terpantau. Ketika pemasukan dan pengeluaran dicatat setiap hari, pemilik usaha dapat mengetahui keuntungan bersih secara akurat. Selain itu, uang usaha tidak tercampur dengan kebutuhan pribadi sehingga usaha lebih mudah berkembang.",
+      "pedoman": "3–4 kalimat padu = 4 poin; ada hubungan sebab-akibat jelas = 3 poin; bahasa baku & EYD = 3 poin."
+    }
+  ]
+}

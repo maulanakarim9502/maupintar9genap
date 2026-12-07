@@ -1,0 +1,585 @@
+{
+  "key": "pancasila/bab-4/sub-1",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Menjaga Tradisi, Kearifan Lokal, dan Budaya dalam Masyarakat Global",
+  "subBabNo": 1,
+  "subBabJudul": "Menjaga Tradisi, Kearifan Lokal, dan Budaya dalam Bhinneka Tunggal Ika",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Bhinneka Tunggal Ika Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mengidentifikasi keberagaman suku, agama, ras, dan antargolongan dalam bingkai Bhinneka Tunggal Ika serta berperan aktif melestarikan tradisi, kearifan lokal, dan budaya."
+  ],
+  "atp": [
+    "Membedakan pengertian tradisi, kearifan lokal, dan budaya secara jelas.",
+    "Mengidentifikasi contoh tradisi dan kearifan lokal Indonesia serta Kabupaten Sidoarjo/Porong.",
+    "Merancang sikap dan tindakan nyata pelajar dalam melestarikan budaya bangsa secara inklusif."
+  ],
+  "petaBab": [
+    {
+      "subBab": "4.1 Menjaga Tradisi, Kearifan Lokal, dan Budaya dalam Bhinneka Tunggal Ika",
+      "cp": "Memahami keberagaman budaya dan nilai kearifan lokal Indonesia.",
+      "tujuan": "Membedakan tradisi, kearifan lokal, dan budaya serta memberi contoh pelestarian."
+    },
+    {
+      "subBab": "4.2 Merawat Budaya Nasional di Tengah Arus Globalisasi",
+      "cp": "Menjaga kebinekaan dan jati diri bangsa dalam masyarakat global.",
+      "tujuan": "Menganalisis tantangan globalisasi terhadap budaya lokal dan strategi penyaringannya."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tradisi",
+      "arti": "Kebiasaan atau adat yang diwariskan secara turun-temurun dari satu generasi ke generasi berikutnya.",
+      "contohKalimat": "Tradisi kerja bakti membersihkan lingkungan desa masih kuat dijaga warga Porong."
+    },
+    {
+      "istilah": "Kearifan Lokal",
+      "arti": "Pandangan hidup, pengetahuan, dan praktik bijak masyarakat setempat untuk menjawab kebutuhan serta menjaga keselarasan alam dan sosial.",
+      "contohKalimat": "Unggah-ungguh dalam berbahasa Jawa merupakan kearifan lokal yang menumbuhkan rasa hormat."
+    },
+    {
+      "istilah": "Budaya",
+      "arti": "Keseluruhan hasil cipta, rasa, dan karsa manusia yang dipelajari dan dimiliki bersama oleh masyarakat.",
+      "contohKalimat": "Batik Jetis Sidoarjo merupakan salah satu kekayaan budaya yang patut dibanggakan."
+    },
+    {
+      "istilah": "Bhinneka Tunggal Ika",
+      "arti": "Semboyan negara Indonesia yang berarti berbeda-beda tetapi tetap satu jua.",
+      "contohKalimat": "Semangat Bhinneka Tunggal Ika membuat siswa dari berbagai daerah dapat belajar rukun di satu kelas."
+    },
+    {
+      "istilah": "Akulturasi",
+      "arti": "Perpaduan dua budaya atau lebih yang menghasilkan bentuk baru tanpa menghilangkan ciri asli budaya lama.",
+      "contohKalimat": "Arsitektur beberapa masjid tua di Nusantara menunjukkan akulturasi budaya lokal dan Islam."
+    },
+    {
+      "istilah": "Etnosentrisme",
+      "arti": "Sikap menganggap budaya atau suku sendiri paling unggul dan merendahkan budaya lain.",
+      "contohKalimat": "Etnosentrisme harus dihindari karena dapat memicu perpecahan di tengah masyarakat majemuk."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu berkunjung ke Candi Pari di Kecamatan Porong atau melihat kerajinan tas kulit di Tanggulangin? Nilai apa yang dapat kita pelajari dari warisan tersebut?",
+    "Apakah tradisi daerah akan hilang jika generasi muda lebih sering menonton konten luar negeri di media sosial?",
+    "Bagaimana cara kita bangga pada budaya daerah sendiri tanpa merendahkan budaya daerah lain?"
+  ],
+  "pengertian": {
+    "definisi": "Tradisi adalah kebiasaan yang diwariskan turun-temurun; kearifan lokal adalah nilai dan pengetahuan bijak masyarakat setempat dalam menata kehidupan; sedangkan budaya adalah keseluruhan hasil cipta, rasa, dan karsa manusia (bahasa, seni, teknologi, norma) yang berkembang bersama masyarakat.",
+    "contoh": [
+      "Di rumah: membiasakan sopan santun (unggah-ungguh) saat berbicara dengan orang tua, saling berkunjung saat hari raya, dan makan bersama keluarga.",
+      "Di sekolah: memakai batik pada hari tertentu, bergotong royong membersihkan kelas, dan menampilkan seni daerah saat pentas sekolah.",
+      "Di lingkungan Sidoarjo/Porong: merawat situs cagar budaya Candi Pari dan Candi Sumur di Porong, melestarikan Batik Jetis, seni tradisional Jawa Timur (seperti ludruk dan tari remo), serta mendukung kerajinan lokal Tanggulangin."
+    ],
+    "penerapan": "Pelajar dapat melestarikan kearifan lokal dengan mempelajari bahasa daerah, membuat konten digital positif tentang kuliner/sejarah lokal, mengunjungi museum atau situs budaya dengan tertib, dan menghargai teman yang berbeda latar belakang.",
+    "kaitanKonsep": "Pelestarian budaya lokal berlandaskan Pasal 32 ayat (1) dan (2) UUD NRI Tahun 1945 serta sila ketiga Pancasila (Persatuan Indonesia) dalam bingkai Bhinneka Tunggal Ika."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Perbedaan Tradisi, Kearifan Lokal, dan Budaya"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Dalam kehidupan sehari-hari, kata tradisi, kearifan lokal, dan budaya sering dipakai bersamaan. Ketiganya memang saling berkaitan erat, tetapi memiliki cakupan makna yang berbeda. Memahami perbedaannya membantu kita mengenali nilai luhur yang patut dipertahankan di tengah perubahan zaman."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Tradisi, Kearifan Lokal, dan Budaya",
+      "kolom": ["Konsep", "Cakupan Utama", "Ciri Khas", "Contoh"],
+      "baris": [
+        ["Tradisi", "Kebiasaan adat yang diulang turun-temurun.", "Dilaksanakan lintas generasi, mempererat ikatan sosial.", "Halalbihalal, kenduri, kerja bakti bersih desa."],
+        ["Kearifan Lokal", "Nilai bijak & pengetahuan adaptif masyarakat setempat.", "Menjaga harmoni sosial dan kelestarian alam.", "Subak (Bali), sasi (Maluku), unggah-ungguh Jawa, gotong royong."],
+        ["Budaya", "Seluruh hasil cipta, rasa, dan karsa manusia.", "Sangat luas: mencakup bahasa, seni, mata pencaharian, ilmu, dan norma.", "Batik Jetis Sidoarjo, Tari Remo, arsitektur candi, bahasa daerah."]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "pancasila-4-1-img1"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Landasan Konstitusional Pelestarian Budaya"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Negara Republik Indonesia secara resmi melindungi kekayaan budaya dan bahasa daerah melalui Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Pasal 32 ayat (1) menyatakan bahwa negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya. Sementara itu, Pasal 32 ayat (2) menegaskan bahwa negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Jejak Warisan Budaya di Porong & Sidoarjo",
+      "isi": "Di Kecamatan Porong terdapat Candi Pari dan Candi Sumur, peninggalan bata merah masa Kerajaan Majapahit abad ke-14 (berangka tahun 1293 Saka / 1371 M menurut catatan cagar budaya resmi). Pelajar yang berkunjung wajib menjaga kebersihan, tidak mencoret-coret bangunan, dan menghormati aturan pelestarian situs."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Dua Cara Pelestarian Budaya dan Peran Pelajar"
+    },
+    {
+      "tipe": "daftar",
+      "urut": true,
+      "judul": "Strategi Pelestarian Budaya Menurut Para Ahli Kebudayaan:",
+      "item": [
+        "Culture Experience (Pengalaman Budaya): terjun langsung mempelajari dan mempraktikkan budaya, misalnya ikut ekstrakurikuler tari daerah, karawitan, membatik, atau berlatih pidato bahasa Jawa (sesorah).",
+        "Culture Knowledge (Pengetahuan Budaya): mendokumentasikan dan menyebarluaskan informasi budaya secara akurat, misalnya membuat artikel sekolah, poster informatif, atau video dokumenter singkat tentang sejarah lokal Sidoarjo."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Sikap yang Memperkuat vs Menghambat Kebinekaan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Sikap dalam Masyarakat Majemuk",
+      "kolom": ["Sikap Positif (Memperkuat Persatuan)", "Sikap Negatif (Harus Dihindari)"],
+      "baris": [
+        ["Toleransi: menghormati perbedaan adat, agama, dan bahasa.", "Etnosentrisme: merasa suku/budaya sendiri paling unggul."],
+        ["Inklusif: terbuka berteman dan bekerja sama dengan siapa saja.", "Primordialisme sempit: fanatisme berlebihan yang menolak kelompok lain."],
+        ["Bangga produk & budaya lokal tanpa menolak kemajuan ilmu.", "Stereotip & prasangka: menilai orang secara negatif berdasarkan sukunya."]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tradisi adalah kebiasaan/adat yang diwariskan turun-temurun dari generasi ke generasi.",
+    "Kearifan lokal adalah nilai dan pengetahuan bijak masyarakat setempat untuk menjaga keselarasan sosial dan alam.",
+    "Budaya adalah keseluruhan hasil cipta, rasa, dan karsa manusia yang dimiliki bersama masyarakat.",
+    "Pasal 32 ayat (1) UUD NRI 1945: negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia.",
+    "Pasal 32 ayat (2) UUD NRI 1945: negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+    "Semboyan Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua (tercantum dalam kitab Sutasoma karya Mpu Tantular).",
+    "Dua cara pelestarian budaya: Culture Experience (terjun langsung mempraktikkan) dan Culture Knowledge (mendokumentasikan & menyebarkan informasi).",
+    "Contoh kearifan lokal Nusantara: Subak (Bali), Sasi (Maluku), gotong royong dan unggah-ungguh (Jawa).",
+    "Sikap yang harus dihindari dalam keberagaman: etnosentrisme, primordialisme sempit, dan stereotip/prasangka."
+  ],
+  "tahukahKamu": "Semboyan 'Bhinneka Tunggal Ika' berasal dari Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit abad ke-14. Awalnya kalimat itu mengajarkan kerukunan hidup umat Hindu dan Buddha, lalu diangkat menjadi semboyan pemersatu seluruh bangsa Indonesia.",
+  "rangkuman": [
+    "Tradisi, kearifan lokal, dan budaya saling melengkapi sebagai jati diri bangsa Indonesia.",
+    "Pelestarian kebudayaan nasional dan bahasa daerah dijamin oleh Pasal 32 ayat (1) dan (2) UUD NRI Tahun 1945.",
+    "Pelajar dapat berperan melalui Culture Experience (praktik langsung) dan Culture Knowledge (edukasi & dokumentasi).",
+    "Di tengah keberagaman, kita harus menumbuhkan toleransi dan menghindari etnosentrisme maupun stereotip."
+  ],
+  "gambar": [
+    {
+      "id": "pancasila-4-1-img1",
+      "file": "/src/assets/images/pancasila_kearifan_lokal_1796637553611.jpg",
+      "caption": "Ilustrasi umum pelajar mengamati warisan candi bata merah bergaya Jawa Timur sebagai bagian dari pembelajaran pelestarian budaya lokal (bukan foto detail arsitektur Candi Pari).",
+      "alt": "Ilustrasi siswa SMP Indonesia berpakaian batik mengamati dan mencatat di halaman candi bata merah bergaya Jawa Timur.",
+      "prompt": "Clean semi-realistic educational textbook illustration of a classic East Java red brick ancient temple surrounded by neat green courtyard with Indonesian teenage students observing cultural heritage, no text.",
+      "model": "gemini-2.5-flash-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 4 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Pancasila",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Selamat datang di Pendidikan Pancasila Bab 4! Kita akan mengenal cara menjaga tradisi, kearifan lokal, dan budaya bangsa dalam bingkai Bhinneka Tunggal Ika, dari Candi Pari hingga kerajinan lokal Sidoarjo.",
+  "pilgan": [
+    {
+      "id": "pancasila-4-1-pg-01",
+      "indikator": "Menjelaskan pengertian tradisi.",
+      "soal": "Kebiasaan atau adat yang diwariskan secara turun-temurun dari satu generasi ke generasi berikutnya disebut ....",
+      "pilihan": {
+        "A": "tradisi",
+        "B": "globalisasi",
+        "C": "etnosentrisme",
+        "D": "urbanisasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Tradisi adalah kebiasaan atau adat istiadat yang dilakukan berulang dan diwariskan lintas generasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-02",
+      "indikator": "Menjelaskan pengertian kearifan lokal.",
+      "soal": "Pandangan hidup dan pengetahuan bijak masyarakat setempat untuk menjaga keselarasan sosial serta alam disebut ....",
+      "pilihan": {
+        "A": "modernisasi",
+        "B": "kearifan lokal",
+        "C": "stereotip sosial",
+        "D": "konsumerisme"
+      },
+      "kunci": "B",
+      "pembahasan": "Kearifan lokal berisi nilai dan praktik bijak setempat yang membantu masyarakat hidup selaras dengan sesama dan lingkungan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-03",
+      "indikator": "Mengidentifikasi pasal UUD 1945 tentang bahasa daerah.",
+      "soal": "Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional diatur dalam UUD NRI Tahun 1945 ....",
+      "pilihan": {
+        "A": "Pasal 27 ayat (1)",
+        "B": "Pasal 29 ayat (1)",
+        "C": "Pasal 32 ayat (2)",
+        "D": "Pasal 34 ayat (1)"
+      },
+      "kunci": "C",
+      "pembahasan": "Pasal 32 ayat (2) UUD NRI Tahun 1945 secara tegas melindungi dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-04",
+      "indikator": "Menyebutkan asal kitab semboyan Bhinneka Tunggal Ika.",
+      "soal": "Semboyan 'Bhinneka Tunggal Ika' terdapat dalam kitab Sutasoma yang ditulis oleh ....",
+      "pilihan": {
+        "A": "Mpu Prapanca",
+        "B": "Mpu Gandring",
+        "C": "Mpu Sedah",
+        "D": "Mpu Tantular"
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat Bhinneka Tunggal Ika berasal dari Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-05",
+      "indikator": "Mengidentifikasi warisan budaya di Kecamatan Porong.",
+      "soal": "Situs cagar budaya candi bata merah peninggalan masa Majapahit yang terletak di Kecamatan Porong, Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "Candi Pari",
+        "B": "Candi Borobudur",
+        "C": "Candi Prambanan",
+        "D": "Candi Muaro Jambi"
+      },
+      "kunci": "A",
+      "pembahasan": "Candi Pari (dan Candi Sumur di dekatnya) merupakan peninggalan bata merah masa Majapahit yang berada di Kecamatan Porong, Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-06",
+      "indikator": "Mengidentifikasi arti sikap etnosentrisme.",
+      "soal": "Sikap menganggap suku dan budaya sendiri paling tinggi serta merendahkan budaya lain disebut ....",
+      "pilihan": {
+        "A": "akulturasi",
+        "B": "etnosentrisme",
+        "C": "toleransi",
+        "D": "nasionalisme"
+      },
+      "kunci": "B",
+      "pembahasan": "Etnosentrisme adalah penilaian berlebihan terhadap budaya sendiri sehingga meremehkan budaya kelompok lain.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-07",
+      "indikator": "Membedakan Culture Experience dan Culture Knowledge.",
+      "soal": "Siswa kelas IX mengikuti ekstrakurikuler Tari Remo dan latihan membatik motif khas Sidoarjo. Bentuk pelestarian ini termasuk ....",
+      "pilihan": {
+        "A": "culture shock",
+        "B": "culture knowledge",
+        "C": "culture experience",
+        "D": "westernisasi"
+      },
+      "kunci": "C",
+      "pembahasan": "Culture experience adalah pelestarian budaya dengan cara terjun langsung mempelajari dan mempraktikkannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-08",
+      "indikator": "Menentukan contoh Culture Knowledge.",
+      "soal": "Kegiatan berikut yang merupakan contoh pelestarian budaya melalui metode culture knowledge adalah ....",
+      "pilihan": {
+        "A": "mengikuti lomba menari tradisional di alun-alun",
+        "B": "memainkan gamelan pada acara perpisahan kelas",
+        "C": "bermain engklek saat jam istirahat sekolah",
+        "D": "membuat artikel dan video dokumentasi informatif tentang sejarah Batik Jetis"
+      },
+      "kunci": "D",
+      "pembahasan": "Culture knowledge berfokus pada pusat informasi, dokumentasi, dan penyebaran pengetahuan budaya kepada publik.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-09",
+      "indikator": "Mengidentifikasi contoh kearifan lokal Nusantara.",
+      "soal": "Sistem pengairan sawah tradisional di Bali yang mencerminkan kearifan lokal dalam keadilan pembagian air disebut ....",
+      "pilihan": {
+        "A": "Subak",
+        "B": "Sasi",
+        "C": "Sekaten",
+        "D": "Ngaben"
+      },
+      "kunci": "A",
+      "pembahasan": "Subak adalah organisasi dan sistem irigasi tradisional masyarakat Bali yang mengedepankan kebersamaan dan kelestarian alam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-10",
+      "indikator": "Menjelaskan makna akulturasi budaya.",
+      "soal": "Perpaduan dua unsur budaya yang menghasilkan bentuk budaya baru tanpa menghilangkan ciri khas budaya asli disebut ....",
+      "pilihan": {
+        "A": "isolasi budaya",
+        "B": "akulturasi",
+        "C": "konflik sosial",
+        "D": "primordialisme"
+      },
+      "kunci": "B",
+      "pembahasan": "Akulturasi memadukan unsur budaya pendatang dan lokal sementara kepribadian budaya asli tetap tampak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-11",
+      "indikator": "Menghubungkan pelestarian budaya dengan sila Pancasila.",
+      "soal": "Menjaga persatuan dengan menghargai keberagaman adat istiadat daerah merupakan pengamalan utama Pancasila sila ....",
+      "pilihan": {
+        "A": "pertama",
+        "B": "kedua",
+        "C": "ketiga",
+        "D": "kelima"
+      },
+      "kunci": "C",
+      "pembahasan": "Sila ketiga (Persatuan Indonesia) menjadi landasan merawat keberagaman budaya agar tetap bersatu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-12",
+      "indikator": "Menentukan isi Pasal 32 ayat (1) UUD NRI 1945.",
+      "soal": "Menurut Pasal 32 ayat (1) UUD NRI Tahun 1945, kebudayaan nasional Indonesia dimajukan di tengah peradaban dunia dengan cara ....",
+      "pilihan": {
+        "A": "menyeragamkan seluruh adat istiadat menjadi satu budaya saja",
+        "B": "melarang seluruh bentuk pertukaran ilmu dengan negara lain",
+        "C": "menghapus bahasa daerah di sekolah menengah",
+        "D": "menjamin kebebasan masyarakat memelihara dan mengembangkan nilai-nilai budayanya"
+      },
+      "kunci": "D",
+      "pembahasan": "Pasal 32 ayat (1) menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-13",
+      "indikator": "Menyebutkan contoh kearifan lokal Maluku.",
+      "soal": "Tradisi larangan sementara memanen hasil laut atau kebun tertentu di Maluku agar alam sempat pulih disebut ....",
+      "pilihan": {
+        "A": "Sasi",
+        "B": "Subak",
+        "C": "Karapan",
+        "D": "Lompat Batu"
+      },
+      "kunci": "A",
+      "pembahasan": "Sasi di Maluku adalah kearifan lokal pengaturan panen sementara untuk menjaga keberlanjutan sumber daya alam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-14",
+      "indikator": "Menerapkan etika berkunjung ke cagar budaya.",
+      "soal": "Saat melakukan studi wisata ke Candi Pari di Porong, sikap pelajar yang paling bertanggung jawab adalah ....",
+      "pilihan": {
+        "A": "memanjat dinding bata tua untuk berfoto unik",
+        "B": "mengikuti aturan petugas, tidak mencoret bangunan, dan membuang sampah pada tempatnya",
+        "C": "mengambil pecahan bata kuno sebagai kenang-kenangan",
+        "D": "memutar musik keras di dalam area situs sejarah"
+      },
+      "kunci": "B",
+      "pembahasan": "Situs cagar budaya sangat rentan rusak; pengunjung wajib mematuhi aturan, menjaga kebersihan, dan tidak merusak struktur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-15",
+      "indikator": "Menganalisis kasus stereotip di kelas (HOTS).",
+      "stimulus": "Di kelas 9C terdapat siswa baru pindahan dari luar Pulau Jawa dengan logat bicara yang berbeda. Beberapa teman sempat menirukan logatnya untuk bercanda sehingga siswa baru itu menjadi pendiam.",
+      "soal": "Tindakan paling tepat yang mencerminkan Bhinneka Tunggal Ika adalah ....",
+      "pilihan": {
+        "A": "ikut tertawa karena menganggap hal itu hanya candaan biasa",
+        "B": "meminta siswa baru tidak berbicara selama di kelas",
+        "C": "menegur teman dengan santun, mengajak menghormati keberagaman logat, dan merangkul siswa baru dalam kelompok belajar",
+        "D": "memindahkan siswa baru ke kelas lain agar tidak berbeda"
+      },
+      "kunci": "C",
+      "pembahasan": "Menghormati logat dan asal daerah teman serta merangkulnya adalah wujud nyata sikap inklusif dan toleran.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-16",
+      "indikator": "Mengevaluasi strategi pelestarian budaya di era digital (HOTS).",
+      "stimulus": "Pengrajin Batik Jetis Sidoarjo ingin agar motif tradisionalnya lebih diminati kalangan remaja usia SMP dan SMA.",
+      "soal": "Inovasi yang paling efektif tanpa menghilangkan jati diri budaya lokal adalah ....",
+      "pilihan": {
+        "A": "mengganti seluruh motif tradisional dengan logo asing",
+        "B": "menjual batik hanya di satu toko tanpa promosi digital",
+        "C": "melarang remaja memakai pakaian selain batik setiap hari",
+        "D": "memadukan motif asli dengan desain busana kasual modern serta mempromosikan kisah filosofinya di media sosial"
+      },
+      "kunci": "D",
+      "pembahasan": "Adaptasi desain yang tetap mempertahankan motif dan filosofi asli membuat budaya lokal relevan bagi generasi muda.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-17",
+      "indikator": "Menilai dampak etnosentrisme bagi NKRI (HOTS).",
+      "soal": "Mengapa sikap etnosentrisme dan primordialisme sempit berbahaya bagi bangsa Indonesia yang majemuk?",
+      "pilihan": {
+        "A": "Memicu prasangka, merusak kerja sama antarwarga, dan berpotensi menimbulkan konflik sosial",
+        "B": "Membuat setiap daerah lebih kreatif dalam bidang kesenian",
+        "C": "Meningkatkan minat wisatawan mancanegara datang ke Indonesia",
+        "D": "Mempercepat penguasaan bahasa daerah oleh seluruh penduduk"
+      },
+      "kunci": "A",
+      "pembahasan": "Merasa paling unggul dan menutup diri dari kelompok lain menumbuhkan prasangka yang melemahkan persatuan nasional.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-18",
+      "indikator": "Menganalisis nilai unggah-ungguh dalam komunikasi (HOTS).",
+      "soal": "Sebagian remaja mulai berbicara kasar di kolom komentar media sosial. Bagaimana kearifan lokal unggah-ungguh Bahasa Jawa dapat menjadi solusi?",
+      "pilihan": {
+        "A": "Dengan melarang semua remaja menggunakan internet",
+        "B": "Dengan membiasakan pemilihan kata yang santun, empati, dan menyesuaikan gaya bicara kepada lawan bicara baik luring maupun daring",
+        "C": "Dengan mewajibkan semua komentar internet ditulis dalam huruf kapital",
+        "D": "Dengan membalas komentar kasar menggunakan kata yang lebih keras"
+      },
+      "kunci": "B",
+      "pembahasan": "Inti unggah-ungguh adalah rasa hormat dan kesantunan dalam bertutur kata yang tetap relevan di ruang digital.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-19",
+      "indikator": "Membedakan cara menyaring budaya asing (HOTS).",
+      "soal": "Sikap yang paling bijak dalam menghadapi masuknya budaya populer asing di era globalisasi adalah ....",
+      "pilihan": {
+        "A": "menerima seluruh gaya hidup asing agar dianggap paling modern",
+        "B": "menolak semua informasi dan teknologi yang berasal dari luar negeri",
+        "C": "selektif: mengambil hal positif seperti disiplin dan iptek, serta menolak hal yang bertentangan dengan nilai Pancasila",
+        "D": "meninggalkan tradisi keluarga karena dianggap sudah kuno"
+      },
+      "kunci": "C",
+      "pembahasan": "Sikap selektif berdasar nilai Pancasila dan budaya bangsa memungkinkan kita maju tanpa kehilangan jati diri.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-20",
+      "indikator": "Merancang kolaborasi lintas budaya di sekolah (HOTS).",
+      "soal": "Dalam festival budaya sekolah bertema Bhinneka Tunggal Ika, panitia terdiri dari siswa berlatar budaya Jawa, Madura, Sunda, dan Batak. Keputusan paling adil adalah ....",
+      "pilihan": {
+        "A": "hanya menampilkan satu budaya yang anggotanya paling banyak",
+        "B": "menghapus seluruh penampilan seni daerah dan menggantinya dengan konser asing",
+        "C": "mengadakan festival terpisah untuk masing-masing suku",
+        "D": "menampilkan ragam kuliner, busana, dan seni semua daerah secara bergantian dan kolaboratif"
+      },
+      "kunci": "D",
+      "pembahasan": "Kolaborasi lintas budaya memberi ruang setara bagi semua latar belakang dan memperkuat rasa persatuan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-4-1-ur-01",
+      "indikator": "Menuliskan kembali perbedaan tradisi, kearifan lokal, dan budaya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian tradisi, kearifan lokal, dan budaya beserta masing-masing 1 contohnya!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "Tradisi: kebiasaan yang diwariskan turun-temurun (contoh: kerja bakti/halalbihalal). Kearifan lokal: nilai & pengetahuan bijak setempat menjaga harmoni sosial dan alam (contoh: Subak/Sasi/unggah-ungguh). Budaya: keseluruhan hasil cipta, rasa, dan karsa manusia (contoh: Batik Jetis Sidoarjo/Tari Remo).",
+      "pedoman": "Setiap konsep (definisi + 1 contoh tepat) = 4 poin (3 × 4 = 12 poin)."
+    },
+    {
+      "id": "pancasila-4-1-ur-02",
+      "indikator": "Menuliskan kembali isi Pasal 32 ayat (1) dan (2) UUD NRI 1945.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali isi pokok Pasal 32 ayat (1) dan ayat (2) UUD NRI Tahun 1945!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Pasal 32 ayat (1): Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya. Pasal 32 ayat (2): Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+      "pedoman": "Ayat (1) tepat = 5 poin; ayat (2) tepat = 5 poin."
+    },
+    {
+      "id": "pancasila-4-1-ur-03",
+      "indikator": "Menuliskan kembali dua cara pelestarian budaya.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan dan jelaskan kembali dua strategi pelestarian budaya (Culture Experience dan Culture Knowledge) disertai masing-masing 1 contoh kegiatan pelajar!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "1) Culture Experience: terjun langsung mempelajari dan mempraktikkan budaya (contoh: ekstrakurikuler tari daerah/membatik). 2) Culture Knowledge: mendokumentasikan dan menyebarkan informasi budaya (contoh: membuat artikel/video sejarah lokal Sidoarjo).",
+      "pedoman": "Masing-masing strategi (definisi 3 poin + contoh 2 poin) = 5 poin."
+    },
+    {
+      "id": "pancasila-4-1-ur-04",
+      "indikator": "Menyebutkan 3 contoh warisan budaya/tradisi di Sidoarjo dan Porong.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali minimal 3 contoh tradisi, warisan budaya, atau karya lokal yang ada di Kabupaten Sidoarjo dan Kecamatan Porong!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Candi Pari dan Candi Sumur di Porong, Batik Jetis Sidoarjo, kerajinan tas/kulit Tanggulangin, Tari Remo / ludruk, serta tradisi kerja bakti dan unggah-ungguh bahasa Jawa.",
+      "pedoman": "Setiap contoh tepat = 3 poin (3 × 3 = 9 poin)."
+    },
+    {
+      "id": "pancasila-4-1-ur-05",
+      "indikator": "Menuliskan kembali arti Bhinneka Tunggal Ika dan sumber kitabnya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali arti semboyan Bhinneka Tunggal Ika, nama kitab asalnya, dan nama pengarangnya!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Arti: berbeda-beda tetapi tetap satu jua. Kitab asal: Kakawin Sutasoma. Pengarang: Mpu Tantular (masa Kerajaan Majapahit).",
+      "pedoman": "Arti = 3 poin; kitab = 3 poin; pengarang = 3 poin."
+    },
+    {
+      "id": "pancasila-4-1-ur-06",
+      "indikator": "Menuliskan kembali 3 sikap negatif yang harus dihindari.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 sikap negatif yang menghambat persatuan dalam keberagaman budaya dan jelaskan salah satunya!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Etnosentrisme, primordialisme sempit, dan stereotip/prasangka. Contoh penjelasan: etnosentrisme adalah sikap menganggap suku/budaya sendiri paling unggul sehingga merendahkan budaya lain.",
+      "pedoman": "Menyebut 3 sikap = 6 poin; menjelaskan 1 sikap dengan tepat = 4 poin."
+    },
+    {
+      "id": "pancasila-4-1-ur-07",
+      "indikator": "Menuliskan kembali 2 contoh kearifan lokal Nusantara selain Jawa.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 2 contoh kearifan lokal di luar Pulau Jawa beserta daerah asal dan manfaatnya!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "1) Subak (Bali): sistem pengairan sawah tradisional untuk keadilan pembagian air dan kebersamaan petani. 2) Sasi (Maluku): larangan sementara memanen hasil laut/kebun agar sumber daya alam sempat pulih.",
+      "pedoman": "Masing-masing contoh (nama, daerah, manfaat) = 5 poin."
+    },
+    {
+      "id": "pancasila-4-1-ur-08",
+      "indikator": "Menjelaskan cara menjaga etika saat berkunjung ke cagar budaya.",
+      "tipeTulisKembali": false,
+      "soal": "Jika sekolahmu mengadakan kunjungan belajar ke Candi Pari di Porong, jelaskan 3 aturan sikap yang wajib dipatuhi siswa!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Tidak memanjat atau mencoret-coret struktur bata candi; 2) Membuang sampah pada tempatnya; 3) Mematuhi arahan petugas dan tidak mengambil benda/pecahan bata dari area situs.",
+      "pedoman": "1 aturan tepat = 3 poin, 3 aturan tepat & relevan = 10 poin."
+    },
+    {
+      "id": "pancasila-4-1-ur-09",
+      "indikator": "Menganalisis sikap selektif terhadap budaya asing.",
+      "tipeTulisKembali": false,
+      "soal": "Bagaimana cara pelajar kelas IX menyikapi tren budaya luar negeri di media sosial agar tetap terbuka pada kemajuan tetapi tidak kehilangan jati diri bangsa?",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Bersikap selektif dengan menyaring budaya asing memakai nilai Pancasila dan norma agama: mengambil sisi positif (seperti disiplin, kreativitas, dan penguasaan teknologi) serta menolak sisi negatif (seperti gaya hidup boros atau tutur kata tidak santun), sambil tetap bangga memakai bahasa dan budaya Indonesia.",
+      "pedoman": "Konsep selektif + contoh positif/negatif yang seimbang = 10 poin."
+    },
+    {
+      "id": "pancasila-4-1-ur-10",
+      "indikator": "Merancang ide proyek promosi budaya lokal.",
+      "tipeTulisKembali": false,
+      "soal": "Rancanglah 1 ide proyek sederhana (poster, video pendek, atau mading kelas) untuk mengenalkan budaya atau produk lokal Sidoarjo kepada teman sebaya!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Jawaban bervariasi namun memuat: topik lokal (mis. Batik Jetis/Candi Pari/kerajinan Tanggulangin), media yang dipakai (video 1 menit/mading/infografis), informasi utama (sejarah singkat & nilai kearifan lokal), serta ajakan melestarikan.",
+      "pedoman": "Topik jelas = 2 poin; media = 2 poin; isi akurat = 3 poin; ajakan positif = 3 poin."
+    }
+  ]
+}

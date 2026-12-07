@@ -1,0 +1,857 @@
+{
+  "jenjang": "SMP/MTs Kelas IX",
+  "fase": "Fase D",
+  "semester": "Genap",
+  "konteksLokal": "Kabupaten Sidoarjo, Kecamatan Porong",
+  "skCp": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025 (16 Juli 2025, mencabut SK 032/H/KR/2024)",
+  "tanggalPemetaan": "2026-12-07",
+  "modulPorongStatus": "Belum tersedia (belum diunggah oleh pengguna). Urutan bab sementara mengikuti buku siswa SIBI Kemendikbudristek Kelas IX dan CP/ATP nasional.",
+  "mapel": [
+    {
+      "id": "pai",
+      "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+      "namaPendek": "PAI",
+      "warna": "#15803d",
+      "ikon": "pai",
+      "agamaDefault": "Islam",
+      "agamaSiap": ["Kristen", "Katolik", "Hindu", "Buddha", "Konghucu"],
+      "bukuUtama": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
+        "penulis": "Iis Suryatini & Hasyim Asy'ari",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Paruh kedua buku (Bab 6–10) lazim diajarkan pada semester genap kelas IX.",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-6",
+          "no": 6,
+          "judul": "Menjadi Khalifatullah fil Ard Penebar Kasih Sayang",
+          "ikon": "leaf",
+          "halamanBuku": "Bab 6 (verifikasi nomor halaman pada edisi cetak sekolah)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Menjaga Alam dan Lingkungan sebagai Khalifatullah fil Ard",
+              "halamanBuku": "Bagian awal Bab 6 (perlu cek nomor halaman cetak)",
+              "cp": "Elemen Al-Qur'an dan Hadis Fase D: memahami ayat Al-Qur'an tentang pelestarian alam serta hukum bacaan mad.",
+              "atp": "Menjelaskan makna khalifatullah fil ard, mengidentifikasi dalil pelestarian alam, dan menerapkan perilaku ramah lingkungan.",
+              "tersedia": true,
+              "verifikasi": true,
+              "modulPorong": "belum tersedia"
+            },
+            {
+              "id": "sub-2",
+              "no": 2,
+              "judul": "Hukum Bacaan Mad dalam Ayat Pelestarian Alam",
+              "halamanBuku": "Bagian lanjutan Bab 6 (perlu cek nomor halaman cetak)",
+              "cp": "Elemen Al-Qur'an dan Hadis Fase D: membaca Al-Qur'an sesuai kaidah tajwid.",
+              "atp": "Membedakan jenis bacaan mad tabi'i dan mad far'i pada QS. al-Baqarah/2: 30 dan QS. al-Qasas/28: 77.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-7",
+          "no": 7,
+          "judul": "Meraih Ketenangan Jiwa dengan Meyakini Qada dan Qadar",
+          "ikon": "heart",
+          "halamanBuku": "Bab 7 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Pengertian Qada, Qadar, Takdir Mubram dan Mu'allaq",
+              "halamanBuku": "Bagian awal Bab 7",
+              "cp": "Elemen Akidah Fase D: mendalami enam rukun iman termasuk iman kepada qada dan qadar.",
+              "atp": "Menjelaskan perbedaan takdir mubram dan mu'allaq serta hubungan ikhtiar, doa, dan tawakal.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-8",
+          "no": 8,
+          "judul": "Dengan Seni Islami, Kehidupan Semakin Harmoni",
+          "ikon": "palette",
+          "halamanBuku": "Bab 8 (perlu cek nomor halaman cetak)",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Makna dan Adab Ekspresi Seni Islami",
+              "halamanBuku": "Bagian awal Bab 8",
+              "cp": "Elemen Akhlak Fase D: meneladani akhlak mulia dalam kehidupan bermasyarakat.",
+              "atp": "Mengidentifikasi seni yang selaras dengan nilai Islam dan budaya lokal Nusantara.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-9",
+          "no": 9,
+          "judul": "Mengenal Imam Mazhab, Ibadah Semakin Mantap",
+          "ikon": "book",
+          "halamanBuku": "Bab 9 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Empat Imam Mazhab Fikih dan Sikap Toleran",
+              "halamanBuku": "Bagian awal Bab 9",
+              "cp": "Elemen Fikih Fase D: memahami pengertian mazhab dan sikap menghargai perbedaan fikih.",
+              "atp": "Mengenal biografi singkat Imam Hanafi, Maliki, Syafi'i, dan Hanbali serta sikap saling menghormati.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-10",
+          "no": 10,
+          "judul": "Mengapresiasi Peradaban Daulah Syafawi dan India Mughal",
+          "ikon": "landmark",
+          "halamanBuku": "Bab 10 (perlu cek nomor halaman cetak)",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal",
+              "halamanBuku": "Bagian awal Bab 10",
+              "cp": "Elemen Sejarah Peradaban Islam Fase D: menghayati peradaban Islam masa modern/pertengahan.",
+              "atp": "Mendeskripsikan warisan ilmu pengetahuan dan seni pada masa Syafawi dan Mughal.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pancasila",
+      "nama": "Pendidikan Pancasila",
+      "namaPendek": "Pancasila",
+      "warna": "#b91c1c",
+      "ikon": "pancasila",
+      "bukuUtama": {
+        "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas IX",
+        "penulis": "Yusnawan Lubis, dkk.",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2023,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Paruh kedua buku mencakup kearifan lokal, Bhinneka Tunggal Ika, dan keutuhan NKRI.",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-4",
+          "no": 4,
+          "judul": "Menjaga Tradisi, Kearifan Lokal, dan Budaya dalam Masyarakat Global",
+          "ikon": "shield",
+          "halamanBuku": "Bab 4 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Menjaga Tradisi, Kearifan Lokal, dan Budaya dalam Bhinneka Tunggal Ika",
+              "halamanBuku": "Bagian awal Bab 4",
+              "cp": "Elemen Bhinneka Tunggal Ika Fase D: mengidentifikasi keberagaman suku, agama, ras, dan budaya serta berperan menjaga tradisi lokal.",
+              "atp": "Menjelaskan makna tradisi, kearifan lokal, dan budaya serta merancang aksi pelestarian di lingkungan sekitar.",
+              "tersedia": true,
+              "verifikasi": true,
+              "modulPorong": "belum tersedia"
+            },
+            {
+              "id": "sub-2",
+              "no": 2,
+              "judul": "Merawat Budaya Nasional di Tengah Arus Globalisasi",
+              "halamanBuku": "Bagian lanjutan Bab 4",
+              "cp": "Elemen Bhinneka Tunggal Ika Fase D: menjaga kebinekaan dalam masyarakat global.",
+              "atp": "Menganalisis tantangan pelestarian budaya di era digital dan strategi penyaringan budaya asing.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-5",
+          "no": 5,
+          "judul": "Menjaga Keutuhan Wilayah Negara Kesatuan Republik Indonesia",
+          "ikon": "flag",
+          "halamanBuku": "Bab 5 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Komitmen Menjaga Keutuhan dan Kedaulatan NKRI",
+              "halamanBuku": "Bagian awal Bab 5",
+              "cp": "Elemen NKRI Fase D: berpartisipasi aktif menjaga keutuhan wilayah NKRI.",
+              "atp": "Menjelaskan makna kedaulatan rakyat dan upaya bela negara sesuai peran pelajar SMP.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bindo",
+      "nama": "Bahasa Indonesia",
+      "namaPendek": "B. Indonesia",
+      "warna": "#0369a1",
+      "ikon": "bindo",
+      "bukuUtama": {
+        "judul": "Bahasa Indonesia untuk SMP/MTs Kelas IX",
+        "penulis": "Eva Y. Nukman, dkk.",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Bab 4–6 (semester genap): teks eksplanasi kewirausahaan, teks laporan, dan teks argumentasi.",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-4",
+          "no": 4,
+          "judul": "Dari Hobi Menjadi Pundi-Pundi",
+          "ikon": "book",
+          "halamanBuku": "Bab 4 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Memahami Teks Eksplanasi dan Ide Pokok",
+              "halamanBuku": "Bagian awal Bab 4",
+              "cp": "Elemen Membaca & Memirsa Fase D: menganalisis informasi, struktur, dan kaidah kebahasaan teks eksplanasi.",
+              "atp": "Mengidentifikasi struktur teks eksplanasi, hubungan sebab-akibat, serta menilai keakuratan informasi dalam teks kewirausahaan.",
+              "tersedia": true,
+              "verifikasi": true,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-5",
+          "no": 5,
+          "judul": "Menuju Laut (Teks Laporan)",
+          "ikon": "compass",
+          "halamanBuku": "Bab 5 (perlu cek nomor halaman cetak)",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Menelaah dan Menulis Teks Laporan",
+              "halamanBuku": "Bagian awal Bab 5",
+              "cp": "Elemen Menulis Fase D: menyampaikan laporan hasil pengamatan secara objektif dan sistematis.",
+              "atp": "Menyusun laporan pengamatan lingkungan dengan bahasa baku dan data terverifikasi.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-6",
+          "no": 6,
+          "judul": "Merencanakan Masa Depan (Teks Argumentasi)",
+          "ikon": "star",
+          "halamanBuku": "Bab 6 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Menyusun Argumen Logis dan Peta Cita-Cita",
+              "halamanBuku": "Bagian awal Bab 6",
+              "cp": "Elemen Berbicara & Menulis Fase D: menyampaikan gagasan argumentatif disertai bukti.",
+              "atp": "Membedakan fakta dan opini serta menyusun paragraf argumentasi yang santun.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematika",
+      "nama": "Matematika",
+      "namaPendek": "Matematika",
+      "warna": "#4338ca",
+      "ikon": "matematika",
+      "bukuUtama": {
+        "judul": "Matematika untuk SMP/MTs Kelas IX",
+        "penulis": "Yosep Dwi Kristanto, dkk.",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Semester genap umumnya mencakup Bab 3 (Transformasi Geometri) dan Bab 4 (Peluang & Pemilihan Sampel).",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-3",
+          "no": 3,
+          "judul": "Transformasi Geometri",
+          "ikon": "grid",
+          "halamanBuku": "Bab 3 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Translasi (Pergeseran) dan Refleksi (Pencerminan)",
+              "halamanBuku": "Bagian awal Bab 3",
+              "cp": "Elemen Geometri Fase D: melakukan transformasi tunggal (refleksi, translasi, rotasi, dan dilatasi) titik, garis, dan bangun datar pada bidang koordinat Kartesius.",
+              "atp": "Menentukan koordinat bayangan hasil translasi dan refleksi serta menyelesaikan masalah kontekstual.",
+              "tersedia": true,
+              "verifikasi": true,
+              "modulPorong": "belum tersedia"
+            },
+            {
+              "id": "sub-2",
+              "no": 2,
+              "judul": "Rotasi, Kekongruenan, dan Dilatasi",
+              "halamanBuku": "Bagian lanjutan Bab 3",
+              "cp": "Elemen Geometri Fase D: menerapkan rotasi dan dilatasi pada bidang Kartesius.",
+              "atp": "Menentukan bayangan hasil rotasi 90°/180° dan dilatasi dengan faktor skala k.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-4",
+          "no": 4,
+          "judul": "Peluang dan Pemilihan Sampel",
+          "ikon": "dice",
+          "halamanBuku": "Bab 4 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Peluang Empiris, Peluang Teoretis, dan Frekuensi Harapan",
+              "halamanBuku": "Bagian awal Bab 4",
+              "cp": "Elemen Analisis Data dan Peluang Fase D: menjelaskan pengertian peluang dan frekuensi relatif.",
+              "atp": "Menghitung peluang kejadian tunggal serta membedakan populasi dan sampel representatif.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipa",
+      "nama": "Ilmu Pengetahuan Alam (IPA)",
+      "namaPendek": "IPA",
+      "warna": "#0f766e",
+      "ikon": "ipa",
+      "bukuUtama": {
+        "judul": "Ilmu Pengetahuan Alam untuk SMP/MTs Kelas IX",
+        "penulis": "Cece Sutia, dkk.",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Semester genap mencakup Bab 5 (Reaksi Kimia), Bab 6 (Pewarisan Sifat & Bioteknologi), dan Bab 7 (Isu-Isu Lingkungan).",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-5",
+          "no": 5,
+          "judul": "Reaksi-Reaksi Kimia dan Dinamikanya",
+          "ikon": "flask",
+          "halamanBuku": "Bab 5 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Reaksi Kimia, Ciri-Ciri, dan Jenis-Jenisnya",
+              "halamanBuku": "Bagian awal Bab 5",
+              "cp": "Elemen Pemahaman IPA Fase D: mengidentifikasi reaksi kimia sederhana, asam-basa, dan faktor laju reaksi dalam kehidupan sehari-hari.",
+              "atp": "Menjelaskan pengertian reaksi kimia, membedakan ciri perubahan kimia dan fisika, serta mengelompokkan jenis reaksi kimia.",
+              "tersedia": true,
+              "verifikasi": true,
+              "modulPorong": "belum tersedia"
+            },
+            {
+              "id": "sub-2",
+              "no": 2,
+              "judul": "Asam, Basa, Indikator, dan Faktor Laju Reaksi",
+              "halamanBuku": "Bagian lanjutan Bab 5",
+              "cp": "Elemen Pemahaman IPA Fase D: menentukan sifat asam-basa larutan dengan indikator.",
+              "atp": "Membedakan larutan asam dan basa serta menganalisis pengaruh suhu, luas permukaan, dan konsentrasi terhadap laju reaksi.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-6",
+          "no": 6,
+          "judul": "Pewarisan Sifat dan Bioteknologi",
+          "ikon": "dna",
+          "halamanBuku": "Bab 6 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan",
+              "halamanBuku": "Bagian awal Bab 6",
+              "cp": "Elemen Pemahaman IPA Fase D: mengidentifikasi pewarisan sifat dan penerapan bioteknologi.",
+              "atp": "Menjelaskan persilangan monohibrid dan contoh bioteknologi konvensional (tempe, tapai, kecap, petis fermentasi).",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-7",
+          "no": 7,
+          "judul": "Isu-Isu Lingkungan",
+          "ikon": "globe",
+          "halamanBuku": "Bab 7 (perlu cek nomor halaman cetak)",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah",
+              "halamanBuku": "Bagian awal Bab 7",
+              "cp": "Elemen Pemahaman IPA Fase D: menganalisis isu lingkungan dan solusi berkelanjutan.",
+              "atp": "Merancang solusi sederhana pengurangan jejak karbon dan sampah plastik di lingkungan sekolah.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ips",
+      "nama": "Ilmu Pengetahuan Sosial (IPS)",
+      "namaPendek": "IPS",
+      "warna": "#b45309",
+      "ikon": "ips",
+      "bukuUtama": {
+        "judul": "Ilmu Pengetahuan Sosial untuk SMP/MTs Kelas IX",
+        "penulis": "Muhammad Rizky Satria, dkk.",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Semester genap mencakup Tema 3 (Tantangan Pembangunan / Ekonomi Digital) dan Tema 4 (Kerja Sama Dunia).",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-3",
+          "no": 3,
+          "judul": "Perkembangan Ekonomi Digital dan Tantangan Pembangunan",
+          "ikon": "globe",
+          "halamanBuku": "Tema 2/3 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Perkembangan Ekonomi Digital dan Literasi Finansial",
+              "halamanBuku": "Bagian awal Tema 3",
+              "cp": "Elemen Pemahaman Konsep IPS Fase D: memahami peran lembaga keuangan, transaksi digital, dan literasi finansial dalam pembangunan ekonomi.",
+              "atp": "Menjelaskan ciri ekonomi digital, alat pembayaran nontunai, manfaat bagi UMKM, serta prinsip aman literasi finansial.",
+              "tersedia": true,
+              "verifikasi": true,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-4",
+          "no": 4,
+          "judul": "Kerja Sama Dunia dan Tujuan Pembangunan Berkelanjutan",
+          "ikon": "handshake",
+          "halamanBuku": "Tema 4 (perlu cek nomor halaman cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Kerja Sama Bilateral, Regional, Multilateral, dan SDGs",
+              "halamanBuku": "Bagian awal Tema 4",
+              "cp": "Elemen Pemahaman Konsep IPS Fase D: menganalisis peran Indonesia dalam kerja sama internasional.",
+              "atp": "Membedakan bentuk kerja sama internasional serta peran Indonesia di ASEAN dan PBB.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "binggris",
+      "nama": "Bahasa Inggris",
+      "namaPendek": "B. Inggris",
+      "warna": "#1d4ed8",
+      "ikon": "binggris",
+      "bukuUtama": {
+        "judul": "English for Nusantara untuk SMP/MTs Kelas IX",
+        "penulis": "Ika Lestari Damayanti, dkk.",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Chapter 4 (Upcycling Used Materials) dan Chapter 5 (Digital Life) diajarkan di semester genap.",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-4",
+          "no": 4,
+          "judul": "Chapter 4: Upcycling Used Materials",
+          "ikon": "recycle",
+          "halamanBuku": "Chapter 4",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Describing Upcycled Objects & Adjective Order",
+              "halamanBuku": "Unit 1 Chapter 4",
+              "cp": "Fase D Bahasa Inggris: menggunakan teks deskripsi & prosedur sederhana tentang barang daur ulang.",
+              "atp": "Mendeskripsikan benda hasil upcycling menggunakan passive voice sederhana dan urutan kata sifat.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-5",
+          "no": 5,
+          "judul": "Chapter 5: Digital Life",
+          "ikon": "laptop",
+          "halamanBuku": "Chapter 5",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Procedure Text: Using Digital Tools Safely",
+              "halamanBuku": "Unit 1 Chapter 5",
+              "cp": "Fase D Bahasa Inggris: memahami dan menyusun teks prosedur tentang keamanan digital.",
+              "atp": "Menggunakan kalimat imperatif dalam tips berinternet aman berbahasa Inggris.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pjok",
+      "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+      "namaPendek": "PJOK",
+      "warna": "#ea580c",
+      "ikon": "pjok",
+      "bukuUtama": {
+        "judul": "Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SMP/MTs Kelas IX",
+        "penulis": "Muhajir & Agus Gunawan",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Paruh kedua mencakup Senam, Gerak Berirama, Kebugaran Jasmani, dan Budaya Hidup Sehat.",
+      "verifikasi": false,
+      "bab": [
+        {
+          "id": "bab-5",
+          "no": 5,
+          "judul": "Aktivitas Gerak Berirama dan Kebugaran Jasmani",
+          "ikon": "activity",
+          "halamanBuku": "Bab 5–6 (verifikasi edisi cetak)",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Komponen Kebugaran Jasmani untuk Kesehatan",
+              "halamanBuku": "Bagian awal Bab 6",
+              "cp": "Elemen Pemanfaatan Gerak Fase D: merancang latihan kebugaran jasmani terukur.",
+              "atp": "Menjelaskan daya tahan jantung-paru, kekuatan otot, kelenturan, dan cara mengukurnya.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-7",
+          "no": 7,
+          "judul": "Kesehatan dan Pengembangan Budaya Hidup Sehat",
+          "ikon": "heart",
+          "halamanBuku": "Bab 7 (verifikasi edisi cetak)",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Pola Hidup Sehat dan Pencegahan Risiko P3K",
+              "halamanBuku": "Bagian awal Bab 7",
+              "cp": "Elemen Pemanfaatan Gerak Fase D: menerapkan perilaku hidup sehat dan pertolongan pertama.",
+              "atp": "Mengidentifikasi prinsip P3K dasar dan peran aktivitas fisik bagi kesehatan remaja.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatika",
+      "nama": "Informatika",
+      "namaPendek": "Informatika",
+      "warna": "#334155",
+      "ikon": "informatika",
+      "bukuUtama": {
+        "judul": "Informatika untuk SMP/MTs Kelas IX",
+        "penulis": "Hanson Prihantoro Putro, dkk.",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Semester genap umumnya mencakup Analisis Data, Algoritma & Pemrograman, Dampak Sosial Informatika, dan Praktik Lintas Bidang.",
+      "verifikasi": true,
+      "bab": [
+        {
+          "id": "bab-6",
+          "no": 6,
+          "judul": "Algoritma dan Pemrograman",
+          "ikon": "code",
+          "halamanBuku": "Bab 6–7 (verifikasi edisi cetak)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Modularisasi Program, Percabangan, dan Perulangan",
+              "halamanBuku": "Bagian awal Bab 6",
+              "cp": "Elemen Algoritma dan Pemrograman Fase D: menulis program visual/prosedural modular yang aman.",
+              "atp": "Menyusun pseudokode sederhana menggunakan fungsi, percabangan, dan perulangan.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-7",
+          "no": 7,
+          "judul": "Dampak Sosial Informatika dan Keamanan Digital",
+          "ikon": "shield",
+          "halamanBuku": "Bab 8 (verifikasi edisi cetak)",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Keamanan Data, Privasi, dan Etika Bermedia Digital",
+              "halamanBuku": "Bagian awal Bab 8",
+              "cp": "Elemen Dampak Sosial Informatika Fase D: memahami keamanan data dan privasi di internet.",
+              "atp": "Mengidentifikasi ancaman phishing, menjaga kata sandi kuat, dan mencegah hoaks.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seni",
+      "nama": "Seni dan Budaya (Seni Rupa)",
+      "namaPendek": "Seni Budaya",
+      "warna": "#be185d",
+      "ikon": "seni",
+      "bukuUtama": {
+        "judul": "Buku Panduan Guru Seni Rupa untuk SMP/MTs Kelas IX",
+        "penulis": "Tim Penulis Kemendikbudristek",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Sekolah memilih salah satu cabang (Seni Rupa/Musik/Tari/Teater). Di sini dipetakan Seni Rupa sebagai contoh utama.",
+      "verifikasi": false,
+      "bab": [
+        {
+          "id": "bab-3",
+          "no": 3,
+          "judul": "Berkarya Tiga Dimensi dan Pameran Karya",
+          "ikon": "palette",
+          "halamanBuku": "Unit 3–4 (verifikasi buku guru)",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa",
+              "halamanBuku": "Unit 4",
+              "cp": "Fase D Seni Rupa: merefleksikan dan mempresentasikan karya seni rupa secara kreatif.",
+              "atp": "Merencanakan pameran sederhana karya kelas dan menyusun ulasan apresiasi karya.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prakarya",
+      "nama": "Prakarya (Pengolahan — Opsional)",
+      "namaPendek": "Prakarya",
+      "warna": "#65a30d",
+      "ikon": "prakarya",
+      "opsional": true,
+      "bukuUtama": {
+        "judul": "Buku Panduan Guru Prakarya: Pengolahan untuk SMP/MTs Kelas IX",
+        "penulis": "Tim Penulis Kemendikbudristek",
+        "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "catatanSemester": "Mapel opsional sesuai pilihan satuan pendidikan (Kerajinan/Rekayasa/Budidaya/Pengolahan).",
+      "verifikasi": false,
+      "bab": [
+        {
+          "id": "bab-3",
+          "no": 3,
+          "judul": "Pengolahan Pangan Setengah Jadi & Hasil Samping Perikanan",
+          "ikon": "utensils",
+          "halamanBuku": "Unit 3–4 (verifikasi buku guru)",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Olahan Perikanan Bandeng dan Udang yang Higienis",
+              "halamanBuku": "Unit 3",
+              "cp": "Fase D Prakarya Pengolahan: merancang dan membuat produk olahan pangan higienis.",
+              "atp": "Mengidentifikasi teknik pengawetan, pengemasan, dan perhitungan biaya sederhana produk lokal.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bjawa",
+      "nama": "Muatan Lokal Bahasa Jawa (Jawa Timur)",
+      "namaPendek": "B. Jawa",
+      "warna": "#78350f",
+      "ikon": "bjawa",
+      "bukuUtama": {
+        "judul": "Pedoman Muatan Lokal Bahasa Jawa SMP/MTs Provinsi Jawa Timur (Kirtya Basa / Satata Basa Kelas IX)",
+        "penulis": "Dinas Pendidikan Provinsi Jawa Timur",
+        "penerbit": "Pemprov Jawa Timur / Penerbit Pendamping",
+        "tahun": 2023,
+        "url": "https://dindik.jatimprov.go.id"
+      },
+      "catatanSemester": "Wajib di Jawa Timur (Pergub Jatim). Urutan wulangan perlu disesuaikan dengan buku yang dipakai sekolah di Porong.",
+      "verifikasi": false,
+      "bab": [
+        {
+          "id": "bab-4",
+          "no": 4,
+          "judul": "Wulangan 4: Teks Pidhato (Sesorah) lan Pranatacara",
+          "ikon": "mic",
+          "halamanBuku": "Wulangan 4 (verifikasi buku sekolah)",
+          "persiapanAsesmenAkhir": true,
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Struktur Sesorah lan Unggah-Ungguh Basa Krama",
+              "halamanBuku": "Bagian awal Wulangan 4",
+              "cp": "CP Mulok Bahasa Jawa Jatim Fase D: memahami struktur teks sesorah dan menggunakan unggah-ungguh basa secara santun.",
+              "atp": "Mengidentifikasi salam pambuka, purwaka, surasa, pangarep-arep, dan wasana basa dalam sesorah.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        },
+        {
+          "id": "bab-5",
+          "no": 5,
+          "judul": "Wulangan 5: Teks Drama Tradhisional/Modheren lan Aksara Jawa",
+          "ikon": "theater",
+          "halamanBuku": "Wulangan 5 (verifikasi buku sekolah)",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "sub-1",
+              "no": 1,
+              "judul": "Sandiwara Basa Jawa lan Maca Aksara Jawa",
+              "halamanBuku": "Bagian awal Wulangan 5",
+              "cp": "CP Mulok Bahasa Jawa Jatim Fase D: mengapresiasi teks drama serta membaca/menulis aksara Jawa.",
+              "atp": "Menelaah unsur intrinsik drama dan menerapkan pasangan/sandhangan aksara Jawa.",
+              "tersedia": false,
+              "verifikasi": false,
+              "modulPorong": "belum tersedia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

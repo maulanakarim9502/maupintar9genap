@@ -1,0 +1,592 @@
+{
+  "key": "matematika/bab-3/sub-1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 3,
+  "babJudul": "Transformasi Geometri",
+  "subBabNo": 1,
+  "subBabJudul": "Translasi (Pergeseran) dan Refleksi (Pencerminan)",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Geometri Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik dapat melakukan transformasi tunggal (refleksi, translasi, rotasi, dan dilatasi) titik, garis, dan bangun datar pada bidang koordinat Kartesius dan menggunakannya untuk menyelesaikan masalah."
+  ],
+  "atp": [
+    "Menjelaskan pengertian dan sifat isometri pada translasi (pergeseran) dan refleksi (pencerminan).",
+    "Menentukan koordinat bayangan titik dan bangun datar akibat translasi T(a, b).",
+    "Menentukan koordinat bayangan titik akibat refleksi terhadap sumbu-X, sumbu-Y, titik asal O(0,0), garis y = x, y = −x, x = h, dan y = k."
+  ],
+  "petaBab": [
+    {
+      "subBab": "3.1 Translasi (Pergeseran) dan Refleksi (Pencerminan)",
+      "cp": "Melakukan translasi dan refleksi pada bidang Kartesius.",
+      "tujuan": "Menghitung koordinat bayangan hasil pergeseran dan pencerminan serta menerapkannya pada soal cerita."
+    },
+    {
+      "subBab": "3.2 Rotasi, Kekongruenan, dan Dilatasi",
+      "cp": "Melakukan rotasi dan dilatasi pada bidang Kartesius.",
+      "tujuan": "Menentukan bayangan hasil putaran 90°/180° dan perbesaran/perkecilan dengan faktor skala k."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Transformasi Geometri",
+      "arti": "Perubahan posisi, orientasi, atau ukuran suatu titik, garis, atau bangun datar pada bidang koordinat.",
+      "contohKalimat": "Translasi dan refleksi termasuk transformasi geometri yang mempertahankan ukuran bangun."
+    },
+    {
+      "istilah": "Translasi",
+      "arti": "Pergeseran setiap titik suatu bangun dengan jarak dan arah yang sama, ditulis T(a, b).",
+      "contohKalimat": "Pergeseran meja kelas 2 meter ke kanan merupakan contoh translasi."
+    },
+    {
+      "istilah": "Refleksi",
+      "arti": "Pencerminan setiap titik terhadap suatu garis cermin (sumbu simetri) atau titik pusat dengan jarak tegak lurus sama.",
+      "contohKalimat": "Bayangan pohon bakau di permukaan air tambak yang tenang menyerupai refleksi."
+    },
+    {
+      "istilah": "Bayangan (Peta)",
+      "arti": "Titik atau bangun hasil transformasi, biasanya diberi tanda aksen seperti A'(x', y').",
+      "contohKalimat": "Bayangan titik A(2, 5) setelah ditranslasi T(3, −1) adalah A'(5, 4)."
+    },
+    {
+      "istilah": "Isometri",
+      "arti": "Transformasi yang tidak mengubah bentuk maupun ukuran (luas dan panjang sisi tetap kongruen).",
+      "contohKalimat": "Karena bersifat isometri, segitiga hasil translasi memiliki luas yang sama dengan segitiga asal."
+    }
+  ],
+  "pemantik": [
+    "Saat kamu memandang permukaan air tambak bandeng yang tenang di pagi hari, mengapa bayangan pepohonan tampak terbalik namun sama ukurannya?",
+    "Jika seorang pengantar paket UMKM di Porong berjalan 4 blok ke timur lalu 2 blok ke selatan pada peta berpetak, bagaimana menuliskan perpindahannya dengan koordinat?",
+    "Apakah luas ubin lantai berubah ketika kita menggeser atau mencerminkan polanya?"
+  ],
+  "pengertian": {
+    "definisi": "Translasi (pergeseran) adalah transformasi yang memindahkan setiap titik pada bidang sejauh dan searah vektor T(a, b) dengan aturan (x, y) → (x + a, y + b). Refleksi (pencerminan) adalah transformasi yang memindahkan setiap titik menggunakan sifat bayangan cermin datar sehingga jarak titik asal ke cermin sama dengan jarak bayangan ke cermin secara tegak lurus.",
+    "contoh": [
+      "Di rumah: menggeser pintu geser atau laci meja (translasi) serta melihat wajah di cermin kamar (refleksi).",
+      "Di sekolah: memindahkan kursi lurus ke belakang tanpa memutarnya (translasi) dan melipat kertas simetris saat prakarya (refleksi).",
+      "Di lingkungan Sidoarjo/Porong: pergerakan perahu lurus di peta petak tambak (translasi), pola simetris motif Batik Jetis, serta pantulan gapura atau pohon di permukaan air tenang Sungai Porong (refleksi)."
+    ],
+    "penerapan": "Konsep translasi dan refleksi dipakai dalam desain motif batik, pemrograman game 2D (menggerakkan karakter blok pada layar koordinat), arsitektur bangunan, serta navigasi peta digital.",
+    "kaitanKonsep": "Translasi dan refleksi merupakan transformasi isometri sehingga bangun asal dan bayangannya selalu kongruen (panjang sisi, besar sudut, dan luasnya tetap sama)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Visualisasi Koordinat Kartesius (Diagram SVG Terverifikasi)"
+    },
+    {
+      "tipe": "diagramSvg",
+      "jenis": "translasi-refleksi",
+      "caption": "Gambar 3.1: (a) Translasi segitiga ABC oleh T(4, −2) menghasilkan A'B'C', dan (b) Refleksi segitiga PQR terhadap sumbu-Y menghasilkan P'Q'R'."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Rumus Translasi (Pergeseran)"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Rumus Translasi Tunggal oleh T(a, b)",
+      "isi": "A(x, y)  ── T(a, b) ──►  A'(x + a, y + b)",
+      "keterangan": "a > 0 geser ke kanan (timur), a < 0 geser ke kiri (barat); b > 0 geser ke atas (utara), b < 0 geser ke bawah (selatan)."
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Jika suatu titik mengalami dua translasi berturut-turut, yaitu T1(a, b) dilanjutkan T2(c, d), maka komponen translasinya cukup dijumlahkan: A''(x + a + c, y + b + d). Sebaliknya, jika diketahui titik asal A(x, y) dan bayangan A'(x', y'), vektor translasinya dicari dengan a = x' − x dan b = y' − y."
+    },
+    {
+      "tipe": "contohSoal",
+      "soal": "Titik B(−4, 2) ditranslasikan oleh T(6, −5). Tentukan koordinat bayangan B'!",
+      "langkah": [
+        "Identifikasi x = −4, y = 2, a = 6, dan b = −5.",
+        "Hitung x' = x + a = −4 + 6 = 2.",
+        "Hitung y' = y + b = 2 + (−5) = −3."
+      ],
+      "jawaban": "B'(2, −3)"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Tabel Lengkap Rumus Refleksi (Pencerminan)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Rumus Koordinat Bayangan Hasil Refleksi Titik P(x, y)",
+      "kolom": ["Cermin / Sumbu Refleksi", "Koordinat Bayangan P'", "Contoh untuk P(3, 5)"],
+      "baris": [
+        ["Sumbu-X (garis y = 0)", "(x, −y)", "(3, −5)"],
+        ["Sumbu-Y (garis x = 0)", "(−x, y)", "(−3, 5)"],
+        ["Titik asal O(0, 0)", "(−x, −y)", "(−3, −5)"],
+        ["Garis y = x", "(y, x)", "(5, 3)"],
+        ["Garis y = −x", "(−y, −x)", "(−5, −3)"],
+        ["Garis x = h (vertikal)", "(2h − x, y)", "Jika x = 2 → (2(2)−3, 5) = (1, 5)"],
+        ["Garis y = k (horizontal)", "(x, 2k − y)", "Jika y = 2 → (3, 2(2)−5) = (3, −1)"]
+      ]
+    },
+    {
+      "tipe": "contohSoal",
+      "soal": "Sebuah motif hias titik M(4, 1) dicerminkan terhadap garis x = 2. Tentukan bayangan M'!",
+      "langkah": [
+        "Gunakan rumus refleksi terhadap garis x = h: (2h − x, y).",
+        "Substitusikan h = 2, x = 4, dan y = 1.",
+        "x' = 2(2) − 4 = 4 − 4 = 0; y' = 1."
+      ],
+      "jawaban": "M'(0, 1)"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Sifat Penting Translasi dan Refleksi"
+    },
+    {
+      "tipe": "daftar",
+      "urut": false,
+      "item": [
+        "Translasi tidak mengubah bentuk, ukuran, maupun orientasi (arah hadap) bangun.",
+        "Refleksi tidak mengubah bentuk dan ukuran, tetapi membalik orientasi (kanan menjadi kiri / atas menjadi bawah).",
+        "Pada refleksi, garis yang menghubungkan titik asal dan bayangannya selalu tegak lurus terhadap garis cermin dan terbagi dua sama panjang."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Translasi T(a, b): A(x, y) → A'(x + a, y + b). Kanan (+a), kiri (−a), atas (+b), bawah (−b).",
+    "Mencari vektor translasi dari A(x, y) ke A'(x', y'): a = x' − x dan b = y' − y.",
+    "Refleksi terhadap sumbu-X: (x, y) → (x, −y).",
+    "Refleksi terhadap sumbu-Y: (x, y) → (−x, y).",
+    "Refleksi terhadap titik asal O(0, 0): (x, y) → (−x, −y).",
+    "Refleksi terhadap garis y = x: (x, y) → (y, x); terhadap garis y = −x: (x, y) → (−y, −x).",
+    "Refleksi terhadap garis x = h: (x, y) → (2h − x, y).",
+    "Refleksi terhadap garis y = k: (x, y) → (x, 2k − y).",
+    "Translasi dan refleksi bersifat isometri: bangun asal dan bayangan selalu kongruen (panjang sisi dan luas tetap sama)."
+  ],
+  "tahukahKamu": "Di dalam game blok 2D dan 3D, setiap kali karakter berjalan ke depan, kiri, atau melompat ke atas, komputer sedang menghitung ribuan operasi translasi (x + a, y + b) puluhan kali setiap detik!",
+  "rangkuman": [
+    "Translasi memindahkan semua titik dengan arah dan jarak yang sama: (x, y) → (x + a, y + b).",
+    "Refleksi mencerminkan titik terhadap garis/titik cermin dengan jarak tegak lurus yang sama.",
+    "Ketujuh rumus refleksi dasar wajib dihafal untuk mempercepat pengerjaan soal Asesmen Akhir Jenjang.",
+    "Kedua transformasi bersifat isometri (kongruen); hanya refleksi yang membalik orientasi bangun."
+  ],
+  "gambar": [
+    {
+      "id": "mtk-3-1-svg1",
+      "file": "svg-inline:translasi-refleksi",
+      "caption": "Diagram koordinat Kartesius translasi T(4, −2) dan refleksi terhadap sumbu-Y.",
+      "alt": "Diagram SVG bidang Kartesius menunjukkan translasi segitiga ABC dan refleksi segitiga PQR terhadap sumbu-Y.",
+      "prompt": "Tidak menggunakan gambar AI (sesuai BAGIAN 6.3, diagram matematika memakai SVG terverifikasi agar koordinat 100% akurat).",
+      "model": "SVG Matematis Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 3 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Matematika",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Siap berhitung di Matematika Bab 3? Kita akan mempelajari transformasi geometri: translasi atau pergeseran, dan refleksi atau pencerminan. Perhatikan diagram koordinat Kartesius dan ikuti langkah perhitungannya pelan-pelan, ya!",
+  "pilgan": [
+    {
+      "id": "mtk-3-1-pg-01",
+      "indikator": "Menjelaskan arti istilah translasi.",
+      "soal": "Transformasi geometri yang memindahkan setiap titik dengan jarak dan arah yang sama disebut ....",
+      "pilihan": {
+        "A": "translasi",
+        "B": "refleksi",
+        "C": "rotasi",
+        "D": "dilatasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Translasi berarti pergeseran setiap titik sejauh dan searah vektor T(a, b).",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-3-1-pg-02",
+      "indikator": "Menghitung bayangan titik hasil translasi sederhana.",
+      "soal": "Bayangan titik A(2, 5) jika ditranslasikan oleh T(3, −1) adalah ....",
+      "pilihan": {
+        "A": "(−1, 6)",
+        "B": "(5, 6)",
+        "C": "(5, 4)",
+        "D": "(6, −5)"
+      },
+      "kunci": "C",
+      "pembahasan": "x' = 2 + 3 = 5 dan y' = 5 + (−1) = 4, sehingga A'(5, 4).",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-3-1-pg-03",
+      "indikator": "Menentukan rumus refleksi terhadap sumbu-X.",
+      "soal": "Jika titik P(x, y) dicerminkan terhadap sumbu-X, maka koordinat bayangannya adalah ....",
+      "pilihan": {
+        "A": "(−x, y)",
+        "B": "(x, −y)",
+        "C": "(−x, −y)",
+        "D": "(y, x)"
+      },
+      "kunci": "B",
+      "pembahasan": "Refleksi terhadap sumbu-X mempertahankan absis x dan membalik tanda ordinat y menjadi (x, −y).",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-3-1-pg-04",
+      "indikator": "Menghitung refleksi terhadap sumbu-Y.",
+      "soal": "Koordinat bayangan titik D(4, −3) hasil refleksi terhadap sumbu-Y adalah ....",
+      "pilihan": {
+        "A": "(4, 3)",
+        "B": "(−3, 4)",
+        "C": "(3, −4)",
+        "D": "(−4, −3)"
+      },
+      "kunci": "D",
+      "pembahasan": "Refleksi terhadap sumbu-Y: (x, y) → (−x, y), sehingga (4, −3) → (−4, −3).",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-3-1-pg-05",
+      "indikator": "Menyebutkan sifat isometri translasi dan refleksi.",
+      "soal": "Hubungan antara bangun datar asal dan bayangannya setelah mengalami translasi atau refleksi adalah ....",
+      "pilihan": {
+        "A": "selalu kongruen (bentuk dan ukuran sama)",
+        "B": "selalu menjadi dua kali lebih besar",
+        "C": "bentuk berubah menjadi lingkaran",
+        "D": "luasnya berkurang setengah"
+      },
+      "kunci": "A",
+      "pembahasan": "Translasi dan refleksi adalah isometri, sehingga panjang sisi, sudut, dan luas bangun tidak berubah.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-3-1-pg-06",
+      "indikator": "Menghitung translasi dengan bilangan negatif.",
+      "soal": "Titik E(−6, 3) ditranslasikan oleh T(9, −7). Koordinat bayangan E' adalah ....",
+      "pilihan": {
+        "A": "(−15, 10)",
+        "B": "(3, −4)",
+        "C": "(3, 4)",
+        "D": "(−3, −4)"
+      },
+      "kunci": "B",
+      "pembahasan": "x' = −6 + 9 = 3 dan y' = 3 + (−7) = −4, maka E'(3, −4).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-07",
+      "indikator": "Menghitung refleksi terhadap sumbu-X.",
+      "soal": "Bayangan titik F(3, −7) jika dicerminkan terhadap sumbu-X adalah ....",
+      "pilihan": {
+        "A": "(−3, −7)",
+        "B": "(−3, 7)",
+        "C": "(−7, 3)",
+        "D": "(3, 7)"
+      },
+      "kunci": "D",
+      "pembahasan": "P(x, y) → P'(x, −y), sehingga F(3, −7) → F'(3, −(−7)) = F'(3, 7).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-08",
+      "indikator": "Menghitung refleksi terhadap garis y = x.",
+      "soal": "Koordinat bayangan titik Q(−5, 6) hasil pencerminan terhadap garis y = x adalah ....",
+      "pilihan": {
+        "A": "(−6, 5)",
+        "B": "(5, −6)",
+        "C": "(6, −5)",
+        "D": "(6, 5)"
+      },
+      "kunci": "C",
+      "pembahasan": "Refleksi terhadap garis y = x menukar posisi x dan y: (−5, 6) → (6, −5).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-09",
+      "indikator": "Menghitung refleksi terhadap garis y = −x.",
+      "soal": "Titik R(2, −4) dicerminkan terhadap garis y = −x. Koordinat bayangan R' adalah ....",
+      "pilihan": {
+        "A": "(4, −2)",
+        "B": "(−4, 2)",
+        "C": "(−2, 4)",
+        "D": "(−4, −2)"
+      },
+      "kunci": "A",
+      "pembahasan": "Refleksi terhadap garis y = −x: (x, y) → (−y, −x). Jadi (2, −4) → (−(−4), −2) = (4, −2).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-10",
+      "indikator": "Menghitung refleksi terhadap titik asal O(0,0).",
+      "soal": "Bayangan titik S(3, 5) hasil refleksi terhadap titik asal O(0, 0) adalah ....",
+      "pilihan": {
+        "A": "(3, −5)",
+        "B": "(−3, −5)",
+        "C": "(−3, 5)",
+        "D": "(−5, −3)"
+      },
+      "kunci": "B",
+      "pembahasan": "Refleksi terhadap O(0, 0): (x, y) → (−x, −y), sehingga S'(−3, −5).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-11",
+      "indikator": "Menentukan vektor translasi dari titik asal dan bayangan.",
+      "soal": "Titik K(1, 2) ditranslasikan oleh T(a, b) menghasilkan K'(7, −1). Nilai T(a, b) adalah ....",
+      "pilihan": {
+        "A": "T(8, 1)",
+        "B": "T(−6, 3)",
+        "C": "T(6, −3)",
+        "D": "T(6, 3)"
+      },
+      "kunci": "C",
+      "pembahasan": "a = x' − x = 7 − 1 = 6; b = y' − y = −1 − 2 = −3. Jadi T(6, −3).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-12",
+      "indikator": "Menentukan titik asal dari bayangan translasi.",
+      "soal": "Diketahui bayangan titik A setelah ditranslasi T(−2, 4) adalah A'(5, 8). Koordinat titik asal A adalah ....",
+      "pilihan": {
+        "A": "(3, 12)",
+        "B": "(3, 4)",
+        "C": "(7, 12)",
+        "D": "(7, 4)"
+      },
+      "kunci": "D",
+      "pembahasan": "x = x' − a = 5 − (−2) = 7; y = y' − b = 8 − 4 = 4. Jadi A(7, 4).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-13",
+      "indikator": "Menghitung refleksi terhadap garis x = h.",
+      "soal": "Bayangan titik L(5, −2) jika dicerminkan terhadap garis x = 3 adalah ....",
+      "pilihan": {
+        "A": "(1, −2)",
+        "B": "(−1, −2)",
+        "C": "(5, 8)",
+        "D": "(1, 2)"
+      },
+      "kunci": "A",
+      "pembahasan": "Rumus garis x = h: (2h − x, y) = (2(3) − 5, −2) = (6 − 5, −2) = (1, −2).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-14",
+      "indikator": "Menghitung refleksi terhadap garis y = k.",
+      "soal": "Sebuah lampu taman berada di koordinat N(−1, 5). Posisi bayangan lampu tersebut hasil refleksi terhadap garis mendatar y = 2 jatuh pada koordinat ....",
+      "pilihan": {
+        "A": "(5, 5)",
+        "B": "(−1, −1)",
+        "C": "(−1, 1)",
+        "D": "(1, −1)"
+      },
+      "kunci": "B",
+      "pembahasan": "Rumus garis y = k: (x, 2k − y) = (−1, 2(2) − 5) = (−1, 4 − 5) = (−1, −1).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-3-1-pg-15",
+      "indikator": "Menyelesaikan soal cerita translasi konteks lokal (HOTS).",
+      "stimulus": "Pada peta koordinat kawasan tambak bandeng di Sidoarjo, 1 satuan mewakili 100 meter. Sumbu-X positif menunjuk arah timur dan sumbu-Y positif menunjuk arah utara.",
+      "soal": "Sebuah perahu bergerak dari dermaga di titik (−2, 3) sejauh 500 meter ke timur, lalu 400 meter ke selatan. Posisi akhir perahu pada peta adalah ....",
+      "pilihan": {
+        "A": "(−7, 7)",
+        "B": "(3, 7)",
+        "C": "(3, −1)",
+        "D": "(−7, −1)"
+      },
+      "kunci": "C",
+      "pembahasan": "500 m ke timur = +5, 400 m ke selatan = −4. Posisi akhir: (−2 + 5, 3 − 4) = (3, −1).",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-3-1-pg-16",
+      "indikator": "Menghitung komposisi dua translasi (HOTS).",
+      "soal": "Titik C(1, −2) ditranslasikan oleh T1(3, 5), kemudian hasilnya ditranslasikan lagi oleh T2(−2, 1). Koordinat bayangan akhir C'' adalah ....",
+      "pilihan": {
+        "A": "(6, 4)",
+        "B": "(2, 2)",
+        "C": "(0, 4)",
+        "D": "(2, 4)"
+      },
+      "kunci": "D",
+      "pembahasan": "x'' = 1 + 3 + (−2) = 2; y'' = −2 + 5 + 1 = 4. Jadi C''(2, 4).",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-3-1-pg-17",
+      "indikator": "Menghitung komposisi refleksi dan translasi (HOTS).",
+      "soal": "Titik P(2, 3) dicerminkan terhadap sumbu-Y, kemudian dilanjutkan translasi T(5, −4). Koordinat bayangan akhirnya adalah ....",
+      "pilihan": {
+        "A": "(3, −1)",
+        "B": "(7, −1)",
+        "C": "(−7, −1)",
+        "D": "(3, −7)"
+      },
+      "kunci": "A",
+      "pembahasan": "Refleksi sumbu-Y: P(2, 3) → P'(−2, 3). Translasi T(5, −4): (−2 + 5, 3 − 4) = (3, −1).",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-3-1-pg-18",
+      "indikator": "Menentukan persamaan garis cermin x = h (HOTS).",
+      "soal": "Titik A(−3, 4) dicerminkan terhadap garis x = h menghasilkan bayangan A'(7, 4). Nilai h adalah ....",
+      "pilihan": {
+        "A": "5",
+        "B": "2",
+        "C": "4",
+        "D": "−2"
+      },
+      "kunci": "B",
+      "pembahasan": "2h − (−3) = 7 ⇒ 2h + 3 = 7 ⇒ 2h = 4 ⇒ h = 2.",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-3-1-pg-19",
+      "indikator": "Menganalisis luas bangun setelah transformasi isometri (HOTS).",
+      "stimulus": "Sebuah segitiga siku-siku memiliki alas 6 cm dan tinggi 4 cm. Segitiga itu ditranslasikan oleh T(8, −5) lalu dicerminkan terhadap sumbu-X.",
+      "soal": "Luas segitiga bayangan akhirnya adalah ....",
+      "pilihan": {
+        "A": "24 cm²",
+        "B": "48 cm²",
+        "C": "12 cm²",
+        "D": "6 cm²"
+      },
+      "kunci": "C",
+      "pembahasan": "Luas asal = ½ × 6 × 4 = 12 cm². Karena translasi dan refleksi bersifat isometri, luas bayangan tetap 12 cm².",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-3-1-pg-20",
+      "indikator": "Menentukan bayangan garis lurus akibat translasi (HOTS).",
+      "soal": "Persamaan bayangan garis y = 2x + 1 jika ditranslasikan ke atas oleh T(0, 3) adalah ....",
+      "pilihan": {
+        "A": "y = 2x − 2",
+        "B": "y = 5x + 1",
+        "C": "y = 2x + 7",
+        "D": "y = 2x + 4"
+      },
+      "kunci": "D",
+      "pembahasan": "Translasi T(0, 3) menghasilkan x' = x dan y' = y + 3 (y = y' − 3). Substitusi: y' − 3 = 2x' + 1 ⇒ y' = 2x' + 4.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "mtk-3-1-ur-01",
+      "indikator": "Menuliskan kembali pengertian translasi, refleksi, dan 3 contohnya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian translasi dan refleksi, lalu sebutkan 3 contoh nyatanya dalam kehidupan sehari-hari!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "Translasi adalah pergeseran setiap titik sejauh dan searah vektor T(a, b). Refleksi adalah pencerminan setiap titik terhadap garis/titik cermin dengan jarak tegak lurus sama. Contoh: pintu geser/meja digeser (translasi), bercermin di kaca, pantulan pohon di air tambak tenang (refleksi).",
+      "pedoman": "Pengertian translasi = 3; refleksi = 3; 3 contoh benar = 6 (total 12 poin)."
+    },
+    {
+      "id": "mtk-3-1-ur-02",
+      "indikator": "Menuliskan kembali rumus translasi dan arti tanda a, b.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus translasi titik A(x, y) oleh T(a, b) serta jelaskan arti tanda positif/negatif pada nilai a dan b!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "A(x, y) → A'(x + a, y + b). Nilai a > 0 geser ke kanan, a < 0 ke kiri; nilai b > 0 geser ke atas, b < 0 ke bawah.",
+      "pedoman": "Rumus tepat = 4 poin; arti a & b lengkap = 6 poin."
+    },
+    {
+      "id": "mtk-3-1-ur-03",
+      "indikator": "Menuliskan kembali 5 rumus refleksi dasar.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus koordinat bayangan titik P(x, y) jika dicerminkan terhadap: (a) sumbu-X, (b) sumbu-Y, (c) titik O(0,0), (d) garis y = x, dan (e) garis y = −x!",
+      "skor": 10,
+      "jumlahGaris": 5,
+      "kunci": "(a) (x, −y); (b) (−x, y); (c) (−x, −y); (d) (y, x); (e) (−y, −x).",
+      "pedoman": "Setiap rumus tepat = 2 poin (5 × 2 = 10 poin)."
+    },
+    {
+      "id": "mtk-3-1-ur-04",
+      "indikator": "Menuliskan kembali rumus refleksi garis x = h dan y = k.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus refleksi titik P(x, y) terhadap garis vertikal x = h dan garis horizontal y = k!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Terhadap garis x = h: P'(2h − x, y). Terhadap garis y = k: P'(x, 2k − y).",
+      "pedoman": "Masing-masing rumus benar = 4 poin."
+    },
+    {
+      "id": "mtk-3-1-ur-05",
+      "indikator": "Menuliskan kembali sifat isometri translasi dan refleksi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 2 persamaan dan 1 perbedaan sifat antara translasi dan refleksi!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Persamaan: (1) bentuk bangun tetap, (2) ukuran/luas/panjang sisi tetap (kongruen/isometri). Perbedaan: translasi mempertahankan orientasi (arah hadap), sedangkan refleksi membalik orientasi bangun.",
+      "pedoman": "2 persamaan = 6 poin; 1 perbedaan = 3 poin."
+    },
+    {
+      "id": "mtk-3-1-ur-06",
+      "indikator": "Menuliskan kembali rumus mencari vektor translasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali cara menentukan vektor translasi T(a, b) jika diketahui titik asal A(x, y) dan bayangannya A'(x', y')!",
+      "skor": 6,
+      "jumlahGaris": 2,
+      "kunci": "a = x' − x dan b = y' − y, sehingga T(x' − x, y' − y).",
+      "pedoman": "Rumus a benar = 3 poin; rumus b benar = 3 poin."
+    },
+    {
+      "id": "mtk-3-1-ur-07",
+      "indikator": "Menghitung bayangan segitiga hasil translasi dengan langkah.",
+      "tipeTulisKembali": false,
+      "soal": "Segitiga ABC memiliki titik sudut A(−2, 1), B(3, 1), dan C(0, 4). Tentukan koordinat bayangan A', B', dan C' setelah ditranslasikan oleh T(5, −3)! Tuliskan langkahnya!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "A'(−2+5, 1−3) = A'(3, −2); B'(3+5, 1−3) = B'(8, −2); C'(0+5, 4−3) = C'(5, 1).",
+      "pedoman": "Setiap titik bayangan + langkah tepat = 4 poin (3 × 4 = 12 poin)."
+    },
+    {
+      "id": "mtk-3-1-ur-08",
+      "indikator": "Menghitung refleksi terhadap garis x = h dan y = k.",
+      "tipeTulisKembali": false,
+      "soal": "Diketahui titik M(6, −2). Tentukan bayangannya jika dicerminkan terhadap: (a) garis x = 2, dan (b) garis y = −5!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "(a) x' = 2(2) − 6 = −2, y' = −2 ⇒ M'(−2, −2). (b) x' = 6, y' = 2(−5) − (−2) = −10 + 2 = −8 ⇒ M''(6, −8).",
+      "pedoman": "Bagian (a) + langkah = 5 poin; bagian (b) + langkah = 5 poin."
+    },
+    {
+      "id": "mtk-3-1-ur-09",
+      "indikator": "Menyelesaikan soal komposisi refleksi dan translasi.",
+      "tipeTulisKembali": false,
+      "soal": "Titik P(−3, 5) dicerminkan terhadap garis y = x menghasilkan P', lalu P' ditranslasikan oleh T(−2, 4) menghasilkan P''. Tentukan P' dan P''!",
+      "skor": 11,
+      "jumlahGaris": 4,
+      "kunci": "Langkah 1 (refleksi y = x): P'(5, −3). Langkah 2 (translasi T(−2, 4)): P''(5 + (−2), −3 + 4) = P''(3, 1).",
+      "pedoman": "P' benar = 5 poin; P'' + langkah benar = 6 poin."
+    },
+    {
+      "id": "mtk-3-1-ur-10",
+      "indikator": "Menyelesaikan soal cerita koordinat di Porong.",
+      "tipeTulisKembali": false,
+      "soal": "Seorang kurir tas kerajinan di peta berpetak berangkat dari toko di (−1, 2). Ia pergi 4 satuan ke timur dan 3 satuan ke utara ke rumah pembeli pertama, lalu 2 satuan ke barat dan 6 satuan ke selatan ke pembeli kedua. Tentukan koordinat pembeli pertama dan kedua!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Pembeli pertama: T1(4, 3) → (−1+4, 2+3) = (3, 5). Pembeli kedua: T2(−2, −6) → (3−2, 5−6) = (1, −1).",
+      "pedoman": "Konversi arah ke vektor = 4 poin; koordinat pertama benar = 4 poin; koordinat kedua benar = 4 poin."
+    }
+  ]
+}

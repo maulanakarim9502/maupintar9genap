@@ -1,0 +1,196 @@
+{
+  "pemandu": "MauPintar",
+  "karakterSuara": {
+    "deskripsi": "Anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, tenang dan jelas saat menjelaskan konsep kelas 9, tidak kaku seperti robot.",
+    "stylePromptGeminiTts": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki sekitar 10 tahun yang ekspresif, ceria, antusias namun tetap tenang dan jelas untuk teman kelas 9 SMP, nada naik-turun alami, jeda singkat sebelum kata kunci, tanpa berteriak.",
+    "voiceNameGeminiTts": "Puck",
+    "model": "gemini-2.5-flash-preview-tts",
+    "statusAudioStatis": "Belum digenerate di build ini; aplikasi otomatis memakai cadangan speechSynthesis id-ID dan subtitle sinkron. Jalankan scripts/generate-audio.mjs dengan GEMINI_API_KEY untuk menghasilkan berkas audio jadi di /public/audio/."
+  },
+  "klip": {
+    "sambutan": {
+      "id": "sambutan",
+      "file": "/audio/sambutan.wav",
+      "emosi": "ceria",
+      "kalimat": [
+        "Halo teman-teman kelas 9! Kenalkan, aku MauPintar, pemandu belajarmu di Dunia Belajar Kotak!",
+        "Di sini kita akan menaklukkan materi semester genap dengan cara seru: hafalkan poin inti, tulis ulang lewat soal uraian, lalu uji dirimu dengan pilihan ganda yang jujur.",
+        "Yuk, ketuk tombol Mulai Belajar atau dengarkan Cara Belajar dulu supaya persiapan Asesmen Akhir Jenjang makin mantap!"
+      ]
+    },
+    "caraBelajar": {
+      "id": "caraBelajar",
+      "file": "/audio/cara-belajar.wav",
+      "emosi": "bersemangat",
+      "kalimat": [
+        "Nah, ini dia enam langkah jitu belajar bersama MauPintar!",
+        "Pertama, baca materi pelan-pelan dan dengarkan penjelasan dengan tenang.",
+        "Kedua, hafalkan kotak Hafalkan sedikit demi sedikit sampai benar-benar paham.",
+        "Ketiga, tutup materi lalu tulis ulang dengan kata-katamu sendiri di soal uraian cetak atau buku tulismu.",
+        "Keempat, cocokkan tulisanmu dengan materi, lalu perbaiki bagian yang masih terlupa.",
+        "Kelima, kerjakan latihan pilihan ganda dalam Mode Ujian Aman dengan jujur, tanpa bantuan AI atau membuka buku.",
+        "Keenam, ulangi sampai kamu percaya diri. Semangat, pasti bisa!"
+      ]
+    },
+    "layarBeranda": {
+      "id": "layarBeranda",
+      "file": "/audio/layar-beranda.wav",
+      "emosi": "ramah",
+      "kalimat": [
+        "Kamu sedang berada di layar utama Dunia Belajar Kotak.",
+        "Pilih Mulai Belajar untuk membuka 12 mata pelajaran kelas 9 semester genap, atau buka menu Cetak untuk mencetak Paket Belajar Hafalan."
+      ]
+    },
+    "layarMapel": {
+      "id": "layarMapel",
+      "file": "/audio/layar-mapel.wav",
+      "emosi": "ceria",
+      "kalimat": [
+        "Wah, lihat deretan dunia mata pelajaran ini!",
+        "Pilih salah satu mata pelajaran yang ingin kamu kuasai hari ini, dan kumpulkan bintang serta poin XP sebanyak mungkin."
+      ]
+    },
+    "layarBab": {
+      "id": "layarBab",
+      "file": "/audio/layar-bab.wav",
+      "emosi": "penasaran",
+      "kalimat": [
+        "Sekarang pilih bab semester genap yang ingin kamu pelajari.",
+        "Perhatikan tanda Persiapan Asesmen Akhir Jenjang agar kamu siap menghadapi ujian sekolah."
+      ]
+    },
+    "layarMateri": {
+      "id": "layarMateri",
+      "file": "/audio/layar-materi.wav",
+      "emosi": "tenang",
+      "kalimat": [
+        "Kamu masuk ke ruang materi! Mulailah dari Pertanyaan Pemantik, lalu pahami kotak Pengertian dan Contoh.",
+        "Kamu juga bisa menekan tombol Bacakan Materi agar aku membacakan poin inti dan kotak Hafalkan."
+      ]
+    },
+    "layarUraian": {
+      "id": "layarUraian",
+      "file": "/audio/layar-uraian.wav",
+      "emosi": "tenang",
+      "kalimat": [
+        "Ini adalah sepuluh soal uraian untuk melatih daya ingatmu.",
+        "Tutup dulu materinya, cetak lembar ini atau salin ke buku tulis, lalu tuliskan kembali hafalanmu dengan rapi!"
+      ]
+    },
+    "layarCetak": {
+      "id": "layarCetak",
+      "file": "/audio/layar-cetak.wav",
+      "emosi": "ramah",
+      "kalimat": [
+        "Di Pusat Cetak ini, semua dokumen sudah disiapkan rapi dalam ukuran A4 dan huruf Times New Roman sebelas poin.",
+        "Cobalah fitur Paket Belajar Hafalan untuk mencetak materi, soal uraian, dan lembar tulis ulang sekaligus."
+      ]
+    },
+    "ujianPembuka": {
+      "id": "ujianPembuka",
+      "file": "/audio/ujian-pembuka.wav",
+      "emosi": "tenang",
+      "kalimat": [
+        "Perhatian, kamu akan memasuki Mode Ujian Aman pilihan ganda!",
+        "Isi nama dan kelasmu terlebih dahulu. Selama ujian berlangsung, layar harus tetap penuh, jangan berpindah tab, dan jangan menyalin teks.",
+        "Kerjakan dengan jujur tanpa buku dan tanpa AI. Saat ujian dimulai, aku akan diam agar kamu bisa fokus penuh. Semoga sukses!"
+      ]
+    },
+    "ujianPeringatan1": {
+      "id": "ujianPeringatan1",
+      "file": "/audio/ujian-peringatan-1.wav",
+      "emosi": "lembut-tegas",
+      "kalimat": [
+        "Eh, pelanggaran pertama tercatat! Ayo kembali ke layar penuh dan fokus ke ujianmu, ya."
+      ]
+    },
+    "ujianPeringatan2": {
+      "id": "ujianPeringatan2",
+      "file": "/audio/ujian-peringatan-2.wav",
+      "emosi": "lembut-tegas",
+      "kalimat": [
+        "Hati-hati, ini peringatan terakhir! Jika keluar lagi, ujian akan otomatis dikunci dan dikumpulkan."
+      ]
+    },
+    "ujianTerkunci": {
+      "id": "ujianTerkunci",
+      "file": "/audio/ujian-terkunci.wav",
+      "emosi": "lembut",
+      "kalimat": [
+        "Batas pelanggaran tercapai sehingga ujian dikunci otomatis. Panggil guru jika perlu membuka kunci, ya."
+      ]
+    },
+    "hasilTinggi": {
+      "id": "hasilTinggi",
+      "file": "/audio/hasil-tinggi.wav",
+      "emosi": "bersemangat",
+      "kalimat": [
+        "Wah, hebat sekali! Nilaimu sangat memuaskan dan kamu meraih tiga bintang!",
+        "Pertahankan kebiasaan menghafal, menulis ulang, dan jujur saat ujian, ya!"
+      ]
+    },
+    "hasilSedang": {
+      "id": "hasilSedang",
+      "file": "/audio/hasil-sedang.wav",
+      "emosi": "menyemangati",
+      "kalimat": [
+        "Bagus! Usahamu sudah terlihat baik.",
+        "Yuk, cek pembahasan soal yang masih keliru, lalu baca ulang kotak Hafalkan supaya nilaimu makin tinggi!"
+      ]
+    },
+    "hasilRendah": {
+      "id": "hasilRendah",
+      "file": "/audio/hasil-rendah.wav",
+      "emosi": "lembut",
+      "kalimat": [
+        "Tidak apa-apa, belajar memang butuh proses!",
+        "Ayo coba lagi: baca ulang bagian Pengertian dan Hafalkan, kerjakan soal uraian dengan menulis ulang, lalu ulangi ujian ini."
+      ]
+    }
+  },
+  "subBab": {
+    "pai/bab-6/sub-1": {
+      "file": "/audio/sub-pai-6-1.wav",
+      "kalimat": [
+        "Ayo kita belajar Pendidikan Agama Islam Bab 6 tentang menjadi Khalifatullah fil Ard!",
+        "Kali ini kita membahas tanggung jawab menjaga kelestarian alam, termasuk sungai dan lingkungan hijau di sekitar Sidoarjo dan Porong."
+      ]
+    },
+    "pancasila/bab-4/sub-1": {
+      "file": "/audio/sub-pancasila-4-1.wav",
+      "kalimat": [
+        "Selamat datang di Pendidikan Pancasila Bab 4!",
+        "Kita akan mengenal cara menjaga tradisi, kearifan lokal, dan budaya bangsa dalam bingkai Bhinneka Tunggal Ika, dari Candi Pari hingga kerajinan lokal Sidoarjo."
+      ]
+    },
+    "bindo/bab-4/sub-1": {
+      "id": "bindo-4-1",
+      "file": "/audio/sub-bindo-4-1.wav",
+      "kalimat": [
+        "Halo! Di Bahasa Indonesia Bab 4, kita belajar mengubah hobi menjadi peluang karya lewat teks eksplanasi.",
+        "Kita akan menyimak contoh usaha kerupuk udang khas Sidoarjo dan memahami struktur sebab-akibatnya."
+      ]
+    },
+    "matematika/bab-3/sub-1": {
+      "file": "/audio/sub-matematika-3-1.wav",
+      "kalimat": [
+        "Siap berhitung di Matematika Bab 3? Kita akan mempelajari transformasi geometri: translasi atau pergeseran, dan refleksi atau pencerminan.",
+        "Perhatikan diagram koordinat Kartesius dan ikuti langkah perhitungannya pelan-pelan, ya!"
+      ]
+    },
+    "ipa/bab-5/sub-1": {
+      "file": "/audio/sub-ipa-5-1.wav",
+      "kalimat": [
+        "Seru nih! Di IPA Bab 5 kita mengamati reaksi-reaksi kimia di sekitar kita.",
+        "Mulai dari besi berkarat di daerah pesisir tambak Sidoarjo sampai gelembung gas dan perubahan warna di laboratorium."
+      ]
+    },
+    "ips/bab-3/sub-1": {
+      "file": "/audio/sub-ips-3-1.wav",
+      "kalimat": [
+        "Di IPS Bab 3, kita menjelajahi perkembangan ekonomi digital dan literasi finansial.",
+        "Kamu akan melihat bagaimana pengrajin tas Tanggulangin dan UMKM lokal memasarkan produk ke seluruh Indonesia secara aman."
+      ]
+    }
+  }
+}

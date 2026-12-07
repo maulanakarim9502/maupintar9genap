@@ -1,0 +1,590 @@
+{
+  "key": "ipa/bab-5/sub-1",
+  "mapelId": "ipa",
+  "mapel": "Ilmu Pengetahuan Alam (IPA)",
+  "babNo": 5,
+  "babJudul": "Reaksi-Reaksi Kimia dan Dinamikanya",
+  "subBabNo": 1,
+  "subBabJudul": "Reaksi Kimia, Ciri-Ciri, dan Jenis-Jenisnya",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemahaman IPA Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mengidentifikasi sifat dan karakteristik zat, membedakan perubahan fisika dan kimia, serta menjelaskan reaksi-reaksi kimia sederhana dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Menjelaskan pengertian reaksi kimia, reaktan (pereaksi), dan produk (hasil reaksi).",
+    "Mengidentifikasi empat ciri utama terjadinya reaksi kimia beserta contoh nyata.",
+    "Mengelompokkan jenis reaksi kimia sederhana (sintesis/kombinasi, dekomposisi/penguraian, pembakaran, dan reaksi penggantian)."
+  ],
+  "petaBab": [
+    {
+      "subBab": "5.1 Reaksi Kimia, Ciri-Ciri, dan Jenis-Jenisnya",
+      "cp": "Membedakan perubahan kimia dan fisika serta mengenali jenis reaksi kimia.",
+      "tujuan": "Menjelaskan ciri reaksi kimia, reaktan-produk, hukum kekekalan massa, dan jenis reaksi."
+    },
+    {
+      "subBab": "5.2 Asam, Basa, Indikator, dan Faktor Laju Reaksi",
+      "cp": "Mengidentifikasi sifat asam-basa larutan dan faktor laju reaksi.",
+      "tujuan": "Menentukan pH dengan indikator serta menganalisis pengaruh suhu, luas permukaan, dan konsentrasi."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Reaksi Kimia",
+      "arti": "Proses perubahan satu atau lebih zat (reaktan) menjadi zat baru (produk) yang memiliki sifat berbeda dari zat asalnya.",
+      "contohKalimat": "Perkaratan besi pada pagar rumah di pesisir tambak adalah contoh reaksi kimia."
+    },
+    {
+      "istilah": "Reaktan (Pereaksi)",
+      "arti": "Zat-zat awal yang mengalami perubahan sebelum reaksi kimia berlangsung (ditulis di sebelah kiri tanda panah).",
+      "contohKalimat": "Pada pembakaran karbon, karbon dan oksigen berperan sebagai reaktan."
+    },
+    {
+      "istilah": "Produk (Hasil Reaksi)",
+      "arti": "Zat-zat baru yang terbentuk setelah reaksi kimia terjadi (ditulis di sebelah kanan tanda panah).",
+      "contohKalimat": "Karbon dioksida dan uap air merupakan produk pembakaran sempurna gas elpiji."
+    },
+    {
+      "istilah": "Endapan (Presipitat)",
+      "arti": "Zat padat tidak larut yang terbentuk dan mengendap ketika dua larutan dicampurkan.",
+      "contohKalimat": "Terbentuknya endapan putih di dasar tabung reaksi menandakan terjadinya reaksi kimia."
+    },
+    {
+      "istilah": "Korosi",
+      "arti": "Kerusakan atau pengkaratan logam (seperti besi) akibat reaksi kimia dengan oksigen dan air/uap garam di lingkungan.",
+      "contohKalimat": "Udara lembap dan mengandung garam di sekitar tambak mempercepat korosi pada besi."
+    },
+    {
+      "istilah": "Eksoterm",
+      "arti": "Reaksi kimia yang melepaskan kalor (panas) ke lingkungan sehingga suhu sekitar meningkat.",
+      "contohKalimat": "Pembakaran kayu dan lilin merupakan reaksi eksoterm karena menghasilkan panas."
+    }
+  ],
+  "pemantik": [
+    "Mengapa pagar besi atau engsel pintu air di dekat kawasan tambak pesisir Sidoarjo lebih cepat berkarat dibandingkan besi yang dicat rapi di dalam ruangan?",
+    "Ketika tablet vitamin C dimasukkan ke dalam segelas air, muncul banyak gelembung gas. Apakah itu termasuk perubahan fisika atau reaksi kimia?",
+    "Bagaimana cara membedakan kertas yang digunting dengan kertas yang dibakar menjadi abu?"
+  ],
+  "pengertian": {
+    "definisi": "Reaksi kimia (perubahan kimia) adalah proses penataan ulang atom-atom dari zat awal (reaktan) menjadi zat baru (produk) yang memiliki susunan partikel dan sifat fisis-kimia berbeda, serta umumnya sulit dikembalikan ke bentuk semula secara fisis.",
+    "contoh": [
+      "Di rumah: pembakaran gas elpiji di kompor, besi yang berkarat karena hujan, nasi yang membusuk/basi, dan adonan roti yang mengembang oleh ragi.",
+      "Di sekolah: pencampuran cuka dengan soda kue yang menghasilkan gelembung gas karbon dioksida (CO₂) serta perubahan warna larutan indikator di laboratorium IPA.",
+      "Di lingkungan Sidoarjo/Porong: korosi pada logam dekat udara lembap pesisir tambak bandeng, proses fermentasi bahan pangan lokal (seperti tapai, tempe, dan kecap), serta fotosintesis pada tanaman bakau di pematang tambak."
+    ],
+    "penerapan": "Memahami reaksi kimia membantu kita mencegah perkaratan logam (dengan pengecatan/pelapisan oli), mengawetkan makanan secara aman, memasak secara higienis, dan merawat ekosistem bakau yang menyerap CO₂.",
+    "kaitanKonsep": "Pada setiap reaksi kimia dalam sistem tertutup berlaku Hukum Kekekalan Massa (Lavoisier): jumlah massa zat sebelum reaksi selalu sama dengan jumlah massa zat sesudah reaksi."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Empat Ciri Utama Terjadinya Reaksi Kimia"
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "ipa-5-1-img1"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Empat Tanda yang Dapat Diamati Saat Reaksi Kimia Berlangsung",
+      "kolom": ["Ciri Reaksi Kimia", "Penjelasan Singkat", "Contoh Nyata"],
+      "baris": [
+        ["1. Perubahan Warna", "Zat baru menyerap/memantulkan cahaya berbeda dari zat asal.", "Besi abu-abu menjadi karat cokelat kemerahan; potongan apel berubah kecokelatan; indikator berubah warna."],
+        ["2. Pembentukan Gas", "Muncul gelembung-gelembung gas atau bau khas zat baru.", "Soda kue + cuka menghasilkan gas CO₂; tablet effervescent dalam air."],
+        ["3. Perubahan Suhu / Energi", "Melepas panas (eksoterm) atau menyerap panas (endoterm), kadang disertai cahaya.", "Lilin/kayu menyala (eksoterm); reaksi asam sitrat + soda kue terasa dingin (endoterm)."],
+        ["4. Pembentukan Endapan", "Dua larutan bening dicampur menghasilkan padatan tak larut.", "Air kapur jernih ditiup (CO₂) menjadi keruh/mengendap CaCO₃."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Persamaan Reaksi dan Hukum Kekekalan Massa"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Bentuk Umum Persamaan Reaksi Kimia",
+      "isi": "Reaktan (Pereaksi)  ──────►  Produk (Hasil Reaksi)\nContoh:  2 H₂ + O₂  ──────►  2 H₂O",
+      "keterangan": "Tanda panah (→) dibaca 'bereaksi menghasilkan'. Jumlah atom setiap unsur di kiri dan kanan harus setara."
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Menurut Antoine Lavoisier (Hukum Kekekalan Massa), dalam sistem tertutup atom tidak diciptakan maupun dimusnahkan, melainkan hanya ditata ulang. Jadi, jika 12 gram karbon bereaksi habis dengan 32 gram oksigen membentuk karbon dioksida dalam wadah tertutup, maka massa karbon dioksida yang dihasilkan tepat 12 + 32 = 44 gram."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Jenis-Jenis Reaksi Kimia Sederhana"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Pengelompokan Reaksi Kimia Kelas IX",
+      "kolom": ["Jenis Reaksi", "Pola Umum", "Contoh"],
+      "baris": [
+        ["Sintesis (Kombinasi)", "A + B → AB", "2 H₂ + O₂ → 2 H₂O (pembentukan air); perkaratan besi."],
+        ["Dekomposisi (Penguraian)", "AB → A + B", "Elektrolisis air: 2 H₂O → 2 H₂ + O₂."],
+        ["Pembakaran (Oksidasi cepat)", "Bahan bakar + O₂ → oksida + panas", "Pembakaran metana/elpiji: CH₄ + 2 O₂ → CO₂ + 2 H₂O."],
+        ["Penggantian Tunggal", "A + BC → AC + B", "Paku besi (Fe) dalam larutan tembaga sulfat (CuSO₄)."],
+        ["Netralisasi (Asam-Basa)", "Asam + Basa → Garam + Air", "HCl + NaOH → NaCl + H₂O; obat maag menetralkan asam lambung."]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "ipa-5-1-img2"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengapa Logam Cepat Berkarat di Dekat Tambak Pesisir?",
+      "isi": "Di wilayah pesisir Sidoarjo yang memiliki banyak tambak bandeng berair payau, udara mengandung uap air tinggi dan partikel garam (elektrolit). Garam mempercepat reaksi oksidasi antara besi (Fe), oksigen (O₂), dan air (H₂O) membentuk karat (Fe₂O₃·xH₂O). Karena itu, warga melindungi pintu air dan peralatan logam dengan cat antikarat, minyak pelumas, atau menggunakan bahan kayu/plastik tahan korosi."
+    }
+  ],
+  "hafalkan": [
+    "Reaksi kimia adalah proses perubahan zat awal (reaktan) menjadi zat baru (produk) yang sifatnya berbeda dari zat asalnya.",
+    "Reaktan ditulis di kiri tanda panah, sedangkan produk ditulis di kanan tanda panah (Reaktan → Produk).",
+    "Empat ciri reaksi kimia: (1) perubahan warna, (2) pembentukan gas, (3) perubahan suhu/energi (eksoterm/endoterm), dan (4) pembentukan endapan.",
+    "Reaksi eksoterm melepas panas ke lingkungan (suhu naik); reaksi endoterm menyerap panas dari lingkungan (suhu turun).",
+    "Hukum Kekekalan Massa (Lavoisier): dalam sistem tertutup, total massa reaktan sama dengan total massa produk.",
+    "Lima jenis reaksi kimia: sintesis (A+B→AB), dekomposisi (AB→A+B), pembakaran (+O₂), penggantian tunggal (A+BC→AC+B), dan netralisasi (asam+basa→garam+air).",
+    "Perkaratan besi (korosi) disebabkan reaksi besi dengan oksigen dan air, dipercepat oleh udara lembap dan garam; dicegah dengan pengecatan, pelapisan seng (galvanisasi), atau pelumasan."
+  ],
+  "tahukahKamu": "Tanaman bakau (mangrove) di tepi tambak pesisir Sidoarjo setiap siang hari menjalankan salah satu reaksi kimia terpenting di bumi: fotosintesis! Dengan bantuan cahaya matahari, daun mengubah karbon dioksida (CO₂) dan air (H₂O) menjadi glukosa (C₆H₁₂O₆) serta oksigen (O₂).",
+  "rangkuman": [
+    "Reaksi kimia menghasilkan zat baru dengan sifat berbeda, tidak seperti perubahan fisika (mencair, menguap, menggunting).",
+    "Reaksi kimia dapat dikenali dari perubahan warna, timbulnya gas, perubahan suhu, atau terbentuknya endapan.",
+    "Total massa zat tetap kekal sebelum dan sesudah reaksi dalam sistem tertutup (Hukum Lavoisier).",
+    "Korosi besi dapat diperlambat dengan melapisi permukaan logam agar tidak bersentuhan langsung dengan air dan oksigen."
+  ],
+  "gambar": [
+    {
+      "id": "ipa-5-1-img1",
+      "file": "/src/assets/images/ipa_reaksi_kimia_1796637555252.jpg",
+      "caption": "Ilustrasi empat contoh ciri reaksi kimia (kiri ke kanan): pembentukan gelembung gas, perkaratan paku besi, perubahan warna larutan, dan pembakaran lilin.",
+      "alt": "Ilustrasi bersih empat contoh reaksi kimia pada latar putih: gelas berisi gelembung gas, paku bersih vs berkarat, dua tabung reaksi berwarna kuning dan biru, serta lilin menyala.",
+      "prompt": "Clean semi-realistic scientific textbook illustration showing four clear chemistry examples on pure white background: fizzing glass, shiny vs rusted nail, color-changing test tubes, lit candle, no text.",
+      "model": "gemini-2.5-flash-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    },
+    {
+      "id": "ipa-5-1-img2",
+      "file": "/src/assets/images/ipa_tambak_pesisir_1796637557348.jpg",
+      "caption": "Ilustrasi ekosistem tambak bandeng pesisir berair payau dengan tanaman bakau dan pintu air kayu sebagai konteks lokal Sidoarjo.",
+      "alt": "Ilustrasi tambak ikan bandeng tenang di wilayah delta dengan deretan pohon bakau hijau dan pintu air kayu sederhana.",
+      "prompt": "Clean semi-realistic educational textbook illustration of a calm coastal milkfish aquaculture pond bordered by mangrove trees and wooden sluice gate, no text.",
+      "model": "gemini-2.5-flash-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 5 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Ilmu Pengetahuan Alam",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Seru nih! Di IPA Bab 5 kita mengamati reaksi-reaksi kimia di sekitar kita. Mulai dari besi berkarat di daerah pesisir tambak Sidoarjo sampai gelembung gas dan perubahan warna di laboratorium.",
+  "pilgan": [
+    {
+      "id": "ipa-5-1-pg-01",
+      "indikator": "Membedakan zat reaktan dan produk.",
+      "soal": "Dalam persamaan reaksi kimia, zat-zat awal yang ditulis di sebelah kiri tanda panah disebut ....",
+      "pilihan": {
+        "A": "produk",
+        "B": "endapan",
+        "C": "reaktan",
+        "D": "katalis"
+      },
+      "kunci": "C",
+      "pembahasan": "Reaktan (pereaksi) adalah zat awal sebelum reaksi berlangsung dan selalu ditulis di kiri tanda panah.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-5-1-pg-02",
+      "indikator": "Membedakan perubahan kimia dan perubahan fisika.",
+      "soal": "Peristiwa berikut yang merupakan reaksi kimia adalah ....",
+      "pilihan": {
+        "A": "es batu mencair di dalam gelas",
+        "B": "paku besi berkarat karena sering terkena hujan",
+        "C": "kertas digunting menjadi potongan kecil",
+        "D": "gula pasir dilarutkan ke dalam air hangat"
+      },
+      "kunci": "B",
+      "pembahasan": "Perkaratan besi menghasilkan zat baru (oksida besi/karat) dengan sifat berbeda; tiga pilihan lain hanya perubahan fisika.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-5-1-pg-03",
+      "indikator": "Menyebutkan arti reaksi eksoterm.",
+      "soal": "Reaksi kimia yang melepaskan kalor (panas) ke lingkungan sehingga suhu sekitar naik disebut reaksi ....",
+      "pilihan": {
+        "A": "eksoterm",
+        "B": "endoterm",
+        "C": "sublimasi",
+        "D": "kondensasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Eksoterm ('ekso' = keluar, 'term' = panas) melepaskan energi panas ke lingkungan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-5-1-pg-04",
+      "indikator": "Menyebutkan zat padat hasil pencampuran dua larutan.",
+      "soal": "Zat padat tidak larut yang terbentuk ketika dua larutan dicampurkan disebut ....",
+      "pilihan": {
+        "A": "uap",
+        "B": "pelarut",
+        "C": "indikator",
+        "D": "endapan"
+      },
+      "kunci": "D",
+      "pembahasan": "Endapan (presipitat) adalah padatan baru yang tidak larut dan menjadi salah satu ciri reaksi kimia.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-5-1-pg-05",
+      "indikator": "Mengidentifikasi ilmuwan perumus Hukum Kekekalan Massa.",
+      "soal": "Hukum Kekekalan Massa yang menyatakan bahwa massa zat sebelum dan sesudah reaksi dalam wadah tertutup selalu sama dikemukakan oleh ....",
+      "pilihan": {
+        "A": "Isaac Newton",
+        "B": "Antoine Lavoisier",
+        "C": "Gregor Mendel",
+        "D": "Archimedes"
+      },
+      "kunci": "B",
+      "pembahasan": "Antoine Lavoisier merumuskan Hukum Kekekalan Massa pada reaksi kimia dalam sistem tertutup.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-5-1-pg-06",
+      "indikator": "Mengenali gas hasil reaksi cuka dan soda kue.",
+      "soal": "Ketika cuka dicampur dengan soda kue, muncul banyak gelembung gas yang merupakan gas ....",
+      "pilihan": {
+        "A": "karbon dioksida (CO₂)",
+        "B": "helium (He)",
+        "C": "neon (Ne)",
+        "D": "argon (Ar)"
+      },
+      "kunci": "A",
+      "pembahasan": "Asam asetat (cuka) bereaksi dengan natrium bikarbonat (soda kue) menghasilkan gas karbon dioksida (CO₂).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-07",
+      "indikator": "Mengidentifikasi jenis reaksi sintesis.",
+      "soal": "Persamaan reaksi 2 H₂ + O₂ → 2 H₂O termasuk jenis reaksi ....",
+      "pilihan": {
+        "A": "dekomposisi",
+        "B": "netralisasi",
+        "C": "penggantian tunggal",
+        "D": "sintesis (kombinasi)"
+      },
+      "kunci": "D",
+      "pembahasan": "Dua zat sederhana (H₂ dan O₂) bergabung membentuk satu senyawa baru (H₂O), pola A + B → AB (sintesis).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-08",
+      "indikator": "Mengidentifikasi jenis reaksi dekomposisi.",
+      "soal": "Penguraian air menggunakan arus listrik dengan persamaan 2 H₂O → 2 H₂ + O₂ merupakan contoh reaksi ....",
+      "pilihan": {
+        "A": "pembakaran",
+        "B": "sintesis",
+        "C": "dekomposisi (penguraian)",
+        "D": "netralisasi"
+      },
+      "kunci": "C",
+      "pembahasan": "Satu senyawa (H₂O) diuraikan menjadi dua zat lebih sederhana (H₂ dan O₂), pola AB → A + B (dekomposisi).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-09",
+      "indikator": "Mengidentifikasi hasil reaksi netralisasi.",
+      "soal": "Reaksi netralisasi antara larutan asam dan larutan basa akan menghasilkan ....",
+      "pilihan": {
+        "A": "garam dan air",
+        "B": "oksigen dan logam",
+        "C": "karbon dan belerang",
+        "D": "minyak dan alkohol"
+      },
+      "kunci": "A",
+      "pembahasan": "Reaksi umum netralisasi: Asam + Basa → Garam + Air (contoh: HCl + NaOH → NaCl + H₂O).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-10",
+      "indikator": "Menjelaskan ciri reaksi saat air kapur ditiup.",
+      "soal": "Air kapur jernih yang ditiup dengan sedotan menjadi keruh dan membentuk padatan putih CaCO₃. Ciri reaksi kimia yang tampak adalah ....",
+      "pilihan": {
+        "A": "timbulnya nyala api",
+        "B": "pembentukan endapan",
+        "C": "penurunan massa total",
+        "D": "pencairan padatan es"
+      },
+      "kunci": "B",
+      "pembahasan": "CO₂ dari napas bereaksi dengan air kapur Ca(OH)₂ membentuk endapan putih CaCO₃ yang membuat larutan keruh.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-11",
+      "indikator": "Menentukan dua zat utama penyebab korosi besi.",
+      "soal": "Dua faktor utama di udara terbuka yang menyebabkan paku besi mengalami korosi (berkarat) adalah ....",
+      "pilihan": {
+        "A": "gas nitrogen dan cahaya lampu",
+        "B": "gas helium dan debu kering",
+        "C": "oksigen (O₂) dan air/uap air (H₂O)",
+        "D": "karbon dioksida kering dan pasir"
+      },
+      "kunci": "C",
+      "pembahasan": "Besi berkarat saat bereaksi dengan oksigen dan air membentuk oksida besi terhidrasi (Fe₂O₃·xH₂O).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-12",
+      "indikator": "Memilih cara pencegahan korosi.",
+      "soal": "Cara berikut yang tepat untuk mencegah perkaratan pada pagar besi sekolah adalah ....",
+      "pilihan": {
+        "A": "menyiram pagar dengan air garam setiap pagi",
+        "B": "merendam bagian bawah pagar di parit",
+        "C": "menggosok pagar dengan cuka pekat",
+        "D": "melapisi permukaan pagar dengan cat antikarat secara merata"
+      },
+      "kunci": "D",
+      "pembahasan": "Cat menghalangi kontak langsung antara permukaan besi dengan oksigen dan air.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-13",
+      "indikator": "Menghitung massa produk berdasarkan Hukum Lavoisier.",
+      "soal": "Sebanyak 12 gram karbon dibakar sempurna dengan 32 gram oksigen di dalam tabung tertutup. Massa gas karbon dioksida yang terbentuk adalah ....",
+      "pilihan": {
+        "A": "20 gram",
+        "B": "44 gram",
+        "C": "32 gram",
+        "D": "64 gram"
+      },
+      "kunci": "B",
+      "pembahasan": "Menurut Hukum Kekekalan Massa: massa produk = massa reaktan = 12 g + 32 g = 44 gram.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-14",
+      "indikator": "Mengenali contoh reaksi endoterm.",
+      "soal": "Saat mencampurkan serbuk asam sitrat dan soda kue di dalam sedikit air, dinding gelas terasa lebih dingin di tangan. Reaksi tersebut bersifat ....",
+      "pilihan": {
+        "A": "endoterm karena menyerap kalor dari lingkungan",
+        "B": "eksoterm karena melepas kalor ke lingkungan",
+        "C": "pembakaran sempurna karena menghasilkan api",
+        "D": "perubahan fisika karena suhu turun"
+      },
+      "kunci": "A",
+      "pembahasan": "Gelas terasa dingin menandakan sistem reaksi menyerap kalor dari lingkungan (endoterm).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-5-1-pg-15",
+      "indikator": "Menganalisis faktor garam pada korosi di tambak Sidoarjo (HOTS).",
+      "stimulus": "Pak Budi memiliki dua gembok besi sejenis. Gembok I dipasang di pintu gudang dekat tambak bandeng air payau di pesisir Sidoarjo, sedangkan Gembok II dipasang di lemari kelas yang kering dan tertutup. Setelah 4 bulan, Gembok I jauh lebih banyak berkarat.",
+      "soal": "Alasan ilmiah paling tepat yang menjelaskan perbedaan tersebut adalah ....",
+      "pilihan": {
+        "A": "Gembok I terkena angin sehingga massanya menghilang",
+        "B": "lemari kelas menghasilkan gas oksigen murni yang menahan karat",
+        "C": "udara di sekitar tambak lebih lembap dan mengandung partikel garam yang mempercepat oksidasi besi",
+        "D": "air payau mengubah besi menjadi kayu secara perlahan"
+      },
+      "kunci": "C",
+      "pembahasan": "Kelembapan tinggi dan elektrolit garam dari air payau mempercepat reaksi elektrokimia korosi pada besi.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipa-5-1-pg-16",
+      "indikator": "Menyelesaikan soal Hukum Lavoisier dengan zat sisa (HOTS).",
+      "soal": "Di dalam wadah tertutup, 14 gram besi dipanaskan bersama 8 gram belerang sehingga keduanya habis bereaksi membentuk senyawa besi sulfida. Jika suatu percobaan lain menghasilkan 44 gram besi sulfida dengan perbandingan yang sama, massa besi yang bereaksi adalah ....",
+      "pilihan": {
+        "A": "14 gram",
+        "B": "16 gram",
+        "C": "22 gram",
+        "D": "28 gram"
+      },
+      "kunci": "D",
+      "pembahasan": "14 g Fe + 8 g S = 22 g FeS. Untuk 44 g FeS (2 kali lipat), dibutuhkan 2 × 14 g = 28 gram besi.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipa-5-1-pg-17",
+      "indikator": "Mengevaluasi alasan pengurangan massa pada pembakaran terbuka (HOTS).",
+      "stimulus": "Ketika selembar kertas bermassa 5 gram dibakar di udara terbuka, massa abu yang tersisa hanya 1 gram.",
+      "soal": "Apakah peristiwa tersebut melanggar Hukum Kekekalan Massa? Mengapa?",
+      "pilihan": {
+        "A": "Tidak melanggar, karena 4 gram lainnya berubah menjadi gas CO₂ dan uap air yang terlepas ke udara",
+        "B": "Melanggar, karena api memusnahkan atom-atom kertas hingga lenyap",
+        "C": "Tidak melanggar, karena abu selalu memiliki massa lebih berat daripada kertas",
+        "D": "Melanggar, karena Hukum Lavoisier hanya berlaku untuk logam besi"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada sistem terbuka, produk gas (CO₂ dan uap air) lepas ke udara sehingga tidak ikut tertimbang bersama abu.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipa-5-1-pg-18",
+      "indikator": "Menganalisis persamaan reaksi fotosintesis (HOTS).",
+      "soal": "Pada reaksi fotosintesis di daun bakau: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂, yang berperan sebagai produk adalah ....",
+      "pilihan": {
+        "A": "karbon dioksida dan air",
+        "B": "glukosa (C₆H₁₂O₆) dan oksigen (O₂)",
+        "C": "cahaya matahari dan klorofil saja",
+        "D": "karbon dioksida dan oksigen"
+      },
+      "kunci": "B",
+      "pembahasan": "Zat di sebelah kanan tanda panah (C₆H₁₂O₆ dan O₂) adalah produk hasil fotosintesis.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipa-5-1-pg-19",
+      "indikator": "Membandingkan dua proses pengolahan makanan (HOTS).",
+      "stimulus": "Perhatikan dua aktivitas di dapur: (X) merebus air hingga mendidih menghasilkan uap, (Y) memfermentasi kedelai dengan ragi hingga menjadi tempe.",
+      "soal": "Pengelompokan yang benar untuk aktivitas (X) dan (Y) adalah ....",
+      "pilihan": {
+        "A": "keduanya adalah reaksi kimia",
+        "B": "keduanya adalah perubahan fisika",
+        "C": "(X) perubahan fisika, (Y) reaksi kimia",
+        "D": "(X) reaksi kimia, (Y) perubahan fisika"
+      },
+      "kunci": "C",
+      "pembahasan": "Air mendidih tetap berwujud H₂O (fisika), sedangkan fermentasi kedelai mengubah senyawa kimia menjadi zat baru (kimia).",
+      "level": "sulit"
+    },
+    {
+      "id": "ipa-5-1-pg-20",
+      "indikator": "Menganalisis penggunaan obat maag (HOTS).",
+      "soal": "Obat maag (antasida) yang bersifat basa diminum saat asam lambung (HCl) berlebih. Prinsip reaksi kimia yang dimanfaatkan adalah ....",
+      "pilihan": {
+        "A": "pembakaran cepat",
+        "B": "korosi logam",
+        "C": "dekomposisi termal",
+        "D": "netralisasi asam-basa"
+      },
+      "kunci": "D",
+      "pembahasan": "Basa lemah dalam antasida menetralkan kelebihan asam lambung HCl membentuk garam dan air.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipa-5-1-ur-01",
+      "indikator": "Menuliskan kembali pengertian reaksi kimia dan 3 contohnya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian reaksi kimia, lalu sebutkan 3 contoh reaksi kimia yang kamu temui di rumah, sekolah, dan lingkungan sekitar Sidoarjo!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "Reaksi kimia adalah proses perubahan zat awal (reaktan) menjadi zat baru (produk) dengan sifat berbeda akibat penataan ulang atom. Contoh: rumah (pembakaran gas elpiji/nasi basi), sekolah (cuka + soda kue menghasilkan gas CO₂), lingkungan Sidoarjo (korosi besi dekat tambak/fermentasi tempe/fotosintesis bakau).",
+      "pedoman": "Pengertian tepat = 6 poin; 3 contoh benar = 6 poin."
+    },
+    {
+      "id": "ipa-5-1-ur-02",
+      "indikator": "Menuliskan kembali 4 ciri utama reaksi kimia.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan dan jelaskan kembali 4 ciri utama terjadinya reaksi kimia beserta masing-masing 1 contoh!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "1) Perubahan warna (besi berkarat/apel kecokelatan); 2) Pembentukan gas (cuka + soda kue → CO₂); 3) Perubahan suhu/energi (lilin menyala eksoterm / asam sitrat+soda kue endoterm); 4) Pembentukan endapan (air kapur ditiup menjadi keruh CaCO₃).",
+      "pedoman": "Setiap ciri + contoh benar = 3 poin (4 × 3 = 12 poin)."
+    },
+    {
+      "id": "ipa-5-1-ur-03",
+      "indikator": "Menuliskan kembali perbedaan reaktan dan produk.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan antara reaktan dan produk dalam persamaan reaksi kimia, serta posisinya terhadap tanda panah!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Reaktan (pereaksi) adalah zat awal sebelum reaksi, ditulis di kiri tanda panah. Produk (hasil reaksi) adalah zat baru sesudah reaksi, ditulis di kanan tanda panah.",
+      "pedoman": "Reaktan + posisi = 4 poin; produk + posisi = 4 poin."
+    },
+    {
+      "id": "ipa-5-1-ur-04",
+      "indikator": "Menuliskan kembali perbedaan eksoterm dan endoterm.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan reaksi eksoterm dan reaksi endoterm disertai masing-masing 1 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Eksoterm melepaskan kalor ke lingkungan sehingga suhu sekitar naik (contoh: pembakaran lilin/kayu). Endoterm menyerap kalor dari lingkungan sehingga suhu sekitar turun (contoh: campuran asam sitrat dan soda kue dalam air).",
+      "pedoman": "Eksoterm + contoh = 5 poin; endoterm + contoh = 5 poin."
+    },
+    {
+      "id": "ipa-5-1-ur-05",
+      "indikator": "Menuliskan kembali bunyi Hukum Kekekalan Massa.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali bunyi Hukum Kekekalan Massa (Antoine Lavoisier)!",
+      "skor": 8,
+      "jumlahGaris": 2,
+      "kunci": "Dalam suatu reaksi kimia pada sistem tertutup, jumlah massa zat sebelum reaksi (reaktan) selalu sama dengan jumlah massa zat sesudah reaksi (produk).",
+      "pedoman": "Menyebut sistem tertutup dan kesamaan massa reaktan = produk (8 poin)."
+    },
+    {
+      "id": "ipa-5-1-ur-06",
+      "indikator": "Menuliskan kembali 4 jenis reaksi kimia dan pola umumnya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 jenis reaksi kimia sederhana (sintesis, dekomposisi, penggantian tunggal, netralisasi) beserta pola umumnya!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "1) Sintesis: A + B → AB; 2) Dekomposisi: AB → A + B; 3) Penggantian tunggal: A + BC → AC + B; 4) Netralisasi: Asam + Basa → Garam + Air.",
+      "pedoman": "Setiap jenis + pola benar = 3 poin (4 × 3 = 12 poin)."
+    },
+    {
+      "id": "ipa-5-1-ur-07",
+      "indikator": "Menghitung massa zat dengan Hukum Lavoisier.",
+      "tipeTulisKembali": false,
+      "soal": "Sebanyak 24 gram magnesium bereaksi habis dengan 16 gram oksigen dalam wadah tertutup membentuk magnesium oksida. Berapa gram magnesium oksida yang terbentuk? Tuliskan langkahnya!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Massa MgO = massa Mg + massa O₂ = 24 g + 16 g = 40 gram.",
+      "pedoman": "Rumus Lavoisier = 4 poin; hasil 40 gram benar = 4 poin."
+    },
+    {
+      "id": "ipa-5-1-ur-08",
+      "indikator": "Menjelaskan sebab-akibat korosi di pesisir tambak Sidoarjo.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa logam besi pada peralatan tambak di wilayah pesisir Sidoarjo lebih cepat berkarat, dan sebutkan 2 cara mencegahnya!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Karena udara pesisir lembap (tinggi uap air) dan mengandung partikel garam (elektrolit) yang mempercepat reaksi besi dengan oksigen dan air. Pencegahan: pengecatan antikarat, pelumasan oli/gemuk, pelapisan seng (galvanisasi), atau mengganti dengan kayu/plastik tahan air payau.",
+      "pedoman": "Alasan tepat = 6 poin; 2 cara pencegahan = 4 poin."
+    },
+    {
+      "id": "ipa-5-1-ur-09",
+      "indikator": "Menjelaskan alasan kertas terbakar terasa lebih ringan.",
+      "tipeTulisKembali": false,
+      "soal": "Selembar kertas 10 gram dibakar di tempat terbuka menyisakan 2 gram abu. Jelaskan mengapa hal ini TIDAK melanggar Hukum Kekekalan Massa!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena pembakaran terjadi di tempat terbuka. Sisa 8 gram tidak hilang, melainkan berubah menjadi produk gas (karbon dioksida dan uap air) yang terlepas ke udara sehingga tidak ikut tertimbang.",
+      "pedoman": "Menjelaskan sistem terbuka + 8 gram menjadi gas/uap air = 10 poin."
+    },
+    {
+      "id": "ipa-5-1-ur-10",
+      "indikator": "Membedakan perubahan fisika dan kimia pada contoh baru.",
+      "tipeTulisKembali": false,
+      "soal": "Kelompokkan peristiwa berikut ke dalam perubahan fisika atau reaksi kimia disertai alasan singkat: (a) mentega meleleh di wajan, (b) kayu dibakar menjadi arang!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "(a) Mentega meleleh = perubahan fisika, karena hanya berubah wujud padat ke cair tanpa membentuk zat baru. (b) Kayu menjadi arang = reaksi kimia, karena terbentuk zat baru (arang/karbon, gas) yang sifatnya berbeda dan tidak bisa kembali menjadi kayu.",
+      "pedoman": "Bagian (a) benar + alasan = 5 poin; bagian (b) benar + alasan = 5 poin."
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "key": "pai/bab-6/sub-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 6,
+  "babJudul": "Menjadi Khalifatullah fil Ard Penebar Kasih Sayang",
+  "subBabNo": 1,
+  "subBabJudul": "Menjaga Alam dan Lingkungan sebagai Khalifatullah fil Ard",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Al-Qur'an dan Hadis Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik memahami ayat Al-Qur'an dan hadis tentang pelestarian alam serta menerapkan nilai rahmatan lil 'alamin dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Menjelaskan makna khalifatullah fil ard dan prinsip rahmatan lil 'alamin secara tepat.",
+    "Mengidentifikasi isi kandungan QS. al-Baqarah/2: 30, QS. ar-Rum/30: 41, dan QS. al-Qasas/28: 77 tentang pelestarian lingkungan.",
+    "Merancang contoh perilaku nyata menjaga kelestarian alam di rumah, sekolah, dan wilayah Sidoarjo/Porong."
+  ],
+  "petaBab": [
+    {
+      "subBab": "6.1 Menjaga Alam dan Lingkungan sebagai Khalifatullah fil Ard",
+      "cp": "Memahami dalil dan tanggung jawab manusia sebagai khalifah di bumi.",
+      "tujuan": "Menjelaskan makna khalifah, kandungan ayat pelestarian alam, dan aksi nyata ramah lingkungan."
+    },
+    {
+      "subBab": "6.2 Hukum Bacaan Mad dalam Ayat Pelestarian Alam",
+      "cp": "Membaca ayat Al-Qur'an sesuai kaidah ilmu tajwid dengan tartil.",
+      "tujuan": "Membedakan mad tabi'i dan mad far'i pada ayat-ayat tentang kelestarian bumi."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Khalifatullah fil Ard",
+      "arti": "Wakil atau pengemban amanah Allah Swt. di muka bumi untuk mengelola, memakmurkan, dan menjaganya.",
+      "contohKalimat": "Sebagai khalifatullah fil ard, pelajar wajib menjaga kebersihan kelas dan tidak merusak tanaman."
+    },
+    {
+      "istilah": "Amanah",
+      "arti": "Titipan atau kepercayaan yang wajib dijaga dan dipertanggungjawabkan.",
+      "contohKalimat": "Air bersih dan tanah subur merupakan amanah dari Allah Swt. untuk generasi sekarang dan mendatang."
+    },
+    {
+      "istilah": "Rahmatan lil 'Alamin",
+      "arti": "Kasih sayang bagi seluruh alam semesta, meliputi manusia, hewan, tumbuhan, dan lingkungan.",
+      "contohKalimat": "Menanam pohon bakau di pesisir tambak adalah wujud sikap rahmatan lil 'alamin."
+    },
+    {
+      "istilah": "Fasad",
+      "arti": "Kerusakan moral maupun kerusakan alam akibat perbuatan manusia yang melampaui batas.",
+      "contohKalimat": "Membuang sampah ke Sungai Porong termasuk perbuatan yang menimbulkan fasad di lingkungan."
+    },
+    {
+      "istilah": "Israf",
+      "arti": "Sikap berlebih-lebihan atau boros dalam menggunakan sumber daya, seperti air dan makanan.",
+      "contohKalimat": "Islam melarang israf, termasuk menyalakan keran air wudu terlalu besar tanpa henti."
+    },
+    {
+      "istilah": "Ihsan",
+      "arti": "Berbuat baik secara sungguh-sungguh kepada Allah Swt., sesama manusia, dan seluruh makhluk.",
+      "contohKalimat": "Merawat hewan peliharaan dengan memberi makan cukup merupakan bagian dari ihsan."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu melihat aliran Sungai Porong atau saluran irigasi di sekitar Sidoarjo saat musim hujan? Apa dampaknya jika warga membuang sampah sembarangan ke sana?",
+    "Mengapa Allah Swt. memberi amanah pengelolaan bumi kepada manusia, bukan kepada makhluk lain?",
+    "Kebiasaan sederhana apa yang bisa kamu lakukan mulai hari ini di sekolah agar bumi tetap lestari?"
+  ],
+  "pengertian": {
+    "definisi": "Khalifatullah fil ard adalah kedudukan manusia sebagai pengemban amanah Allah Swt. di muka bumi untuk mengelola, memanfaatkan secara bijak, memakmurkan, serta melestarikan alam dan seluruh makhluk hidup tanpa menimbulkan kerusakan (fasad).",
+    "contoh": [
+      "Di rumah: mematikan lampu saat siang hari, mengambil air wudu secukupnya (menghindari israf), dan memilah sampah organik serta anorganik.",
+      "Di sekolah: mengikuti program penghijauan halaman sekolah, membawa botol minum isi ulang untuk mengurangi plastik sekali pakai, dan menjaga kebersihan taman.",
+      "Di lingkungan Sidoarjo/Porong: ikut kerja bakti membersihkan saluran air menuju Sungai Porong, tidak membuang limbah rumah tangga ke sungai, serta mendukung penanaman pohon peneduh dan bakau di kawasan pesisir tambak."
+    ],
+    "penerapan": "Nilai kekhalifahan diterapkan dalam kebiasaan konsumsi harian: membeli seperlunya, menghabiskan makanan, merawat fasilitas umum, menyayangi hewan, dan menanam pohon sebagai sedekah jariyah lingkungan.",
+    "kaitanKonsep": "Konsep khalifatullah fil ard berkaitan erat dengan tauhid (menyadari bumi milik Allah Swt.), akhlak mulia (ihsan dan larangan israf), serta ilmu pengetahuan alam (keseimbangan ekosistem dan mitigasi pencemaran)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Landasan Al-Qur'an tentang Amanah Menjaga Bumi"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Ayo kita pahami mengapa menjaga lingkungan dalam Islam bukan sekadar aturan sosial, melainkan bagian dari ibadah. Dalam Al-Qur'an, Allah Swt. secara tegas menetapkan manusia sebagai khalifah di bumi. Tugas khalifah bukanlah menguasai alam semaunya, melainkan merawat keseimbangannya agar bermanfaat bagi seluruh makhluk secara adil dan berkelanjutan."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan Ayat Al-Qur'an tentang Pelestarian Alam",
+      "kolom": ["Surat & Ayat", "Pokok Kandungan", "Sikap yang Diharapkan"],
+      "baris": [
+        [
+          "QS. al-Baqarah/2: 30",
+          "Allah Swt. menyampaikan kepada malaikat bahwa Dia menjadikan manusia sebagai khalifah di bumi.",
+          "Menyadari kehormatan manusia dengan bertanggung jawab menjaga keteraturan dan kedamaian."
+        ],
+        [
+          "QS. ar-Rum/30: 41",
+          "Kerusakan (fasad) di darat dan di laut tampak akibat ulah tangan manusia agar mereka kembali ke jalan benar.",
+          "Introspeksi diri, menghentikan pencemaran, dan memperbaiki lingkungan yang rusak."
+        ],
+        [
+          "QS. al-Qasas/28: 77",
+          "Perintah menyeimbangkan urusan akhirat dan dunia, berbuat baik (ihsan), serta larangan berbuat kerusakan di bumi.",
+          "Memanfaatkan sumber daya alam secara produktif sekaligus menjaga kelestariannya."
+        ],
+        [
+          "QS. al-A'raf/7: 56",
+          "Larangan membuat kerusakan di muka bumi setelah Allah Swt. memperbaikinya.",
+          "Memelihara sungai, sawah, tambak, dan ruang terbuka hijau yang sudah seimbang."
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "pai-6-1-img1"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Empat Prinsip Utama Khalifatullah fil Ard"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Agar peran sebagai khalifah berjalan seimbang, ajaran Islam memberikan rambu-rambu yang jelas. Manusia dibekali akal, ilmu, dan nurani sehingga mampu mempertimbangkan dampak jangka panjang dari setiap tindakannya terhadap lingkungan sekitar."
+    },
+    {
+      "tipe": "daftar",
+      "urut": true,
+      "judul": "Prinsip Pengelolaan Alam dalam Islam:",
+      "item": [
+        "Prinsip Amanah dan Tanggung Jawab: alam adalah titipan Allah Swt. yang kelak dimintai pertanggungjawaban, bukan milik pribadi yang boleh dirusak.",
+        "Prinsip Keseimbangan (Tawazun): pemanfaatan hasil bumi seperti air, ikan tambak, dan hasil pertanian harus memberi ruang bagi alam untuk pulih.",
+        "Prinsip Anti-Boros (Larangan Israf): menggunakan air, listrik, kertas, dan pangan sesuai kebutuhan, tidak mubazir.",
+        "Prinsip Kasih Sayang (Rahmatan lil 'Alamin): melindungi tumbuhan, hewan, serta menjaga keselamatan dan kenyamanan sesama manusia."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Menanam Pohon sebagai Sedekah dalam Hadis Nabi"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Rasulullah saw. memberikan teladan luar biasa dalam kepedulian lingkungan. Dalam hadis riwayat Imam Bukhari dan Muslim dari Anas bin Malik r.a., dijelaskan bahwa seorang muslim yang menanam pohon atau menabur benih, lalu buah atau hasilnya dimakan oleh burung, manusia, atau hewan ternak, maka hal itu bernilai sedekah baginya. Artinya, kebaikan ekologis memiliki nilai pahala yang terus mengalir selama manfaatnya dirasakan."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Konteks Lokal Sidoarjo & Porong",
+      "isi": "Kabupaten Sidoarjo dikenal sebagai Kota Delta karena berada di antara percabangan Sungai Brantas, yaitu Sungai Mas di utara dan Sungai Porong di selatan. Menjaga kebersihan saluran air dan daerah aliran Sungai Porong sangat penting untuk mencegah penyumbatan drainase, menjaga kualitas air tambak bandeng di bagian hilir, serta mempertahankan lingkungan yang sehat bagi warga."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Perbandingan Perilaku Ramah Lingkungan vs Perusak Lingkungan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Perilaku Sehari-hari Pelajar Kelas IX",
+      "kolom": ["Aspek", "Perilaku Khalifah (Terpuji)", "Perilaku Fasad/Israf (Dihindari)"],
+      "baris": [
+        ["Penggunaan Air", "Mengatur aliran keran wudu secukupnya dan segera menutupnya.", "Membiarkan keran mengalir deras sambil mengobrol."],
+        ["Pengelolaan Sampah", "Memilah sampah organik untuk kompos dan anorganik untuk daur ulang.", "Membuang bungkus plastik ke selokan atau tepi sungai."],
+        ["Penggunaan Energi", "Mematikan kipas angin, proyektor, dan lampu kelas saat pulang.", "Menyalakan pendingin ruangan dan lampu di ruang kosong."],
+        ["Konsumsi Makanan", "Mengambil porsi makan secukupnya dan menghabiskannya.", "Membuang sisa makanan layak konsumsi secara rutin."]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Khalifatullah fil ard berarti manusia sebagai wakil/pengemban amanah Allah Swt. di muka bumi untuk mengelola dan melestarikannya.",
+    "QS. al-Baqarah/2: 30 menegaskan pengangkatan manusia sebagai khalifah di bumi.",
+    "QS. ar-Rum/30: 41 menjelaskan bahwa kerusakan (fasad) di darat dan di laut terjadi akibat ulah tangan manusia.",
+    "QS. al-Qasas/28: 77 memerintahkan keseimbangan dunia-akhirat, berbuat ihsan, dan melarang kerusakan di bumi.",
+    "QS. al-A'raf/7: 56 melarang manusia berbuat kerusakan setelah bumi diperbaiki Allah Swt.",
+    "Empat prinsip pengelolaan alam: amanah, keseimbangan (tawazun), larangan boros (israf), dan kasih sayang (rahmatan lil 'alamin).",
+    "Fasad adalah kerusakan moral maupun kerusakan lingkungan akibat perbuatan melampaui batas; israf adalah sikap berlebih-lebihan/boros.",
+    "Hadis riwayat Bukhari & Muslim: menanam pohon yang hasilnya dimakan manusia, burung, atau hewan bernilai sedekah."
+  ],
+  "tahukahKamu": "Bahkan saat berwudu di pinggir sungai yang airnya mengalir deras, Rasulullah saw. tetap mengingatkan sahabat Sa'ad bin Abi Waqqas agar tidak berlebihan menggunakan air (HR. Ibnu Majah). Ini membuktikan bahwa hemat air adalah etika mulia meskipun sumber air terlihat melimpah.",
+  "rangkuman": [
+    "Manusia diberi amanah sebagai khalifatullah fil ard untuk memakmurkan dan menjaga kelestarian alam, bukan mengeksploitasinya secara serakah.",
+    "Dalil utama pelestarian alam antara lain QS. al-Baqarah/2: 30, QS. ar-Rum/30: 41, QS. al-Qasas/28: 77, dan QS. al-A'raf/7: 56.",
+    "Prinsip utama pengelolaan lingkungan meliputi amanah, keseimbangan (tawazun), larangan israf, dan sikap rahmatan lil 'alamin.",
+    "Aksi nyata pelajar kelas IX dimulai dari hemat air dan listrik, memilah sampah, mengurangi plastik, menanam pohon, serta menjaga kebersihan saluran air dan sungai seperti Sungai Porong."
+  ],
+  "gambar": [
+    {
+      "id": "pai-6-1-img1",
+      "file": "/src/assets/images/pai_khalifah_alam_1796637551497.jpg",
+      "caption": "Ilustrasi pelajar menanam pohon bersama di tepi sungai sebagai wujud nyata peran khalifatullah fil ard dalam menjaga kelestarian lingkungan.",
+      "alt": "Ilustrasi empat pelajar Indonesia menanam bibit pohon hijau di tepi sungai yang bersih pada siang hari cerah.",
+      "prompt": "Clean semi-realistic educational textbook illustration, Indonesian junior high school students planting young green trees along a clean gentle riverbank, no text.",
+      "model": "gemini-2.5-flash-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 6 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — PAI dan Budi Pekerti",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Ayo kita belajar Pendidikan Agama Islam Bab 6 tentang menjadi Khalifatullah fil Ard! Kali ini kita membahas tanggung jawab menjaga kelestarian alam, termasuk sungai dan lingkungan hijau di sekitar Sidoarjo dan Porong.",
+  "pilgan": [
+    {
+      "id": "pai-6-1-pg-01",
+      "indikator": "Menjelaskan arti istilah khalifatullah fil ard.",
+      "soal": "Arti istilah khalifatullah fil ard yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "pengemban amanah Allah Swt. untuk mengelola dan melestarikan bumi",
+        "B": "penguasa mutlak yang bebas memanfaatkan alam tanpa batas aturan",
+        "C": "makhluk yang hidup menyendiri dan tidak boleh memanfaatkan hasil bumi",
+        "D": "penjaga tempat ibadah yang hanya bertugas pada hari raya"
+      },
+      "kunci": "A",
+      "pembahasan": "Khalifatullah fil ard berarti wakil/pengemban amanah Allah Swt. di muka bumi untuk mengelola, memakmurkan, dan melestarikannya secara bertanggung jawab.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-02",
+      "indikator": "Mengidentifikasi ayat pengangkatan manusia sebagai khalifah.",
+      "soal": "Ayat Al-Qur'an yang menegaskan pengangkatan manusia sebagai khalifah di bumi adalah ....",
+      "pilihan": {
+        "A": "QS. al-Ikhlas/112: 1",
+        "B": "QS. al-Baqarah/2: 30",
+        "C": "QS. al-Kautsar/108: 2",
+        "D": "QS. al-Falaq/113: 3"
+      },
+      "kunci": "B",
+      "pembahasan": "QS. al-Baqarah/2: 30 memuat firman Allah Swt. kepada malaikat bahwa Dia hendak menjadikan manusia sebagai khalifah di bumi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-03",
+      "indikator": "Menjelaskan makna istilah fasad.",
+      "soal": "Dalam QS. ar-Rum/30: 41, kata 'fasad' merujuk pada makna ....",
+      "pilihan": {
+        "A": "kemakmuran hasil panen petani",
+        "B": "ketenangan hati orang beriman",
+        "C": "kerusakan di darat dan di laut akibat ulah manusia",
+        "D": "keindahan pemandangan alam pegunungan"
+      },
+      "kunci": "C",
+      "pembahasan": "Fasad berarti kerusakan, baik kerusakan moral maupun kerusakan lingkungan alam akibat perbuatan manusia yang melampaui batas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-04",
+      "indikator": "Menjelaskan arti sikap israf.",
+      "soal": "Sikap berlebih-lebihan atau boros dalam menggunakan air, listrik, dan makanan dalam Islam disebut ....",
+      "pilihan": {
+        "A": "tawazun",
+        "B": "ihsan",
+        "C": "amanah",
+        "D": "israf"
+      },
+      "kunci": "D",
+      "pembahasan": "Israf adalah perilaku melampaui batas/berlebih-lebihan dalam memakai sumber daya yang dilarang dalam ajaran Islam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-05",
+      "indikator": "Menyebutkan makna rahmatan lil 'alamin.",
+      "soal": "Makna Islam sebagai rahmatan lil 'alamin adalah membawa kasih sayang bagi ....",
+      "pilihan": {
+        "A": "seluruh alam semesta beserta isinya",
+        "B": "kelompok masyarakat tertentu saja",
+        "C": "manusia yang tinggal di perkotaan saja",
+        "D": "tumbuhan pangan yang bernilai jual tinggi"
+      },
+      "kunci": "A",
+      "pembahasan": "Rahmatan lil 'alamin mencakup kasih sayang kepada seluruh makhluk: manusia, hewan, tumbuhan, dan ekosistem bumi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-06",
+      "indikator": "Menentukan kandungan QS. al-Qasas/28: 77.",
+      "soal": "Pesan pokok yang terkandung dalam QS. al-Qasas/28: 77 adalah ....",
+      "pilihan": {
+        "A": "meninggalkan seluruh pekerjaan dunia demi beribadah di masjid",
+        "B": "menyeimbangkan urusan akhirat dan dunia, berbuat ihsan, dan tidak merusak bumi",
+        "C": "mengumpulkan kekayaan sebanyak mungkin tanpa memedulikan lingkungan",
+        "D": "larangan memanfaatkan hasil laut untuk kebutuhan masyarakat"
+      },
+      "kunci": "B",
+      "pembahasan": "QS. al-Qasas/28: 77 mengajarkan keseimbangan mengejar kebahagiaan akhirat tanpa melupakan bagian dunia, berbuat baik (ihsan), serta tidak membuat kerusakan di bumi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-07",
+      "indikator": "Menerapkan prinsip tawazun pada contoh nyata.",
+      "soal": "Petani tambak bandeng di Sidoarjo memanen ikan sesuai ukuran layak dan tetap menanam bakau di tepi pematang agar ekosistem terjaga. Sikap ini mencerminkan prinsip ....",
+      "pilihan": {
+        "A": "israf",
+        "B": "takabur",
+        "C": "tawazun",
+        "D": "riya"
+      },
+      "kunci": "C",
+      "pembahasan": "Tawazun berarti keseimbangan, yaitu memanfaatkan hasil alam sekaligus memberi kesempatan ekosistem untuk pulih dan lestari.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-08",
+      "indikator": "Mengidentifikasi kandungan hadis tentang menanam pohon.",
+      "soal": "Menurut hadis riwayat Imam Bukhari dan Muslim dari Anas bin Malik r.a., seorang muslim yang menanam pohon lalu buahnya dimakan burung atau hewan ternak akan memperoleh nilai ....",
+      "pilihan": {
+        "A": "kerugian usaha",
+        "B": "kewajiban zakat mal",
+        "C": "denda lingkungan",
+        "D": "sedekah"
+      },
+      "kunci": "D",
+      "pembahasan": "Menanam pohon atau tanaman yang manfaatnya dirasakan oleh manusia, burung, atau hewan bernilai sedekah bagi penanamnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-09",
+      "indikator": "Menentukan contoh perilaku hemat air saat beribadah.",
+      "soal": "Contoh penerapan larangan israf ketika berada di tempat wudu musala sekolah adalah ....",
+      "pilihan": {
+        "A": "membuka keran secukupnya dan segera menutupnya setelah selesai membasuh",
+        "B": "membiarkan keran mengalir deras agar antrean terasa cepat",
+        "C": "mencuci sepatu olahraga di keran wudu dalam waktu lama",
+        "D": "mengulang wudu berkali-kali meski tidak batal hanya untuk bermain air"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengatur aliran air wudu secukupnya dan segera menutup keran mencegah pemborosan air bersih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-10",
+      "indikator": "Mengidentifikasi ayat larangan merusak bumi setelah diperbaiki.",
+      "soal": "Larangan berbuat kerusakan di muka bumi setelah Allah Swt. memperbaikinya tercantum dalam ....",
+      "pilihan": {
+        "A": "QS. al-Ma'un/107: 1",
+        "B": "QS. al-A'raf/7: 56",
+        "C": "QS. al-Fil/105: 4",
+        "D": "QS. at-Tin/95: 1"
+      },
+      "kunci": "B",
+      "pembahasan": "QS. al-A'raf/7: 56 secara jelas melarang manusia membuat kerusakan di bumi setelah bumi diciptakan dalam keadaan baik dan seimbang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-11",
+      "indikator": "Memilih contoh perilaku amanah di kelas.",
+      "soal": "Setelah pelajaran terakhir selesai, siswa kelas 9B di Porong mematikan kipas angin, proyektor, dan lampu sebelum mengunci pintu. Perilaku tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "sikap kikir terhadap fasilitas sekolah",
+        "B": "ketakutan terhadap sanksi guru piket semata",
+        "C": "tanggung jawab menghemat energi sebagai amanah khalifah",
+        "D": "kebiasaan terburu-buru pulang sekolah"
+      },
+      "kunci": "C",
+      "pembahasan": "Mematikan peralatan listrik saat tidak dipakai adalah wujud nyata amanah dan hemat energi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-12",
+      "indikator": "Menjelaskan sebab mengapa manusia diangkat menjadi khalifah.",
+      "soal": "Bekal utama yang diberikan Allah Swt. kepada manusia agar mampu menjalankan tugas kekhalifahan dengan bijak adalah ....",
+      "pilihan": {
+        "A": "kekuatan fisik yang lebih besar dari semua hewan",
+        "B": "kemampuan terbang dan menyelam tanpa alat",
+        "C": "kekayaan harta yang sama rata sejak lahir",
+        "D": "akal pikiran, potensi ilmu pengetahuan, dan hati nurani"
+      },
+      "kunci": "D",
+      "pembahasan": "Akal, ilmu, dan nurani memampukan manusia memahami hukum alam dan menimbang dampak baik-buruk perbuatannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-13",
+      "indikator": "Membedakan pengelolaan sampah yang tepat.",
+      "soal": "Di kantin sekolah banyak dihasilkan sisa daun pembungkus makanan dan botol plastik. Langkah pengelolaan sampah terbaik sesuai semangat khalifah adalah ....",
+      "pilihan": {
+        "A": "memilah daun untuk kompos dan mengumpulkan botol plastik untuk daur ulang",
+        "B": "membakar seluruh daun dan botol plastik di belakang kelas setiap sore",
+        "C": "membuang keduanya ke saluran air agar terbawa hujan",
+        "D": "menimbun botol plastik di pot tanaman sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Sampah organik (daun) dapat dikomposkan, sedangkan botol plastik dipilah untuk daur ulang agar tidak mencemari udara maupun air.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-14",
+      "indikator": "Menjelaskan tujuan Allah menampakkan dampak kerusakan dalam QS. ar-Rum/30: 41.",
+      "soal": "Berdasarkan QS. ar-Rum/30: 41, mengapa Allah Swt. membuat manusia merasakan sebagian akibat dari kerusakan yang mereka perbuat?",
+      "pilihan": {
+        "A": "Agar manusia berpindah meninggalkan bumi seluruhnya",
+        "B": "Agar manusia sadar, bertobat, dan kembali menjaga keseimbangan",
+        "C": "Agar manusia berhenti bekerja dan bertani selamanya",
+        "D": "Agar manusia saling menyalahkan antarwilayah"
+      },
+      "kunci": "B",
+      "pembahasan": "Di akhir QS. ar-Rum/30: 41 disebutkan 'la'allahum yarji'un' (agar mereka kembali ke jalan yang benar dan memperbaiki sikapnya).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-15",
+      "indikator": "Menganalisis kasus pencemaran sungai (HOTS).",
+      "stimulus": "Di sebuah kampung dekat saluran air yang mengalir menuju Sungai Porong, beberapa warga sering membuang plastik rumah tangga ke parit. Saat hujan deras turun, parit tersumbat dan air meluap ke jalan desa.",
+      "soal": "Dari sudut pandang materi PAI Bab 6, analisis yang paling tepat terhadap peristiwa tersebut adalah ....",
+      "pilihan": {
+        "A": "luapan air murni faktor cuaca sehingga warga tidak perlu mengubah kebiasaan",
+        "B": "membuang sampah ke parit boleh dilakukan selama ukurannya kecil",
+        "C": "peristiwa itu merupakan contoh fasad akibat kelalaian manusia menjaga amanah lingkungan",
+        "D": "tanggung jawab membersihkan parit hanya dibebankan kepada petugas kebersihan kota"
+      },
+      "kunci": "C",
+      "pembahasan": "Penyumbatan drainase akibat sampah plastik adalah contoh nyata dampak ulah manusia (fasad) sebagaimana diingatkan QS. ar-Rum/30: 41.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-16",
+      "indikator": "Mengevaluasi program sekolah ramah lingkungan (HOTS).",
+      "stimulus": "OSIS SMP di Sidoarjo akan mengadakan lomba kebersihan kelas. Ada empat usulan kegiatan: (1) mewajibkan siswa membawa botol minum isi ulang, (2) membeli ratusan balon plastik sekali pakai untuk dekorasi, (3) membuat pojok kompos daun gugur, dan (4) mematikan lampu kelas saat cahaya matahari cukup.",
+      "soal": "Usulan yang paling selaras dengan prinsip khalifatullah fil ard dan larangan israf ditunjukkan nomor ....",
+      "pilihan": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (2), dan (4)",
+        "C": "(2), (3), dan (4)",
+        "D": "(1), (3), dan (4)"
+      },
+      "kunci": "D",
+      "pembahasan": "Balon plastik sekali pakai (2) justru menambah sampah plastik sulit terurai dan bersifat boros; nomor (1), (3), dan (4) mendukung kelestarian lingkungan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-17",
+      "indikator": "Menyimpulkan hubungan tauhid dan etika lingkungan (HOTS).",
+      "soal": "Mengapa seorang muslim yang memahami tauhid secara mendalam tidak akan merusak hutan atau mencemari sungai secara sengaja?",
+      "pilihan": {
+        "A": "Karena ia meyakini alam adalah ciptaan dan milik Allah Swt. yang akan dimintai pertanggungjawaban",
+        "B": "Karena ia takut kehilangan hadiah lomba kebersihan dari pemerintah daerah",
+        "C": "Karena Islam melarang manusia memanfaatkan kayu dan air dalam bentuk apa pun",
+        "D": "Karena sungai dan hutan hanya dapat dijaga jika tidak ada penduduk di sekitarnya"
+      },
+      "kunci": "A",
+      "pembahasan": "Kesadaran tauhid menumbuhkan rasa amanah bahwa pemilik sejati alam adalah Allah Swt., sehingga manusia harus merawatnya dan siap mempertanggungjawabkannya.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-18",
+      "indikator": "Menganalisis sikap ihsan terhadap hewan (HOTS).",
+      "stimulus": "Rafi menemukan seekor kucing kecil kehujanan di teras musala. Ia memindahkannya ke tempat teduh dan memberinya sedikit air serta makanan, lalu memastikan area tempat salat tetap bersih.",
+      "soal": "Tindakan Rafi menggabungkan dua nilai mulia sekaligus, yaitu ....",
+      "pilihan": {
+        "A": "israf terhadap makanan dan sikap acuh terhadap musala",
+        "B": "kasih sayang (rahmatan lil 'alamin) kepada hewan dan tanggung jawab menjaga kebersihan tempat ibadah",
+        "C": "sikap berlebih-lebihan dan keinginan dipuji jemaah",
+        "D": "penolakan terhadap kewajiban beribadah berjemaah"
+      },
+      "kunci": "B",
+      "pembahasan": "Menolong hewan yang membutuhkan adalah wujud ihsan/rahmatan lil 'alamin, sementara menjaga musala tetap bersih menunjukkan tanggung jawab.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-19",
+      "indikator": "Menilai solusi konsumsi pangan harian (HOTS).",
+      "stimulus": "Dalam sebuah acara syukuran sekolah, panitia mendapati sekitar 20% nasi kotak terbuang karena porsinya terlalu besar dan siswa mengambil lebih dari satu kotak.",
+      "soal": "Langkah perbaikan paling tepat untuk acara berikutnya agar bebas dari perilaku israf adalah ....",
+      "pilihan": {
+        "A": "membatalkan seluruh kegiatan syukuran di sekolah",
+        "B": "menambah jumlah kotak nasi agar selalu terlihat melimpah",
+        "C": "menyesuaikan porsi, mengedukasi siswa mengambil secukupnya, dan menyalurkan sisa layak makan kepada yang membutuhkan",
+        "D": "membuang sisa makanan lebih cepat supaya tidak terlihat panitia"
+      },
+      "kunci": "C",
+      "pembahasan": "Menyesuaikan porsi, mengambil secukupnya, dan berbagi makanan layak konsumsi mencegah pemborosan (israf) sekaligus menebarkan manfaat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-20",
+      "indikator": "Membandingkan hikmah hadis hemat air di tepi sungai (HOTS).",
+      "soal": "Pelajaran terpenting dari pesan Rasulullah saw. agar tetap hemat air wudu meskipun berada di tepi sungai yang mengalir adalah ....",
+      "pilihan": {
+        "A": "air sungai tidak boleh digunakan untuk bersuci",
+        "B": "wudu hanya sah jika memakai air dari botol kemasan",
+        "C": "penghematan hanya perlu dilakukan saat musim kemarau panjang",
+        "D": "disiplin menghindari pemborosan adalah prinsip akhlak yang berlaku dalam kondisi apa pun, bukan hanya saat krisis"
+      },
+      "kunci": "D",
+      "pembahasan": "Hadis tersebut mengajarkan bahwa hemat sumber daya merupakan akhlak tetap seorang mukmin, baik saat sumber daya melimpah maupun terbatas.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-6-1-ur-01",
+      "indikator": "Menuliskan kembali pengertian khalifatullah fil ard dan 3 contohnya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian khalifatullah fil ard dengan kata-katamu sendiri, lalu sebutkan 3 contoh nyatanya (di rumah, di sekolah, dan di lingkungan Sidoarjo/Porong)!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "Khalifatullah fil ard adalah kedudukan manusia sebagai pengemban amanah Allah Swt. di muka bumi untuk mengelola, memakmurkan, dan melestarikan alam tanpa merusaknya. Contoh: (1) Rumah: hemat air wudu dan mematikan lampu siang hari; (2) Sekolah: membawa botol minum isi ulang dan menanam tanaman; (3) Lingkungan Sidoarjo/Porong: kerja bakti membersihkan saluran menuju Sungai Porong dan mendukung penanaman bakau.",
+      "pedoman": "Pengertian tepat = 6 poin; masing-masing 1 contoh logis pada 3 konteks = 2 poin (total 6 poin)."
+    },
+    {
+      "id": "pai-6-1-ur-02",
+      "indikator": "Menuliskan kembali isi kandungan QS. al-Baqarah/2: 30 dan QS. ar-Rum/30: 41.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pokok kandungan QS. al-Baqarah/2: 30 dan QS. ar-Rum/30: 41!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "QS. al-Baqarah/2: 30 menegaskan bahwa Allah Swt. mengangkat manusia sebagai khalifah di bumi. QS. ar-Rum/30: 41 menjelaskan bahwa kerusakan (fasad) di darat dan di laut tampak akibat ulah tangan manusia agar mereka sadar dan kembali ke jalan yang benar.",
+      "pedoman": "Isi QS. al-Baqarah/2: 30 benar = 5 poin; isi QS. ar-Rum/30: 41 benar = 5 poin."
+    },
+    {
+      "id": "pai-6-1-ur-03",
+      "indikator": "Menyebutkan 4 prinsip pengelolaan alam dalam Islam.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan dan jelaskan secara singkat 4 prinsip utama pengelolaan alam sebagai khalifatullah fil ard!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "1) Amanah & tanggung jawab (alam adalah titipan Allah Swt.); 2) Keseimbangan/tawazun (memanfaatkan alam sambil memberi ruang pemulihan); 3) Larangan boros/israf (pakai sumber daya sesuai kebutuhan); 4) Kasih sayang/rahmatan lil 'alamin (melindungi seluruh makhluk hidup).",
+      "pedoman": "Setiap prinsip disebut dan dijelaskan benar = 3 poin (4 × 3 = 12 poin)."
+    },
+    {
+      "id": "pai-6-1-ur-04",
+      "indikator": "Menuliskan kembali arti istilah fasad, israf, dan ihsan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali arti dari istilah berikut: (a) fasad, (b) israf, dan (c) ihsan!",
+      "skor": 9,
+      "jumlahGaris": 4,
+      "kunci": "(a) Fasad: kerusakan moral maupun kerusakan lingkungan akibat perbuatan melampaui batas. (b) Israf: sikap berlebih-lebihan atau boros dalam memakai sumber daya. (c) Ihsan: berbuat baik secara sungguh-sungguh kepada Allah Swt., sesama manusia, dan seluruh makhluk.",
+      "pedoman": "Setiap istilah tepat = 3 poin (3 × 3 = 9 poin)."
+    },
+    {
+      "id": "pai-6-1-ur-05",
+      "indikator": "Menuliskan kembali kandungan QS. al-Qasas/28: 77.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali tiga pesan utama yang terdapat dalam QS. al-Qasas/28: 77!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "1) Menyeimbangkan urusan akhirat dan dunia; 2) Berbuat baik (ihsan) sebagaimana Allah Swt. telah berbuat baik kepada manusia; 3) Larangan berbuat kerusakan di muka bumi.",
+      "pedoman": "Setiap pesan tepat = 3 poin (3 × 3 = 9 poin)."
+    },
+    {
+      "id": "pai-6-1-ur-06",
+      "indikator": "Menuliskan kembali pesan hadis tentang menanam pohon.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali isi hadis riwayat Imam Bukhari dan Muslim tentang keutamaan menanam pohon!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Seorang muslim yang menanam pohon atau menabur benih, lalu buah/hasilnya dimakan oleh burung, manusia, atau hewan ternak, maka hal itu bernilai sedekah baginya.",
+      "pedoman": "Inti menanam pohon/benih = 4 poin; manfaat dimakan makhluk lain bernilai sedekah = 4 poin."
+    },
+    {
+      "id": "pai-6-1-ur-07",
+      "indikator": "Menuliskan kembali perbandingan perilaku ramah lingkungan dan israf.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 2 perbedaan perilaku terpuji dan perilaku israf/fasad dalam aspek penggunaan air dan pengelolaan sampah di sekolah!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Air: terpuji membuka keran wudu secukupnya lalu menutupnya; israf membiarkan keran mengalir deras tanpa henti. Sampah: terpuji memilah organik (kompos) dan anorganik (daur ulang); fasad membuang plastik ke selokan atau membakarnya sembarangan.",
+      "pedoman": "Aspek air lengkap = 5 poin; aspek sampah lengkap = 5 poin."
+    },
+    {
+      "id": "pai-6-1-ur-08",
+      "indikator": "Menjelaskan sebab-akibat pentingnya menjaga Sungai Porong.",
+      "tipeTulisKembali": false,
+      "soal": "Kabupaten Sidoarjo dikenal sebagai Kota Delta dengan Sungai Porong di sisi selatan. Jelaskan 2 dampak positif jika warga menjaga kebersihan aliran Sungai Porong!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "1) Saluran drainase lancar sehingga mengurangi risiko genangan/luapan saat musim hujan; 2) Kualitas air menuju area pertanian dan tambak bandeng di hilir tetap terjaga sehingga hasil usaha warga lebih baik dan lingkungan sehat.",
+      "pedoman": "Setiap dampak logis dan jelas = 5 poin (2 × 5 = 10 poin)."
+    },
+    {
+      "id": "pai-6-1-ur-09",
+      "indikator": "Menganalisis kisah hemat air di tepi sungai.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa kita tetap harus menghemat air wudu meskipun air di rumah atau sekolah mengalir lancar dan melimpah? Jelaskan alasanmu!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena larangan israf (boros) adalah prinsip akhlak yang berlaku setiap saat, sesuai pesan Rasulullah saw. agar tidak berlebihan berwudu walau di tepi sungai. Selain itu, air bersih membutuhkan energi untuk pengolahan/pompa dan harus dijaga untuk keberlanjutan bersama.",
+      "pedoman": "Alasan dalil/akhlak = 5 poin; alasan logis/ekologis = 5 poin."
+    },
+    {
+      "id": "pai-6-1-ur-10",
+      "indikator": "Merancang aksi nyata pelajar menjaga lingkungan kelas.",
+      "tipeTulisKembali": false,
+      "soal": "Rancanglah 3 langkah aksi sederhana yang dapat dilakukan kelasmu selama satu minggu untuk mengurangi sampah plastik dan menghemat listrik di sekolah!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Contoh jawaban: 1) Gerakan membawa tumbler dan kotak makan isi ulang; 2) Menyediakan tempat sampah terpilah (organik, plastik, kertas) dengan jadwal piket; 3) Menunjuk petugas piket harian untuk memastikan lampu, kipas, dan proyektor mati saat istirahat dan pulang.",
+      "pedoman": "1 langkah konkret = 3 poin, 3 langkah konkret & terukur = 10 poin."
+    }
+  ]
+}

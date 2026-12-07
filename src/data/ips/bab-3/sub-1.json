@@ -1,0 +1,585 @@
+{
+  "key": "ips/bab-3/sub-1",
+  "mapelId": "ips",
+  "mapel": "Ilmu Pengetahuan Sosial (IPS)",
+  "babNo": 3,
+  "babJudul": "Perkembangan Ekonomi Digital dan Tantangan Pembangunan",
+  "subBabNo": 1,
+  "subBabJudul": "Perkembangan Ekonomi Digital dan Literasi Finansial",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemahaman Konsep IPS Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik memahami perkembangan transaksi ekonomi di era digital, peran lembaga keuangan, dan pentingnya literasi finansial dalam kehidupan masyarakat."
+  ],
+  "atp": [
+    "Menjelaskan pengertian ekonomi digital, e-commerce, dan alat pembayaran nontunai.",
+    "Menganalisis peluang dan tantangan ekonomi digital bagi UMKM lokal (termasuk kerajinan Tanggulangin dan kuliner Sidoarjo).",
+    "Menerapkan prinsip literasi finansial serta keamanan transaksi daring bagi remaja."
+  ],
+  "petaBab": [
+    {
+      "subBab": "3.1 Perkembangan Ekonomi Digital dan Literasi Finansial",
+      "cp": "Memahami transformasi ekonomi digital dan pengelolaan keuangan bijak.",
+      "tujuan": "Menjelaskan ciri ekonomi digital, QRIS/dompet digital, dampak bagi UMKM, dan keamanan finansial."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Ekonomi Digital",
+      "arti": "Seluruh kegiatan ekonomi (produksi, distribusi, konsumsi, dan transaksi) yang memanfaatkan teknologi informasi dan jaringan internet.",
+      "contohKalimat": "Pengrajin tas Tanggulangin memanfaatkan ekonomi digital untuk menjual produk hingga ke luar Pulau Jawa."
+    },
+    {
+      "istilah": "E-Commerce",
+      "arti": "Perdagangan barang atau jasa melalui platform elektronik/internet, seperti lokapasar (marketplace) dan toko daring.",
+      "contohKalimat": "Pembeli dapat membandingkan harga dan ulasan produk di platform e-commerce sebelum memesan."
+    },
+    {
+      "istilah": "QRIS",
+      "arti": "Quick Response Code Indonesian Standard, yaitu standar kode QR nasional dari Bank Indonesia untuk pembayaran nontunai.",
+      "contohKalimat": "Banyak warung dan toko oleh-oleh di Sidoarjo kini menerima pembayaran cepat menggunakan QRIS."
+    },
+    {
+      "istilah": "Literasi Finansial",
+      "arti": "Pengetahuan dan keterampilan mengelola keuangan secara bijak agar mampu membedakan kebutuhan, keinginan, menabung, dan menghindari risiko penipuan.",
+      "contohKalimat": "Literasi finansial melatih siswa menyisihkan uang saku sebelum berbelanja."
+    },
+    {
+      "istilah": "Fintech",
+      "arti": "Financial Technology, yaitu inovasi layanan keuangan berbasis teknologi digital (misalnya dompet elektronik dan perbankan daring).",
+      "contohKalimat": "Pengguna fintech wajib memeriksa apakah penyedia layanan terdaftar resmi di OJK atau Bank Indonesia."
+    },
+    {
+      "istilah": "Phishing",
+      "arti": "Modus penipuan digital dengan menyamar sebagai pihak resmi untuk mencuri kata sandi, PIN, atau kode OTP korban.",
+      "contohKalimat": "Jangan pernah mengklik tautan mencurigakan atau membagikan kode OTP agar terhindar dari phishing."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu atau orang tuamu membayar belanjaan di pasar atau toko dekat Porong cukup dengan memindai kode QR di ponsel?",
+    "Bagaimana tas kulit Tanggulangin atau bandeng asap Sidoarjo bisa dibeli oleh pelanggan dari Kalimantan atau Sumatra dalam hitungan hari?",
+    "Mengapa kita tidak boleh membagikan kode OTP kepada siapa pun, bahkan yang mengaku petugas bank?"
+  ],
+  "pengertian": {
+    "definisi": "Ekonomi digital adalah sistem kegiatan ekonomi yang digerakkan oleh teknologi digital dan internet—mencakup perdagangan daring (e-commerce), pembayaran nontunai, dan logistik modern—sedangkan literasi finansial adalah kemampuan merencanakan, mengelola, dan melindungi keuangan pribadi secara bijak dan aman.",
+    "contoh": [
+      "Di rumah: orang tua membayar tagihan listrik atau air melalui aplikasi mobile banking dan mencatat anggaran belanja bulanan.",
+      "Di sekolah: siswa menyisihkan sebagian uang saku untuk tabungan kelas dan menggunakan pembayaran nontunai secara terawasi.",
+      "Di lingkungan Sidoarjo/Porong: pengrajin tas kulit Tanggulangin dan pelaku UMKM bandeng/kerupuk udang memotret produk, memasarkan lewat marketplace, menerima pembayaran QRIS, dan mengirim pesanan lewat jasa ekspedisi."
+    ],
+    "penerapan": "Pelajar kelas IX menerapkan literasi finansial dengan membuat skala prioritas (mendahulukan kebutuhan belajar daripada keinginan sesaat), menabung rutin, serta menjaga keamanan akun digital (kata sandi kuat dan tidak membagikan PIN/OTP).",
+    "kaitanKonsep": "Perkembangan ekonomi digital saling terkait dengan materi Informatika (keamanan data dan etika digital) serta pengawasan lembaga resmi negara: Bank Indonesia (sistem pembayaran) dan OJK (Otoritas Jasa Keuangan)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Pilar dan Alat Pembayaran dalam Ekonomi Digital"
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "ips-3-1-img1"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Perkembangan internet dan ponsel pintar mengubah cara masyarakat bertransaksi. Jika dahulu penjual dan pembeli harus selalu bertemu di pasar fisik dan membayar dengan uang tunai, kini transaksi dapat dilakukan lintas daerah dengan cepat, transparan, dan tercatat secara elektronik."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Pembayaran Tunai dan Nontunai",
+      "kolom": ["Aspek", "Pembayaran Tunai", "Pembayaran Nontunai (QRIS / Transfer / E-Wallet)"],
+      "baris": [
+        ["Alat Bayar", "Uang kartal (kertas dan logam).", "Saldo rekening bank, uang elektronik, kartu debit/kredit, QRIS."],
+        ["Kecepatan & Kembalian", "Perlu menghitung fisik dan uang kembalian.", "Nominal tepat langsung tercatat tanpa perlu kembalian."],
+        ["Ketergantungan Jaringan", "Tetap bisa dipakai tanpa listrik/internet.", "Memerlukan perangkat, listrik, dan koneksi internet stabil."],
+        ["Risiko Utama", "Uang hilang fisik, rusak, atau uang palsu.", "Penipuan digital (phishing), kebocoran PIN/OTP, belanja impulsif."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Peluang dan Tantangan bagi UMKM Lokal Sidoarjo"
+    },
+    {
+      "tipe": "daftar",
+      "urut": false,
+      "judul": "Peluang Positif:",
+      "item": [
+        "Jangkauan pasar jauh lebih luas: produk tas Tanggulangin, Batik Jetis, petis, dan kerupuk udang dapat menjangkau pembeli seluruh Indonesia.",
+        "Efisiensi biaya sewa toko fisik karena katalog produk dapat ditampilkan secara daring 24 jam.",
+        "Pencatatan transaksi lebih rapi sehingga memudahkan UMKM menghitung keuntungan dan mengakses pembiayaan resmi."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "urut": false,
+      "judul": "Tantangan yang Perlu Diatasi:",
+      "item": [
+        "Persaingan harga ketat dengan produk dari berbagai daerah maupun barang impor.",
+        "Kesenjangan keterampilan digital (foto produk, pelayanan pelanggan daring, dan pengelolaan stok).",
+        "Keamanan transaksi serta biaya pengemasan dan pengiriman untuk produk makanan khas yang mudah remuk/basi."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Prinsip Dasar Literasi Finansial & Keamanan Digital Remaja"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "4 Kebiasaan Cerdas Mengelola Keuangan Pelajar",
+      "kolom": ["Prinsip", "Penerapan Sederhana"],
+      "baris": [
+        ["1. Bedakan Kebutuhan vs Keinginan", "Utamakan buku, alat tulis, dan bekal sehat sebelum membeli barang tren/skin game."],
+        ["2. Menabung di Awal", "Sisihkan minimal 10–20% uang saku di awal, bukan menunggu sisa belanja."],
+        ["3. Hindari Belanja Impulsif", "Tunda 24 jam sebelum membeli barang promo/flash sale agar bisa berpikir jernih."],
+        ["4. Jaga Keamanan Akun", "Rahasiakan PIN, password, dan kode OTP; cek legalitas layanan keuangan di BI/OJK."]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengenal Peran Bank Indonesia (BI) dan OJK",
+      "isi": "Bank Indonesia (BI) berperan menjaga stabilitas nilai rupiah serta mengatur dan menjaga kelancaran sistem pembayaran nasional (termasuk meluncurkan standar QRIS). Sementara itu, Otoritas Jasa Keuangan (OJK) bertugas mengatur dan mengawasi lembaga jasa keuangan seperti bank, asuransi, pasar modal, dan pinjaman daring resmi."
+    }
+  ],
+  "hafalkan": [
+    "Ekonomi digital adalah seluruh kegiatan ekonomi (produksi, distribusi, konsumsi, transaksi) yang memanfaatkan teknologi digital dan internet.",
+    "E-commerce adalah perdagangan barang/jasa secara elektronik melalui lokapasar (marketplace) atau toko daring.",
+    "QRIS (Quick Response Code Indonesian Standard) adalah standar kode QR nasional dari Bank Indonesia untuk pembayaran nontunai.",
+    "Literasi finansial adalah kemampuan merencanakan, mengelola, dan melindungi keuangan secara bijak (membedakan kebutuhan dan keinginan).",
+    "Bank Indonesia (BI) mengatur sistem pembayaran nasional & stabilitas rupiah; OJK mengawasi lembaga jasa keuangan (bank, asuransi, fintech legal).",
+    "Tiga manfaat ekonomi digital bagi UMKM lokal: pasar lebih luas, biaya sewa toko lebih hemat, dan pencatatan transaksi lebih rapi.",
+    "Empat kebiasaan cerdas finansial pelajar: utamakan kebutuhan daripada keinginan, menabung di awal, hindari belanja impulsif, dan jaga kerahasiaan PIN/OTP.",
+    "Phishing adalah penipuan digital yang menyamar sebagai pihak resmi untuk mencuri data pribadi, kata sandi, PIN, atau kode OTP."
+  ],
+  "tahukahKamu": "Sejak diluncurkan oleh Bank Indonesia pada 17 Agustus 2019, QRIS memudahkan satu kode QR saja untuk dibayar menggunakan berbagai aplikasi bank maupun dompet digital berbeda, sehingga pedagang kecil tidak perlu memajang banyak stiker QR di meja kasir.",
+  "rangkuman": [
+    "Ekonomi digital memperluas jangkauan pasar UMKM lokal seperti sentra tas Tanggulangin dan olahan pangan khas Sidoarjo.",
+    "Transaksi nontunai seperti QRIS praktis dan tercatat rapi, tetapi tetap membutuhkan literasi keamanan siber dan jaringan internet.",
+    "Literasi finansial membantu pelajar memprioritaskan kebutuhan, menabung rutin, dan menghindari belanja impulsif.",
+    "BI dan OJK adalah lembaga resmi pengatur sistem pembayaran dan pengawas jasa keuangan di Indonesia."
+  ],
+  "gambar": [
+    {
+      "id": "ips-3-1-img1",
+      "file": "/src/assets/images/ips_ekonomi_digital_1796637557304.jpg",
+      "caption": "Ilustrasi pengrajin tas kulit lokal memotret produk untuk toko daring dan menyiapkan paket pengiriman sebagai contoh ekonomi digital UMKM Sidoarjo.",
+      "alt": "Ilustrasi seorang pengrajin berbaju batik memotret tas ransel kulit cokelat dengan ponsel di meja kayu, disertai dus paket dan tablet grafik.",
+      "prompt": "Clean semi-realistic educational textbook illustration of an Indonesian local leather bag artisan photographing a brown leather backpack with a smartphone next to shipping boxes, no text.",
+      "model": "gemini-2.5-flash-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Sosial untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Tema 2–3 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Ilmu Pengetahuan Sosial",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Di IPS Bab 3, kita menjelajahi perkembangan ekonomi digital dan literasi finansial. Kamu akan melihat bagaimana pengrajin tas Tanggulangin dan UMKM lokal memasarkan produk ke seluruh Indonesia secara aman.",
+  "pilgan": [
+    {
+      "id": "ips-3-1-pg-01",
+      "indikator": "Menjelaskan pengertian ekonomi digital.",
+      "soal": "Kegiatan produksi, distribusi, konsumsi, dan transaksi keuangan yang memanfaatkan teknologi informasi serta internet disebut ....",
+      "pilihan": {
+        "A": "ekonomi barter",
+        "B": "ekonomi digital",
+        "C": "ekonomi subsisten",
+        "D": "ekonomi tertutup"
+      },
+      "kunci": "B",
+      "pembahasan": "Ekonomi digital mengintegrasikan teknologi informasi dan internet ke dalam seluruh rantai aktivitas ekonomi.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-1-pg-02",
+      "indikator": "Menjelaskan kepanjangan/fungsi QRIS.",
+      "soal": "Standar kode QR nasional yang diluncurkan Bank Indonesia untuk memudahkan pembayaran nontunai disebut ....",
+      "pilihan": {
+        "A": "QRIS",
+        "B": "ATM",
+        "C": "NPWP",
+        "D": "KTP"
+      },
+      "kunci": "A",
+      "pembahasan": "QRIS (Quick Response Code Indonesian Standard) adalah standar kode QR pembayaran nasional dari Bank Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-1-pg-03",
+      "indikator": "Mengidentifikasi lembaga pengawas jasa keuangan.",
+      "soal": "Lembaga negara yang bertugas mengatur dan mengawasi kegiatan bank, asuransi, dan layanan fintech legal di Indonesia adalah ....",
+      "pilihan": {
+        "A": "BMKG",
+        "B": "BPS",
+        "C": "OJK",
+        "D": "KPU"
+      },
+      "kunci": "C",
+      "pembahasan": "OJK (Otoritas Jasa Keuangan) bertugas mengatur dan mengawasi sektor jasa keuangan di Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-1-pg-04",
+      "indikator": "Menjelaskan pengertian e-commerce.",
+      "soal": "Aktivitas jual beli barang atau jasa yang dilakukan secara daring melalui lokapasar (marketplace) atau situs web disebut ....",
+      "pilihan": {
+        "A": "barter",
+        "B": "monopoli",
+        "C": "inflasi",
+        "D": "e-commerce"
+      },
+      "kunci": "D",
+      "pembahasan": "E-commerce (perdagangan elektronik) adalah transaksi jual beli barang/jasa melalui media internet.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-1-pg-05",
+      "indikator": "Menyebutkan arti phishing.",
+      "soal": "Modus penipuan digital dengan menyamar sebagai pihak resmi untuk mencuri PIN, password, atau kode OTP disebut ....",
+      "pilihan": {
+        "A": "phishing",
+        "B": "branding",
+        "C": "packing",
+        "D": "shipping"
+      },
+      "kunci": "A",
+      "pembahasan": "Phishing memancing korban menyerahkan data rahasia keuangan dengan berpura-pura menjadi instansi resmi.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-1-pg-06",
+      "indikator": "Membedakan kebutuhan dan keinginan pelajar.",
+      "soal": "Berikut ini yang merupakan prioritas KEBUTUHAN utama seorang siswa kelas IX menjelang ujian adalah ....",
+      "pilihan": {
+        "A": "membeli aksesori game edisi terbatas",
+        "B": "membeli buku latihan dan alat tulis untuk belajar",
+        "C": "mengganti casing ponsel setiap minggu mengikuti tren",
+        "D": "membeli minuman kekinian mahal setiap jam istirahat"
+      },
+      "kunci": "B",
+      "pembahasan": "Buku latihan dan alat tulis menunjang kewajiban utama belajar, sedangkan tiga lainnya adalah keinginan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-07",
+      "indikator": "Mengidentifikasi kelebihan pembayaran nontunai.",
+      "soal": "Salah satu keunggulan pembayaran nontunai menggunakan QRIS bagi pedagang UMKM adalah ....",
+      "pilihan": {
+        "A": "dapat digunakan meski ponsel mati total tanpa listrik",
+        "B": "tidak perlu lagi mencatat harga jual produk",
+        "C": "nominal tepat tanpa perlu menyiapkan uang kembalian dan transaksi otomatis tercatat",
+        "D": "menghapus seluruh biaya bahan baku produksi"
+      },
+      "kunci": "C",
+      "pembahasan": "QRIS mencatat riwayat pembayaran secara otomatis sesuai nominal tepat tanpa repot uang receh kembalian.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-08",
+      "indikator": "Menentukan kelemahan pembayaran nontunai.",
+      "soal": "Keterbatasan utama pembayaran nontunai dibandingkan uang tunai ketika terjadi pemadaman listrik dan gangguan sinyal adalah ....",
+      "pilihan": {
+        "A": "uang elektronik menjadi sobek dan basah",
+        "B": "berat dibawa di dalam dompet",
+        "C": "sulit disimpan dalam jumlah besar",
+        "D": "sangat bergantung pada perangkat, daya baterai, dan koneksi internet"
+      },
+      "kunci": "D",
+      "pembahasan": "Transaksi digital memerlukan koneksi internet dan daya perangkat, sementara uang tunai tetap dapat digunakan luring.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-09",
+      "indikator": "Menjelaskan peran Bank Indonesia.",
+      "soal": "Tugas utama Bank Indonesia terkait transaksi digital di masyarakat adalah ....",
+      "pilihan": {
+        "A": "mengatur dan menjaga kelancaran sistem pembayaran nasional serta stabilitas nilai rupiah",
+        "B": "menjual barang kerajinan langsung kepada konsumen",
+        "C": "mengirimkan paket belanjaan ke rumah pembeli",
+        "D": "memproduksi ponsel pintar untuk seluruh pelajar"
+      },
+      "kunci": "A",
+      "pembahasan": "BI bertanggung jawab menjaga stabilitas rupiah dan mengatur sistem pembayaran nasional, termasuk QRIS.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-10",
+      "indikator": "Menentukan manfaat ekonomi digital bagi pengrajin lokal.",
+      "soal": "Pengrajin tas kulit Tanggulangin memasarkan karyanya melalui toko daring. Manfaat langsung yang diperoleh pengrajin tersebut adalah ....",
+      "pilihan": {
+        "A": "tidak perlu lagi menjaga kualitas jahitan tas",
+        "B": "jangkauan pembeli meluas hingga ke luar daerah dan katalog tampil 24 jam",
+        "C": "semua bahan kulit menjadi gratis dari platform",
+        "D": "persaingan usaha otomatis hilang seluruhnya"
+      },
+      "kunci": "B",
+      "pembahasan": "Toko daring membuka pasar nasional bahkan global selama 24 jam dengan biaya tempat lebih efisien.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-11",
+      "indikator": "Menerapkan kebiasaan menabung yang tepat.",
+      "soal": "Kebiasaan menabung yang paling efektif menurut prinsip literasi finansial adalah ....",
+      "pilihan": {
+        "A": "menabung hanya jika mendapat hadiah lomba",
+        "B": "menghabiskan seluruh uang saku lalu meminjam teman",
+        "C": "menyisihkan sebagian uang saku di awal sebelum dibelanjakan",
+        "D": "menyimpan seluruh uang di saku seragam saat dicuci"
+      },
+      "kunci": "C",
+      "pembahasan": "Menyisihkan di awal ('pay yourself first') menjamin tabungan terkumpul konsisten, tidak bergantung sisa belanja.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-12",
+      "indikator": "Menentukan tindakan aman saat menerima pesan kode OTP.",
+      "soal": "Seseorang menelepon mengaku dari layanan dompet digital dan meminta kode OTP 6 angka yang baru masuk ke SMS agar mendapat hadiah. Tindakan paling aman adalah ....",
+      "pilihan": {
+        "A": "segera membacakan kode OTP agar hadiah cair",
+        "B": "mengirim tangkapan layar SMS OTP lewat chat",
+        "C": "memberikan PIN sekaligus nomor rekening keluarga",
+        "D": "menolak, tidak membagikan kode OTP, memutus telepon, dan memblokir nomor tersebut"
+      },
+      "kunci": "D",
+      "pembahasan": "Kode OTP bersifat rahasia pribadi. Pihak resmi tidak pernah meminta kode OTP atau PIN pengguna.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-13",
+      "indikator": "Menjelaskan arti belanja impulsif.",
+      "soal": "Membeli barang secara tiba-tiba tanpa perencanaan hanya karena tergoda diskon besar atau siaran langsung disebut ....",
+      "pilihan": {
+        "A": "belanja impulsif",
+        "B": "investasi produktif",
+        "C": "anggaran seimbang",
+        "D": "distribusi barang"
+      },
+      "kunci": "A",
+      "pembahasan": "Belanja impulsif didorong emosi sesaat dan sering mengganggu rencana tabungan/anggaran.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-14",
+      "indikator": "Menghitung alokasi tabungan sederhana.",
+      "soal": "Nadia menerima uang saku Rp20.000 per hari selama 5 hari sekolah. Ia menabung 20% setiap hari. Total tabungan Nadia dalam 1 minggu sekolah adalah ....",
+      "pilihan": {
+        "A": "Rp10.000",
+        "B": "Rp20.000",
+        "C": "Rp25.000",
+        "D": "Rp40.000"
+      },
+      "kunci": "B",
+      "pembahasan": "20% × Rp20.000 = Rp4.000/hari. Selama 5 hari: 5 × Rp4.000 = Rp20.000.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-1-pg-15",
+      "indikator": "Menganalisis tantangan pengiriman produk kuliner lokal (HOTS).",
+      "stimulus": "Sebuah UMKM bandeng asap dan kerupuk udang di Sidoarjo mulai menerima banyak pesanan dari luar Pulau Jawa melalui marketplace. Namun, beberapa pembeli mengeluh kerupuk remuk dan bandeng kurang segar saat tiba.",
+      "soal": "Solusi bisnis paling tepat untuk mengatasi masalah tersebut adalah ....",
+      "pilihan": {
+        "A": "menutup toko daring dan menghapus semua ulasan pembeli",
+        "B": "menurunkan kualitas bahan baku agar biaya lebih murah",
+        "C": "menggunakan kemasan vakum untuk bandeng, pelindung kardus tebal untuk kerupuk, dan memilih layanan ekspedisi cepat",
+        "D": "mengirim makanan tanpa kemasan pelindung agar lebih ringan"
+      },
+      "kunci": "C",
+      "pembahasan": "Kemasan vakum menjaga kesegaran pangan olahan, kardus/pelindung mencegah kerupuk remuk, dan pengiriman cepat menjaga mutu produk.",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-3-1-pg-16",
+      "indikator": "Mengevaluasi strategi menghadapi persaingan harga (HOTS).",
+      "stimulus": "Di lokapasar, tas buatan lokal bersaing dengan tas impor berharga sangat murah namun cepat rusak.",
+      "soal": "Strategi jangka panjang terbaik bagi pengrajin tas Tanggulangin adalah ....",
+      "pilihan": {
+        "A": "ikut menurunkan mutu kulit agar harganya termurah",
+        "B": "meniru merek terkenal milik perusahaan lain secara ilegal",
+        "C": "berhenti memotret produk dengan pencahayaan baik",
+        "D": "menonjolkan keunggulan mutu jahitan, garansi servis, foto jujur, dan desain khas lokal yang menarik"
+      },
+      "kunci": "D",
+      "pembahasan": "Keunggulan mutu, kejujuran informasi, layanan purnajual, dan keunikan desain membangun kepercayaan jangka panjang.",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-3-1-pg-17",
+      "indikator": "Menganalisis risiko tawaran investasi/pinjaman ilegal (HOTS).",
+      "soal": "Sebuah aplikasi tidak dikenal menawarkan keuntungan 50% per minggu tanpa risiko dan tidak terdaftar di OJK. Kesimpulan yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "tawaran tersebut sangat mencurigakan dan berisiko penipuan ilegal sehingga harus dihindari",
+        "B": "tawaran tersebut aman karena menjanjikan untung sangat cepat",
+        "C": "semua pelajar sebaiknya segera menginvestasikan tabungan sekolah di sana",
+        "D": "legalitas OJK tidak berpengaruh terhadap keamanan dana masyarakat"
+      },
+      "kunci": "A",
+      "pembahasan": "Prinsip 2L OJK adalah Legal (berizin resmi) dan Logis (imbal hasil masuk akal). Janji untung besar tanpa risiko adalah ciri investasi bodong.",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-3-1-pg-18",
+      "indikator": "Menyusun strategi menahan belanja impulsif (HOTS).",
+      "stimulus": "Dito memiliki tabungan Rp150.000 untuk membeli sepatu olahraga baru bulan depan. Tiba-tiba ia melihat iklan flash sale jaket keren seharga Rp140.000 yang sebenarnya belum ia butuhkan.",
+      "soal": "Langkah literasi finansial paling bijak yang sebaiknya dilakukan Dito adalah ....",
+      "pilihan": {
+        "A": "langsung membeli jaket sebelum diskon habis lalu meminjam uang untuk sepatu",
+        "B": "menunda 24 jam, mengingat kembali tujuan tabungan sepatu, dan tidak membeli jaket tersebut",
+        "C": "membeli dua jaket sekaligus agar mendapat gratis ongkir",
+        "D": "menghapus rencana membeli sepatu olahraga yang sudah rusak"
+      },
+      "kunci": "B",
+      "pembahasan": "Aturan tunda 24 jam dan fokus pada tujuan tabungan (kebutuhan utama) efektif mencegah belanja impulsif.",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-3-1-pg-19",
+      "indikator": "Menganalisis dampak positif satu kode QRIS (HOTS).",
+      "soal": "Sebelum ada QRIS, satu warung bisa menempel 5–6 kode QR berbeda sesuai aplikasi dompet digital. Dampak ekonomi utama penyeragaman QRIS adalah ....",
+      "pilihan": {
+        "A": "pembeli hanya boleh memakai satu bank saja di seluruh Indonesia",
+        "B": "pedagang kecil dilarang menerima uang tunai lagi",
+        "C": "transaksi lintas aplikasi menjadi efisien, inklusif, dan mudah dipantau dalam satu laporan",
+        "D": "harga semua makanan di warung menjadi sama persis"
+      },
+      "kunci": "C",
+      "pembahasan": "Interoperabilitas QRIS mempercepat transaksi lintas bank/e-wallet serta mendorong inklusi keuangan UMKM.",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-3-1-pg-20",
+      "indikator": "Menilai etika konsumen dalam berbelanja daring (HOTS).",
+      "soal": "Jika barang yang dipesan daring datang sedikit terlambat karena cuaca buruk namun kondisinya baik dan sesuai deskripsi, sikap konsumen yang bijak adalah ....",
+      "pilihan": {
+        "A": "memberi bintang 1 dan menulis kata-kata kasar di kolom ulasan",
+        "B": "menolak membayar padahal barang sudah digunakan",
+        "C": "menyebarkan data pribadi kurir di media sosial",
+        "D": "memberikan ulasan jujur, objektif, dan santun dengan membedakan mutu produk dan kendala cuaca pengiriman"
+      },
+      "kunci": "D",
+      "pembahasan": "Ulasan jujur dan santun membantu pembeli lain serta menjaga keberlangsungan usaha penjual kecil secara adil.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ips-3-1-ur-01",
+      "indikator": "Menuliskan kembali pengertian ekonomi digital dan 3 contohnya.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian ekonomi digital dan sebutkan 3 contoh penerapannya (di rumah, sekolah, atau UMKM Sidoarjo)!",
+      "skor": 12,
+      "jumlahGaris": 5,
+      "kunci": "Ekonomi digital adalah seluruh kegiatan ekonomi (produksi, distribusi, konsumsi, transaksi) yang memanfaatkan teknologi digital dan internet. Contoh: bayar tagihan via mobile banking di rumah, tabungan/transaksi terawasi di sekolah, serta UMKM tas Tanggulangin dan kerupuk udang menjual lewat marketplace dan QRIS.",
+      "pedoman": "Pengertian tepat = 6 poin; 3 contoh relevan = 6 poin."
+    },
+    {
+      "id": "ips-3-1-ur-02",
+      "indikator": "Menuliskan kembali arti e-commerce, QRIS, dan phishing.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali arti dari istilah berikut: (a) e-commerce, (b) QRIS, dan (c) phishing!",
+      "skor": 9,
+      "jumlahGaris": 4,
+      "kunci": "(a) E-commerce: perdagangan barang/jasa melalui platform internet/lokapasar. (b) QRIS: Quick Response Code Indonesian Standard, standar kode QR pembayaran nontunai dari Bank Indonesia. (c) Phishing: penipuan digital yang menyamar sebagai pihak resmi untuk mencuri data rahasia seperti PIN/password/OTP.",
+      "pedoman": "Setiap istilah tepat = 3 poin (3 × 3 = 9 poin)."
+    },
+    {
+      "id": "ips-3-1-ur-03",
+      "indikator": "Menuliskan kembali peran BI dan OJK.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan tugas utama Bank Indonesia (BI) dan Otoritas Jasa Keuangan (OJK)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bank Indonesia (BI) menjaga stabilitas nilai rupiah serta mengatur dan menjaga kelancaran sistem pembayaran nasional (seperti QRIS). OJK mengatur dan mengawasi lembaga jasa keuangan seperti bank, asuransi, pasar modal, dan fintech resmi.",
+      "pedoman": "Peran BI benar = 5 poin; peran OJK benar = 5 poin."
+    },
+    {
+      "id": "ips-3-1-ur-04",
+      "indikator": "Menuliskan kembali 3 peluang ekonomi digital bagi UMKM.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 manfaat/peluang ekonomi digital bagi UMKM lokal di Kabupaten Sidoarjo!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "1) Jangkauan pasar meluas hingga luar daerah/pulau; 2) Efisiensi biaya sewa toko fisik (katalog daring 24 jam); 3) Pencatatan transaksi lebih rapi untuk menghitung laba dan mengakses pembiayaan resmi.",
+      "pedoman": "Setiap manfaat tepat = 3 poin (3 × 3 = 9 poin)."
+    },
+    {
+      "id": "ips-3-1-ur-05",
+      "indikator": "Menuliskan kembali 4 kebiasaan cerdas finansial pelajar.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 kebiasaan cerdas literasi finansial yang harus diterapkan pelajar SMP!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "1) Membedakan kebutuhan dan keinginan; 2) Menabung di awal (10–20% uang saku); 3) Menghindari belanja impulsif (tunda 24 jam); 4) Menjaga keamanan akun (rahasiakan PIN, password, dan kode OTP).",
+      "pedoman": "Setiap kebiasaan tepat = 3 poin (4 × 3 = 12 poin)."
+    },
+    {
+      "id": "ips-3-1-ur-06",
+      "indikator": "Menuliskan kembali perbandingan pembayaran tunai dan nontunai.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 2 kelebihan pembayaran tunai dan 2 kelebihan pembayaran nontunai!",
+      "skor": 8,
+      "jumlahGaris": 4,
+      "kunci": "Tunai: bisa dipakai tanpa internet/listrik, diterima hampir di semua tempat tradisional. Nontunai: nominal pas tanpa kembalian, riwayat transaksi tercatat otomatis dan praktis dibawa.",
+      "pedoman": "Masing-masing 1 kelebihan benar = 2 poin (4 × 2 = 8 poin)."
+    },
+    {
+      "id": "ips-3-1-ur-07",
+      "indikator": "Menghitung rencana anggaran tabungan siswa.",
+      "tipeTulisKembali": false,
+      "soal": "Raka mendapat uang saku Rp15.000 per hari selama 6 hari sekolah dalam seminggu. Jika ia menabung Rp3.000 per hari, berapa total tabungan Raka setelah 4 minggu? Tuliskan langkahnya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Per minggu: 6 × Rp3.000 = Rp18.000. Selama 4 minggu: 4 × Rp18.000 = Rp72.000.",
+      "pedoman": "Langkah benar = 5 poin; hasil Rp72.000 tepat = 5 poin."
+    },
+    {
+      "id": "ips-3-1-ur-08",
+      "indikator": "Menganalisis cara menjaga keamanan saat menerima pesan penipuan.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan 3 langkah aman yang harus dilakukan jika kamu menerima pesan tautan undian berhadiah yang meminta nama, kata sandi, dan kode OTP!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Jangan mengklik tautan atau mengunduh file dari pengirim tak dikenal; 2) Jangan pernah membagikan kata sandi, PIN, atau kode OTP; 3) Verifikasi lewat kanal resmi perusahaan, laporkan kepada orang tua, dan blokir nomor pengirim.",
+      "pedoman": "3 langkah konkret & aman = 10 poin."
+    },
+    {
+      "id": "ips-3-1-ur-09",
+      "indikator": "Memberi solusi tantangan UMKM di marketplace.",
+      "tipeTulisKembali": false,
+      "soal": "Sebutkan 2 tantangan utama yang dihadapi pengrajin kerupuk udang atau tas lokal saat berjualan daring, lalu berikan 1 solusi untuk masing-masing tantangan!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Contoh: 1) Produk makanan mudah remuk saat dikirim → solusi: kemasan kedap udara + kardus pelindung kuat. 2) Persaingan harga ketat → solusi: menjaga mutu produk, foto jujur & menarik, serta pelayanan ramah.",
+      "pedoman": "Setiap pasangan tantangan + solusi logis = 5 poin."
+    },
+    {
+      "id": "ips-3-1-ur-10",
+      "indikator": "Menyusun skala prioritas keuangan remaja.",
+      "tipeTulisKembali": false,
+      "soal": "Kamu memiliki uang Rp100.000 dengan daftar keinginan: buku latihan ujian (Rp45.000), pulpen & penggaris (Rp15.000), gantungan kunci lucu (Rp35.000), dan menabung. Susunlah pembagian uangmu disertai alasan singkat!",
+      "skor": 10,
+      "jumlahGaris": 4,
+      "kunci": "Contoh ideal: Buku latihan ujian Rp45.000 + alat tulis Rp15.000 = Rp60.000 (kebutuhan belajar prioritas); sisa Rp40.000 ditabung (atau sebagian kecil sesuai anggaran jika tetap menyisihkan tabungan). Gantungan kunci ditunda karena termasuk keinginan.",
+      "pedoman": "Total tepat Rp100.000 = 3 poin; mendahulukan kebutuhan belajar = 4 poin; menyisihkan tabungan & alasan logis = 3 poin."
+    }
+  ]
+}

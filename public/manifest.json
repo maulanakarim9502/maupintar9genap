@@ -1,0 +1,17 @@
+{
+  "name": "Dunia Belajar Kotak — Kelas 9 Semester Genap",
+  "short_name": "Belajar Kotak 9",
+  "description": "Aplikasi belajar SMP/MTs Kelas 9 Semester Genap Kurikulum Merdeka Fase D — Konteks Sidoarjo & Porong.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8f4fb",
+  "theme_color": "#3b8526",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_maupintar_282e2273.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

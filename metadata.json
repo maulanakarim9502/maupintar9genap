@@ -1,0 +1,6 @@
+{
+  "name": "Dunia Belajar Kotak — Kelas 9 Genap",
+  "description": "Aplikasi belajar bertema blok pixel untuk SMP/MTs Kelas 9 Semester Genap (Kurikulum Merdeka Fase D, konteks Sidoarjo & Porong) dilengkapi materi hafalan, 20 PG Mode Ujian Aman, 10 uraian cetak A4 Times New Roman 11 pt, Paket Belajar Hafalan, dan pemandu suara MauPintar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
