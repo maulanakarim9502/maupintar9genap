@@ -1,0 +1,579 @@
+{
+  "key": "pjok/bab-5/sub-1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "babNo": 5,
+  "babJudul": "Aktivitas Gerak Berirama dan Kebugaran Jasmani",
+  "subBabNo": 1,
+  "subBabJudul": "Komponen Kebugaran Jasmani untuk Kesehatan",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": false,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemanfaatan Gerak Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami komponen kebugaran jasmani terkait kesehatan serta merancang dan mempraktikkan latihan terukur dengan aman."
+  ],
+  "atp": [
+    "Mengidentifikasi 5 komponen kebugaran jasmani yang berkaitan dengan kesehatan.",
+    "Menghubungkan setiap komponen dengan bentuk latihan dan tes pengukuran sederhana yang sesuai.",
+    "Menerapkan prinsip latihan FITT serta pentingnya pemanasan dan pendinginan."
+  ],
+  "petaBab": [
+    {
+      "subBab": "5.1 Komponen Kebugaran Jasmani untuk Kesehatan",
+      "cp": "Elemen Pemanfaatan Gerak Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami komponen kebugaran jasmani terkait kesehatan serta merancang dan mempraktikkan latihan terukur dengan aman.",
+      "tujuan": "Mengidentifikasi 5 komponen kebugaran jasmani yang berkaitan dengan kesehatan."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kebugaran Jasmani",
+      "arti": "Kemampuan tubuh melakukan aktivitas sehari-hari secara bugar tanpa kelelahan berlebih dan masih punya cadangan tenaga.",
+      "contohKalimat": "Pelajar dengan kebugaran jasmani baik lebih fokus belajar di kelas."
+    },
+    {
+      "istilah": "Kardiorespirasi",
+      "arti": "Daya tahan jantung dan paru-paru menyalurkan oksigen ke seluruh otot saat beraktivitas lama.",
+      "contohKalimat": "Joging 20 menit melatih daya tahan kardiorespirasi."
+    },
+    {
+      "istilah": "Kelenturan",
+      "arti": "Kemampuan sendi dan otot bergerak pada ruang gerak yang luas tanpa cedera.",
+      "contohKalimat": "Peregangan statis dan cium lutut melatih kelenturan tubuh."
+    },
+    {
+      "istilah": "Prinsip FITT",
+      "arti": "Pedoman latihan terukur: Frequency (frekuensi), Intensity (intensitas), Time (durasi), Type (jenis).",
+      "contohKalimat": "Latihan kebugaran remaja disusun mengikuti prinsip FITT."
+    },
+    {
+      "istilah": "Denyut Nadi Maksimal",
+      "arti": "Perkiraan batas tertinggi detak jantung per menit: 220 − usia (tahun).",
+      "contohKalimat": "Untuk siswa usia 15 tahun, DNM sekitar 205 denyut/menit."
+    },
+    {
+      "istilah": "IMT (BMI)",
+      "arti": "Indeks Massa Tubuh = berat badan (kg) dibagi kuadrat tinggi badan (m²).",
+      "contohKalimat": "IMT membantu memantau komposisi tubuh ideal."
+    }
+  ],
+  "pemantik": [
+    "Mengapa dua teman dengan usia sama bisa berbeda daya tahannya saat berlari mengelilingi lapangan sekolah?",
+    "Apa risiko yang mungkin terjadi jika langsung melakukan sprint tanpa pemanasan terlebih dahulu?",
+    "Berapa lama rekomendasi WHO untuk aktivitas fisik harian remaja usia sekolah?"
+  ],
+  "pengertian": {
+    "definisi": "Kebugaran jasmani terkait kesehatan adalah derajat kesiapan fisik tubuh yang mencakup lima komponen utama—daya tahan jantung-paru, kekuatan otot, daya tahan otot, kelenturan, dan komposisi tubuh—agar seseorang dapat beraktivitas produktif, terhindar dari penyakit degeneratif, serta tetap menikmati waktu luang.",
+    "contoh": [
+      "Daya tahan jantung-paru: lari santai (joging), bersepeda di pagi hari, renang, senam irama.",
+      "Kekuatan & daya tahan otot: push-up, sit-up, plank, back-up, squat.",
+      "Kelenturan: peregangan bahu, punggung, hamstring, dan gerakan yoga ringan."
+    ],
+    "penerapan": "Siswa kelas IX dapat menjadwalkan latihan ringan 3–5 kali seminggu (30–60 menit) untuk menjaga stamina menjelang asesmen akhir jenjang.",
+    "kaitanKonsep": "Melengkapi pemahaman kesehatan remaja dan P3K pada Bab 7 PJOK."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Lima Komponen Kebugaran Jasmani Terkait Kesehatan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Komponen, Latihan, dan Cara Pengukuran",
+      "kolom": [
+        "Komponen",
+        "Latihan yang Tepat",
+        "Contoh Tes Sederhana"
+      ],
+      "baris": [
+        [
+          "Daya Tahan Jantung-Paru",
+          "Joging, bersepeda, lompat tali, senam aerobik",
+          "Lari 12 menit / lari 1.000–1.200 m / bleep test"
+        ],
+        [
+          "Kekuatan Otot",
+          "Push-up, pull-up, squat, angkat beban ringan",
+          "Hand grip dynamometer / push-up maksimal"
+        ],
+        [
+          "Daya Tahan Otot",
+          "Plank, sit-up repetisi banyak, wall sit",
+          "Sit-up 60 detik / push-up 60 detik"
+        ],
+        [
+          "Kelenturan (Fleksibilitas)",
+          "Peregangan dinamis & statis, sikap cium lutut",
+          "Sit and reach test"
+        ],
+        [
+          "Komposisi Tubuh",
+          "Kombinasi olahraga aerobik & gizi seimbang",
+          "Perhitungan IMT = BB (kg) / (TB (m))²"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Prinsip Latihan FITT & Zona Denyut Nadi"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Frequency (Frekuensi): seberapa sering berlatih (idealnya 3–5 kali per minggu).",
+        "Intensity (Intensitas): tingkat berat latihan; zona latihan kebugaran sehat 60%–85% dari DNM.",
+        "Time (Durasi): lamanya satu sesi latihan (minimal 20–60 menit, termasuk pemanasan & pendinginan).",
+        "Type (Jenis): pemilihan bentuk latihan sesuai tujuan (aerobik, kekuatan, kelenturan, atau gerak berirama)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Urutan Sesi Latihan yang Aman"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Setiap olahraga wajib dimulai dengan pemanasan (warming up) 5–10 menit untuk menaikkan suhu otot dan melumasi sendi, dilanjutkan latihan inti, lalu ditutup pendinginan (cooling down) 5–10 menit agar detak jantung turun bertahap dan mencegah pegal atau pusing mendadak."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Menghitung DNM Remaja",
+      "isi": "Rumus perkiraan Denyut Nadi Maksimal (DNM) = 220 − usia. Jika usiamu 15 tahun, DNM = 220 − 15 = 205 kali/menit. Jangan paksakan latihan melampaui batas aman tanpa pengawasan pelatih."
+    }
+  ],
+  "hafalkan": [
+    "5 komponen kebugaran terkait kesehatan: daya tahan jantung-paru, kekuatan otot, daya tahan otot, kelenturan, dan komposisi tubuh.",
+    "Push-up melatih otot lengan/dada; sit-up & plank melatih otot perut; back-up melatih otot punggung; squat melatih otot tungkai.",
+    "Prinsip FITT: Frequency (frekuensi), Intensity (intensitas), Time (durasi), Type (jenis).",
+    "Rumus Denyut Nadi Maksimal (DNM) = 220 − usia (tahun).",
+    "Rumus IMT = Berat Badan (kg) / [Tinggi Badan (m)]².",
+    "Urutan latihan aman: pemanasan (warming up) → latihan inti → pendinginan (cooling down)."
+  ],
+  "tahukahKamu": "Organisasi Kesehatan Dunia (WHO) merekomendasikan anak dan remaja usia 5–17 tahun melakukan aktivitas fisik intensitas sedang hingga berat rata-rata 60 menit setiap hari.",
+  "rangkuman": [
+    "Kebugaran jasmani membantu tubuh bekerja bugar tanpa kelelahan berlebih serta menyisakan energi cadangan.",
+    "Lima komponen kebugaran kesehatan perlu dilatih seimbang: kardiorespirasi, kekuatan, daya tahan otot, kelenturan, dan komposisi tubuh.",
+    "Prinsip FITT dan pemantauan denyut nadi memastikan latihan efektif sekaligus aman bagi remaja.",
+    "Pemanasan sebelum latihan dan pendinginan setelah latihan wajib dilakukan untuk mencegah cedera otot/sendi."
+  ],
+  "gambar": [
+    {
+      "id": "pjok-bab-5-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "alt": "Ilustrasi dan skema konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) grade 9 topic Komponen Kebugaran Jasmani untuk Kesehatan, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 5 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Ayo bergerak sehat di Bab 5 PJOK tentang komponen kebugaran jasmani. Di sini kamu akan mengenal lima komponen kebugaran, cara menghitung denyut nadi maksimal, serta prinsip latihan FITT. Ingat, selalu lakukan pemanasan sebelum berolahraga dan pendinginan sesudahnya agar terhindar dari cedera!",
+  "pilgan": [
+    {
+      "id": "pjok-bab-5-sub-1-pg-01",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Kemampuan tubuh melakukan aktivitas harian dengan bugar tanpa kelelahan berlebihan dan masih memiliki cadangan tenaga disebut ....",
+      "pilihan": {
+        "A": "kebugaran jasmani",
+        "B": "kelincahan sesaat",
+        "C": "keseimbangan statis",
+        "D": "reaksi refleks"
+      },
+      "kunci": "A",
+      "pembahasan": "Itulah definisi baku kebugaran jasmani dalam PJOK.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-02",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Berikut ini yang termasuk 5 komponen kebugaran jasmani terkait KESEHATAN adalah ....",
+      "pilihan": {
+        "A": "kecepatan menendang bola saja",
+        "B": "daya tahan jantung-paru, kekuatan otot, daya tahan otot, kelenturan, komposisi tubuh",
+        "C": "keseimbangan berdiri di satu jari",
+        "D": "ketepatan melempar panah"
+      },
+      "kunci": "B",
+      "pembahasan": "Kelima komponen tersebut secara langsung memengaruhi derajat kesehatan tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-03",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Bentuk latihan yang paling efektif untuk meningkatkan daya tahan jantung dan paru-paru (kardiorespirasi) adalah ....",
+      "pilihan": {
+        "A": "bermain catur 2 jam",
+        "B": "menahan napas sambil duduk",
+        "C": "joging, bersepeda, atau senam aerobik teratur",
+        "D": "menulis catatan di meja belajar"
+      },
+      "kunci": "C",
+      "pembahasan": "Latihan aerobik ritmis melibatkan otot besar dalam waktu cukup lama sehingga melatih jantung-paru.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-04",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Gerakan sit-up dan plank terutama melatih kekuatan serta daya tahan otot bagian ....",
+      "pilihan": {
+        "A": "leher belakang",
+        "B": "telapak kaki",
+        "C": "jari tangan",
+        "D": "perut (inti tubuh / core)"
+      },
+      "kunci": "D",
+      "pembahasan": "Sit-up dan plank menargetkan otot perut dan stabilitas inti tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-05",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Gerakan push-up dengan teknik benar terutama melatih otot ....",
+      "pilihan": {
+        "A": "lengan (trisep), bahu, dan dada",
+        "B": "betis bawah saja",
+        "C": "rahang dan pelipis",
+        "D": "telapak kaki"
+      },
+      "kunci": "A",
+      "pembahasan": "Push-up membebani otot dada (pektoralis), bahu depan, dan lengan belakang (trisep).",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-06",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (sedang).",
+      "soal": "Untuk melatih kelenturan (fleksibilitas) otot pinggang dan paha belakang, tes sederhana yang biasa dipakai adalah ....",
+      "pilihan": {
+        "A": "lari cepat 50 meter",
+        "B": "sit and reach (duduk menjangkau ke depan)",
+        "C": "lempar cakram",
+        "D": "angkat besi maksimal"
+      },
+      "kunci": "B",
+      "pembahasan": "Sit and reach mengukur jangkauan kelenturan punggung bawah dan hamstring.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-07",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Dalam prinsip latihan FITT, huruf \"I\" berarti ....",
+      "pilihan": {
+        "A": "Imajinasi",
+        "B": "Istirahat total",
+        "C": "Intensity (tingkat beratnya latihan)",
+        "D": "Imunisasi"
+      },
+      "kunci": "C",
+      "pembahasan": "FITT = Frequency, Intensity, Time, Type.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-08",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Seorang siswa kelas IX berusia 15 tahun. Perkiraan Denyut Nadi Maksimal (DNM) siswa tersebut adalah ....",
+      "pilihan": {
+        "A": "185 denyut/menit",
+        "B": "195 denyut/menit",
+        "C": "200 denyut/menit",
+        "D": "205 denyut/menit"
+      },
+      "kunci": "D",
+      "pembahasan": "DNM = 220 − usia = 220 − 15 = 205 denyut/menit.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-09",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Urutan tahapan sesi latihan kebugaran jasmani yang paling aman adalah ....",
+      "pilihan": {
+        "A": "pemanasan → latihan inti → pendinginan",
+        "B": "latihan inti → pemanasan → langsung tidur",
+        "C": "pendinginan → sprint → pemanasan",
+        "D": "langsung latihan berat tanpa pemanasan"
+      },
+      "kunci": "A",
+      "pembahasan": "Pemanasan menyiapkan otot/jantung, latihan inti melatih target, pendinginan menurunkan denyut secara bertahap.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-10",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Tujuan utama melakukan pemanasan (warming up) sebelum berolahraga adalah ....",
+      "pilihan": {
+        "A": "membuat tubuh langsung kelelahan",
+        "B": "meningkatkan suhu otot, aliran darah, dan mengurangi risiko cedera",
+        "C": "menurunkan detak jantung hingga nol",
+        "D": "menghentikan keringat saat berlari"
+      },
+      "kunci": "B",
+      "pembahasan": "Otot yang hangat lebih elastis sehingga lebih aman dari kram atau terkilir.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-11",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Latihan back-up (tengkurap lalu mengangkat dada perlahan) bermanfaat untuk menguatkan otot ....",
+      "pilihan": {
+        "A": "betis",
+        "B": "lengan bawah",
+        "C": "punggung",
+        "D": "leher depan"
+      },
+      "kunci": "C",
+      "pembahasan": "Back-up menargetkan otot punggung bawah agar postur tubuh tetap tegak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-12",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (sedang).",
+      "soal": "Rumus menghitung Indeks Massa Tubuh (IMT) yang benar adalah ....",
+      "pilihan": {
+        "A": "Tinggi Badan × Berat Badan",
+        "B": "Berat Badan + Tinggi Badan",
+        "C": "Tinggi Badan (cm) − 100",
+        "D": "Berat Badan (kg) ÷ [Tinggi Badan (m)]²"
+      },
+      "kunci": "D",
+      "pembahasan": "IMT = BB (kg) / (TB dalam meter)².",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-13",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (sulit).",
+      "soal": "Jika berat badan Rafi 50 kg dan tinggi badannya 1,6 m, nilai IMT Rafi kira-kira adalah ....",
+      "pilihan": {
+        "A": "19,5 kg/m²",
+        "B": "31,2 kg/m²",
+        "C": "15,0 kg/m²",
+        "D": "25,0 kg/m²"
+      },
+      "kunci": "A",
+      "pembahasan": "1,6² = 2,56. IMT = 50 / 2,56 ≈ 19,53 kg/m² (kategori normal).",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-14",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (sedang).",
+      "soal": "Salah satu manfaat pendinginan (cooling down) setelah berlari jauh adalah ....",
+      "pilihan": {
+        "A": "menambah nyeri sendi secara tiba-tiba",
+        "B": "membantu menormalkan detak jantung dan mengurangi penumpukan asam laktat",
+        "C": "membuat suhu tubuh terus naik",
+        "D": "menggantikan kebutuhan minum air putih"
+      },
+      "kunci": "B",
+      "pembahasan": "Pendinginan bertahap mencegah pusing dan membantu pemulihan otot.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-15",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (sedang).",
+      "soal": "Posisi jari yang paling tepat untuk mengukur denyut nadi di pergelangan tangan (arteri radialis) adalah menggunakan ....",
+      "pilihan": {
+        "A": "ibu jari saja",
+        "B": "ujung jari telunjuk dan jari tengah",
+        "C": "seluruh telapak tangan mengepal",
+        "D": "siku tangan kanan"
+      },
+      "kunci": "C",
+      "pembahasan": "Jangan memakai ibu jari karena ibu jari memiliki denyut sendiri yang bisa membingungkan; gunakan ujung telunjuk dan jari tengah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-16",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Keserasian antara gerak langkah kaki, ayunan lengan, dan ketukan musik merupakan ciri utama ....",
+      "pilihan": {
+        "A": "tolak peluru",
+        "B": "angkat berat",
+        "C": "catur cepat",
+        "D": "aktivitas gerak berirama (senam irama)"
+      },
+      "kunci": "D",
+      "pembahasan": "Senam irama menekankan keluwesan, kontinuitas gerak, dan ketepatan irama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-17",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Latihan squat dengan punggung tegak dan lutut sejajar ujung kaki melatih kekuatan otot ....",
+      "pilihan": {
+        "A": "tungkai (paha dan bokong)",
+        "B": "pergelangan tangan",
+        "C": "kelopak mata",
+        "D": "jari kaki saja"
+      },
+      "kunci": "A",
+      "pembahasan": "Squat melatih quadriceps, hamstring, dan otot gluteus pada tungkai.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-18",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Dalam prinsip FITT, anjuran berolahraga kebugaran \"3 hingga 5 kali seminggu\" menunjukkan aspek ....",
+      "pilihan": {
+        "A": "Type",
+        "B": "Frequency",
+        "C": "Time",
+        "D": "Intensity"
+      },
+      "kunci": "B",
+      "pembahasan": "Frequency menyatakan berapa kali latihan dilakukan dalam seminggu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-19",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (mudah).",
+      "soal": "Minum air putih secukupnya sebelum, saat, dan setelah berolahraga penting untuk mencegah ....",
+      "pilihan": {
+        "A": "kelenturan otot",
+        "B": "pertumbuhan tulang",
+        "C": "dehidrasi dan kram otot",
+        "D": "detak jantung normal"
+      },
+      "kunci": "C",
+      "pembahasan": "Keringat mengeluarkan cairan dan elektrolit yang harus segera diganti agar tidak dehidrasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-5-sub-1-pg-20",
+      "indikator": "Menguasai konsep Komponen Kebugaran Jasmani untuk Kesehatan (sulit).",
+      "soal": "Jika siswa usia 14 tahun (DNM = 206) berlatih pada intensitas 70% DNM, perkiraan denyut nadi latihannya sekitar ....",
+      "pilihan": {
+        "A": "80 denyut/menit",
+        "B": "100 denyut/menit",
+        "C": "190 denyut/menit",
+        "D": "144 denyut/menit"
+      },
+      "kunci": "D",
+      "pembahasan": "0,70 × 206 = 144,2 ≈ 144 denyut/menit.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-bab-5-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian kebugaran jasmani secara lengkap!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Kebugaran jasmani adalah kemampuan tubuh melakukan aktivitas sehari-hari secara bugar tanpa mengalami kelelahan berlebihan serta masih memiliki cadangan tenaga untuk menikmati waktu luang.",
+      "pedoman": "Pengertian utuh & akurat (10)."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 5 komponen kebugaran jasmani yang berkaitan dengan kesehatan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Daya tahan jantung-paru (kardiorespirasi), 2) Kekuatan otot, 3) Daya tahan otot, 4) Kelenturan (fleksibilitas), 5) Komposisi tubuh.",
+      "pedoman": "Setiap komponen bernilai 2 poin."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali kepanjangan dan arti prinsip latihan FITT!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Frequency (frekuensi/berapa kali per minggu), Intensity (intensitas/berat latihan), Time (durasi/lama latihan), Type (jenis latihan).",
+      "pedoman": "Setiap unsur tepat bernilai 2,5 poin."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan otot utama yang dilatih oleh gerakan: push-up, sit-up, back-up, dan squat!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Push-up: lengan/bahu/dada; sit-up: perut; back-up: punggung; squat: tungkai/paha.",
+      "pedoman": "Masing-masing bernilai 2,5 poin."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus Denyut Nadi Maksimal (DNM) dan rumus Indeks Massa Tubuh (IMT)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "DNM = 220 − usia (tahun). IMT = Berat Badan (kg) ÷ [Tinggi Badan (m)]².",
+      "pedoman": "Masing-masing rumus bernilai 5 poin."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 tahapan wajib dalam satu sesi latihan olahraga yang aman!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Pemanasan (warming up), 2) Latihan inti, 3) Pendinginan (cooling down).",
+      "pedoman": "Urutan tepat (10)."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": false,
+      "soal": "Hitunglah DNM dan batas bawah zona latihan (60% DNM) untuk siswa kelas IX berusia 15 tahun!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "DNM = 220 − 15 = 205 denyut/menit. 60% × 205 = 123 denyut/menit.",
+      "pedoman": "DNM (5), 60% DNM = 123 (5)."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa mengukur denyut nadi di pergelangan tangan dianjurkan memakai jari telunjuk dan jari tengah, bukan ibu jari?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena ibu jari memiliki pembuluh arteri dengan denyut cukup kuat sendiri sehingga dapat mengacaukan hasil hitungan nadi.",
+      "pedoman": "Alasan fisiologis tepat (10)."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan 2 manfaat melakukan pendinginan (cooling down) setelah berolahraga berat!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Menurunkan detak jantung dan suhu tubuh secara bertahap, mencegah pusing, serta mengurangi rasa pegal/kaku otot.",
+      "pedoman": "Dua manfaat tepat (10)."
+    },
+    {
+      "id": "pjok-bab-5-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Komponen Kebugaran Jasmani untuk Kesehatan.",
+      "tipeTulisKembali": false,
+      "soal": "Susunlah rencana latihan kebugaran sederhana 1 minggu (minimal 3 hari) untuk dirimu sendiri dengan menerapkan prinsip FITT!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: Senin (joging 25 menit, intensitas sedang), Rabu (push-up/sit-up/plank/squat 20 menit + peregangan), Jumat (senam irama/bersepeda 30 menit). Semua diawali pemanasan 5 menit dan pendinginan 5 menit.",
+      "pedoman": "Memuat F, I, T, T secara realistis dan aman (10)."
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "key": "ipa/bab-7/sub-1",
+  "mapelId": "ipa",
+  "mapel": "Ilmu Pengetahuan Alam (IPA)",
+  "babNo": 7,
+  "babJudul": "Isu-Isu Lingkungan",
+  "subBabNo": 1,
+  "subBabJudul": "Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemahaman IPA Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menganalisis isu lingkungan global dan lokal (pemanasan global, krisis energi, pencemaran sampah) serta merancang solusi berkelanjutan."
+  ],
+  "atp": [
+    "Menjelaskan mekanisme efek rumah kaca, gas rumah kaca utama, dan dampak pemanasan global.",
+    "Membedakan sumber energi fosil dan sumber energi terbarukan ramah lingkungan.",
+    "Menerapkan prinsip pengelolaan sampah 3R/5R dan pengurangan jejak karbon di sekolah."
+  ],
+  "petaBab": [
+    {
+      "subBab": "7.1 Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah",
+      "cp": "Elemen Pemahaman IPA Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menganalisis isu lingkungan global dan lokal (pemanasan global, krisis energi, pencemaran sampah) serta merancang solusi berkelanjutan.",
+      "tujuan": "Menjelaskan mekanisme efek rumah kaca, gas rumah kaca utama, dan dampak pemanasan global."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Efek Rumah Kaca",
+      "arti": "Proses pemerangkapan sebagian panas matahari oleh gas-gas di atmosfer bumi.",
+      "contohKalimat": "Efek rumah kaca alami membuat bumi tetap hangat dan layak huni."
+    },
+    {
+      "istilah": "Pemanasan Global",
+      "arti": "Peningkatan suhu rata-rata permukaan bumi akibat berlebihnya konsentrasi gas rumah kaca.",
+      "contohKalimat": "Pembakaran bahan bakar fosil mempercepat pemanasan global."
+    },
+    {
+      "istilah": "Gas Rumah Kaca",
+      "arti": "Gas penahan panas atmosfer seperti CO₂, metana (CH₄), N₂O, dan uap air.",
+      "contohKalimat": "Asap kendaraan bermotor menyumbang gas CO₂."
+    },
+    {
+      "istilah": "Jejak Karbon",
+      "arti": "Total emisi gas rumah kaca yang dihasilkan oleh aktivitas individu, produk, atau kegiatan.",
+      "contohKalimat": "Bersepeda ke sekolah mengurangi jejak karbon harian."
+    },
+    {
+      "istilah": "Energi Terbarukan",
+      "arti": "Sumber energi yang dapat diperbarui secara alami dan rendah emisi seperti surya, angin, dan air.",
+      "contohKalimat": "Panel surya mengubah cahaya matahari menjadi energi listrik."
+    },
+    {
+      "istilah": "Prinsip 3R",
+      "arti": "Reduce (kurangi), Reuse (gunakan kembali), dan Recycle (daur ulang) dalam mengelola sampah.",
+      "contohKalimat": "Siswa menerapkan 3R dengan membawa kotak makan dari rumah."
+    }
+  ],
+  "pemantik": [
+    "Apakah kamu merasakan cuaca siang hari di Sidoarjo terasa semakin panas dalam beberapa tahun terakhir?",
+    "Dari mana asal listrik yang menyalakan lampu kelas kita setiap hari, dan apa dampaknya jika boros listrik?",
+    "Menurutmu, mengapa langkah Reduce (mengurangi) lebih utama daripada Recycle (mendaur ulang)?"
+  ],
+  "pengertian": {
+    "definisi": "Isu lingkungan adalah permasalahan kerusakan atau ketidakseimbangan ekosistem akibat aktivitas manusia dan perubahan iklim, seperti pemanasan global, menipisnya energi fosil, serta menumpuknya sampah plastik dan organik yang tidak terkelola.",
+    "contoh": [
+      "Pemanasan global: mencairnya es kutub, naiknya permukaan air laut (mengancam wilayah pesisir/tambak), dan cuaca ekstrem.",
+      "Krisis energi: ketergantungan pada batu bara, minyak bumi, dan gas alam yang jumlahnya terbatas.",
+      "Pengelolaan sampah: bank sampah sekolah, pengomposan daun kering, dan pengurangan botol plastik sekali pakai."
+    ],
+    "penerapan": "Pelajar berperan langsung melalui hemat listrik/air, memilih transportasi ramah lingkungan, menanam pohon peneduh, serta memilah sampah sejak dari ruang kelas.",
+    "kaitanKonsep": "Berkaitan erat dengan PAI Bab 6 (Khalifatullah fil Ard) dan IPS Bab 4 (SDGs pilar lingkungan)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Efek Rumah Kaca dan Pemanasan Global"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Secara alami, efek rumah kaca sangat bermanfaat karena menjaga suhu rata-rata bumi sekitar 15 °C (tanpa efek ini bumi membeku hingga −18 °C). Namun, pembakaran batu bara, BBM, penebangan hutan (deforestasi), dan penumpukan sampah organik memicu lonjakan gas karbon dioksida (CO₂) dan metana (CH₄). Panas terperangkap berlebihan sehingga terjadi pemanasan global."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Energi Fosil dan Energi Terbarukan",
+      "kolom": [
+        "Aspek",
+        "Energi Fosil (Tak Terbarukan)",
+        "Energi Terbarukan"
+      ],
+      "baris": [
+        [
+          "Contoh",
+          "Batu bara, minyak bumi, gas alam",
+          "Surya, angin, air (PLTA), panas bumi, biomassa"
+        ],
+        [
+          "Ketersediaan",
+          "Terbatas, butuh jutaan tahun terbentuk",
+          "Melimpah dan terus diperbarui alam"
+        ],
+        [
+          "Emisi Karbon",
+          "Tinggi (memicu pemanasan global)",
+          "Sangat rendah / ramah lingkungan"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Prioritas Pengelolaan Sampah: Prinsip 3R (+ Refuse & Rot)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Reduce (Kurangi): membatasi timbulan sampah sejak awal, misal membawa tumbler dan tas kain.",
+        "Reuse (Gunakan kembali): memakai ulang wadah kaca, kotak makan, atau sisi kosong kertas bekas.",
+        "Recycle (Daur ulang): mengolah sampah kertas, plastik, atau kaleng menjadi barang baru.",
+        "Pengomposan (Rot): mengolah sisa sayur dan daun kering menjadi pupuk kompos untuk kebun sekolah."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Bahaya Mikroplastik di Laut",
+      "isi": "Sampah plastik yang dibuang ke sungai akan terbawa ke laut dan terpecah menjadi serpihan kecil (< 5 mm) bernama mikroplastik. Mikroplastik dapat termakan ikan atau kerang lalu masuk ke rantai makanan manusia."
+    }
+  ],
+  "hafalkan": [
+    "Efek rumah kaca alami menjaga suhu bumi tetap hangat; jika berlebihan memicu pemanasan global.",
+    "Gas rumah kaca utama: karbon dioksida (CO₂), metana (CH₄), dinitrogen oksida (N₂O), dan uap air.",
+    "Penyebab utama pemanasan global: pembakaran energi fosil, deforestasi, limbah industri, dan pembusukan sampah organik tanpa kelola.",
+    "Dampak pemanasan global: es kutub mencair, permukaan laut naik, gelombang panas, dan gagal panen.",
+    "Contoh energi terbarukan: tenaga surya, angin, air, panas bumi (geotermal), dan biomassa.",
+    "Prinsip 3R pengelolaan sampah: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang)."
+  ],
+  "tahukahKamu": "Satu pohon dewasa yang rindang mampu menyerap belasan hingga puluhan kilogram gas CO₂ setiap tahun melalui proses fotosintesis!",
+  "rangkuman": [
+    "Pemanasan global disebabkan oleh meningkatnya konsentrasi gas rumah kaca (terutama CO₂ dan CH₄) akibat aktivitas manusia.",
+    "Transisi dari energi fosil ke energi terbarukan menurunkan emisi karbon sekaligus mengatasi krisis energi.",
+    "Pengelolaan sampah efektif dimulai dari pemilahan dan penerapan 3R (Reduce, Reuse, Recycle) serta pengomposan.",
+    "Setiap pelajar dapat mengecilkan jejak karbonnya melalui kebiasaan hemat listrik, mengurangi plastik, dan merawat tanaman."
+  ],
+  "gambar": [
+    {
+      "id": "ipa-bab-7-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "alt": "Ilustrasi dan skema konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Ilmu Pengetahuan Alam (IPA) grade 9 topic Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 7 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Ilmu Pengetahuan Alam (IPA)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 7 IPA kita membahas isu-isu lingkungan: pemanasan global, krisis energi, dan pengelolaan sampah. Menjaga bumi bukan tugas orang dewasa saja—tindakan kecil seperti mematikan lampu dan membawa botol minum sangat berarti. Mari pahami sains di balik perubahan iklim agar kita bisa mengambil langkah nyata yang tepat!",
+  "pilgan": [
+    {
+      "id": "ipa-bab-7-sub-1-pg-01",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Gas rumah kaca utama yang banyak dihasilkan dari pembakaran bahan bakar fosil (BBM dan batu bara) adalah ....",
+      "pilihan": {
+        "A": "karbon dioksida (CO₂)",
+        "B": "helium (He)",
+        "C": "neon (Ne)",
+        "D": "argon (Ar)"
+      },
+      "kunci": "A",
+      "pembahasan": "Pembakaran batu bara, bensin, dan solar melepaskan gas CO₂ dalam jumlah besar.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-02",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (sedang).",
+      "soal": "Pernyataan yang benar mengenai efek rumah kaca ALAMI adalah ....",
+      "pilihan": {
+        "A": "selalu berbahaya dan harus dihilangkan 100%",
+        "B": "diperlukan untuk menjaga suhu bumi tetap hangat agar layak dihuni",
+        "C": "disebabkan oleh gedung bertingkat berdinding kaca semata",
+        "D": "hanya terjadi di negara bersalju"
+      },
+      "kunci": "B",
+      "pembahasan": "Tanpa efek rumah kaca alami, suhu rata-rata bumi akan membeku sekitar −18 °C.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-03",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (sedang).",
+      "soal": "Gas rumah kaca yang banyak dilepaskan dari tumpukan sampah organik membusuk dan peternakan adalah ....",
+      "pilihan": {
+        "A": "oksigen (O₂)",
+        "B": "nitrogen (N₂)",
+        "C": "metana (CH₄)",
+        "D": "hidrogen (H₂)"
+      },
+      "kunci": "C",
+      "pembahasan": "Penguraian anaerob sampah organik menghasilkan gas metana (CH₄).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-04",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Dampak pemanasan global yang secara langsung mengancam kawasan tambak dan permukiman pesisir adalah ....",
+      "pilihan": {
+        "A": "berkurangnya jumlah gunung berapi",
+        "B": "meningkatnya ketebalan es kutub",
+        "C": "hilangnya gaya gravitasi bumi",
+        "D": "naiknya permukaan air laut dan banjir rob"
+      },
+      "kunci": "D",
+      "pembahasan": "Mencairnya es kutub dan pemuaian air laut menaikkan tinggi muka laut.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-05",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Kelompok sumber energi berikut yang SELURUHNYA termasuk energi terbarukan adalah ....",
+      "pilihan": {
+        "A": "surya, angin, air, dan panas bumi",
+        "B": "batu bara, solar, dan gas alam",
+        "C": "minyak tanah, bensin, dan avtur",
+        "D": "angin, batu bara, dan bensin"
+      },
+      "kunci": "A",
+      "pembahasan": "Surya, angin, air, dan panas bumi terus diperbarui alam serta rendah emisi.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-06",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Tindakan membawa botol minum isi ulang (tumbler) untuk menghindari beli air kemasan plastik termasuk prinsip ....",
+      "pilihan": {
+        "A": "Recycle",
+        "B": "Reduce",
+        "C": "Deforestasi",
+        "D": "Combustion"
+      },
+      "kunci": "B",
+      "pembahasan": "Reduce berarti mengurangi timbulan sampah sejak awal.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-07",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Mengolah daun kering dan sisa sayuran kantin menjadi pupuk kompos bermanfaat untuk ....",
+      "pilihan": {
+        "A": "menambah gas beracun di kelas",
+        "B": "menghasilkan mikroplastik baru",
+        "C": "mengurangi volume sampah organik dan menyuburkan tanah",
+        "D": "mematikan seluruh cacing tanah"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengomposan mengembalikan unsur hara ke tanah sekaligus mengurangi sampah TPA.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-08",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Mengapa penebangan hutan secara liar (deforestasi) memperparah pemanasan global?",
+      "pilihan": {
+        "A": "Karena pohon mengeluarkan gas bensin",
+        "B": "Karena hutan menyerap seluruh cahaya bintang",
+        "C": "Karena akar pohon membuat suhu atmosfer membeku",
+        "D": "Karena berkurangnya tumbuhan yang menyerap CO₂ saat fotosintesis"
+      },
+      "kunci": "D",
+      "pembahasan": "Tumbuhan hijau menyerap CO₂ atmosfer; deforestasi mengurangi penyerapan karbon tersebut.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-09",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Serpihan plastik berukuran sangat kecil (kurang dari 5 mm) yang mencemari sungai dan laut disebut ....",
+      "pilihan": {
+        "A": "mikroplastik",
+        "B": "makromineral",
+        "C": "biogas",
+        "D": "humus"
+      },
+      "kunci": "A",
+      "pembahasan": "Plastik terurai secara fisik menjadi mikroplastik yang dapat masuk ke rantai makanan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-10",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Cara sederhana yang dapat dilakukan siswa di sekolah untuk menekan jejak karbon listrik adalah ....",
+      "pilihan": {
+        "A": "menyalakan proyektor sepanjang malam",
+        "B": "mematikan lampu dan kipas angin saat ruang kelas kosong",
+        "C": "membuka pintu ruang ber-AC terus-menerus",
+        "D": "mengisi daya ponsel meski baterai sudah penuh berjam-jam"
+      },
+      "kunci": "B",
+      "pembahasan": "Menghemat listrik mengurangi pembakaran batu bara di pembangkit listrik.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-11",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Penggunaan kembali botol kaca bekas selai sebagai tempat pensil atau bumbu dapur merupakan contoh prinsip ....",
+      "pilihan": {
+        "A": "Reduce",
+        "B": "Refuse",
+        "C": "Reuse",
+        "D": "Replace"
+      },
+      "kunci": "C",
+      "pembahasan": "Reuse adalah memakai ulang barang layak pakai tanpa proses peleburan/pabrik.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-12",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (sedang).",
+      "soal": "Indonesia memiliki potensi besar energi panas bumi (geotermal) karena ....",
+      "pilihan": {
+        "A": "memiliki musim dingin sepanjang tahun",
+        "B": "tidak memiliki wilayah perairan laut",
+        "C": "terletak di kutub selatan",
+        "D": "berada di jalur cincin api (banyak gunung berapi aktif)"
+      },
+      "kunci": "D",
+      "pembahasan": "Aktivitas vulkanik menyimpan energi panas bumi melimpah di bawah permukaan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-13",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Panel surya (PLTS) mengubah energi ....",
+      "pilihan": {
+        "A": "cahaya matahari menjadi energi listrik",
+        "B": "angin menjadi energi bunyi",
+        "C": "air terjun menjadi energi nuklir",
+        "D": "panas api menjadi energi pegas"
+      },
+      "kunci": "A",
+      "pembahasan": "Sel fotovoltaik pada panel surya mengonversi radiasi cahaya matahari menjadi listrik.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-14",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Membakar sampah plastik di pekarangan rumah sebaiknya dihindari karena ....",
+      "pilihan": {
+        "A": "membuat udara semakin harum dan sejuk",
+        "B": "menghasilkan asap beracun (dioksin) dan memperburuk polusi udara",
+        "C": "mengubah plastik menjadi pupuk organik subur",
+        "D": "menurunkan suhu lingkungan sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pembakaran plastik melepaskan zat karsinogenik berbahaya bagi paru-paru dan atmosfer.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-15",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (sedang).",
+      "soal": "Biogas sebagai energi alternatif ramah lingkungan di pedesaan dapat dihasilkan dari ....",
+      "pilihan": {
+        "A": "pecahan kaca jendela",
+        "B": "potongan besi berkarat",
+        "C": "fermentasi kotoran ternak dan limbah organik",
+        "D": "baterai bekas ponsel"
+      },
+      "kunci": "C",
+      "pembahasan": "Fermentasi anaerob kotoran ternak menghasilkan gas metana yang dapat dipakai memasak.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-16",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (sulit).",
+      "soal": "Jika dibandingkan, mengapa langkah Reduce berada di prioritas lebih tinggi daripada Recycle?",
+      "pilihan": {
+        "A": "Karena daur ulang tidak berguna sama sekali",
+        "B": "Karena Reduce memerlukan mesin pabrik mahal",
+        "C": "Karena semua plastik bisa lenyap dalam 2 hari",
+        "D": "Karena mencegah munculnya sampah lebih hemat energi dibanding mengolah sampah kembali"
+      },
+      "kunci": "D",
+      "pembahasan": "Reduce menekan pemakaian bahan baku dan energi sejak awal sebelum menjadi limbah.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-17",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Alat transportasi harian siswa yang menghasilkan jejak karbon paling rendah untuk jarak dekat (1–2 km) adalah ....",
+      "pilihan": {
+        "A": "berjalan kaki atau bersepeda",
+        "B": "mobil pribadi berbahan bakar bensin",
+        "C": "sepeda motor dua tak",
+        "D": "truk angkutan barang"
+      },
+      "kunci": "A",
+      "pembahasan": "Jalan kaki dan bersepeda bebas emisi gas buang sekaligus menyehatkan tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-18",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (sedang).",
+      "soal": "Limbah rumah tangga seperti baterai bekas, lampu neon pecah, dan obat kedaluwarsa termasuk kategori sampah ....",
+      "pilihan": {
+        "A": "organik basah",
+        "B": "B3 (Bahan Berbahaya dan Beracun)",
+        "C": "kertas kantor",
+        "D": "kompos hijau"
+      },
+      "kunci": "B",
+      "pembahasan": "Sampah B3 mengandung logam berat/zat beracun sehingga perlu penanganan khusus.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-19",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (sedang).",
+      "soal": "Pemanfaatan gas hasil pembakaran atau efisiensi kendaraan bermotor membantu mengurangi pencemaran udara di kota karena ....",
+      "pilihan": {
+        "A": "menambah jumlah kemacetan",
+        "B": "meningkatkan konsumsi solar",
+        "C": "menurunkan emisi CO₂ dan partikel debu halus",
+        "D": "menghilangkan oksigen di jalan raya"
+      },
+      "kunci": "C",
+      "pembahasan": "Kendaraan terawat dan efisien membakar bahan bakar lebih sempurna dengan emisi lebih rendah.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-7-sub-1-pg-20",
+      "indikator": "Menguasai konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah (mudah).",
+      "soal": "Tiga jenis tempat sampah terpilah yang ideal disediakan di koridor sekolah adalah ....",
+      "pilihan": {
+        "A": "kayu, batu, dan tanah",
+        "B": "panas, dingin, dan hangat",
+        "C": "besar, sedang, dan kecil tanpa label",
+        "D": "organik, anorganik (daur ulang), dan B3/residu"
+      },
+      "kunci": "D",
+      "pembahasan": "Pemilahan tiga kategori memudahkan pengomposan, daur ulang, dan keamanan limbah B3.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipa-bab-7-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan efek rumah kaca alami dan pemanasan global!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Efek rumah kaca alami adalah pemerangkapan panas secukupnya agar bumi tetap hangat dan layak huni. Pemanasan global adalah kenaikan suhu rata-rata bumi akibat gas rumah kaca berlebih.",
+      "pedoman": "Kedua konsep dijelaskan akurat (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 contoh gas rumah kaca utama beserta sumber penghasilnya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) CO₂ dari pembakaran BBM/batu bara, 2) Metana (CH₄) dari sampah organik membusuk/peternakan, 3) N₂O dari pupuk kimia berlebihan/industri.",
+      "pedoman": "Tiga gas & sumber tepat (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 dampak pemanasan global bagi bumi dan kehidupan manusia!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Mencairnya es kutub, naiknya permukaan air laut (banjir rob), cuaca ekstrem/gelombang panas, kekeringan, atau gangguan ekosistem/panen.",
+      "pedoman": "Minimal 3 dampak tepat (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 contoh sumber energi terbarukan yang ramah lingkungan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Energi surya (matahari), energi angin, energi air, energi panas bumi (geotermal), dan biomassa/biogas.",
+      "pedoman": "Setiap contoh benar bernilai 2,5 poin."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali kepanjangan dan arti prinsip 3R dalam pengelolaan sampah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Reduce (mengurangi timbulan sampah), Reuse (menggunakan kembali barang layak pakai), dan Recycle (mendaur ulang sampah menjadi produk baru).",
+      "pedoman": "Tiga unsur lengkap (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 contoh sampah yang termasuk kategori B3 (Bahan Berbahaya dan Beracun) di rumah tangga!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Baterai bekas, lampu neon/LHE rusak, kaleng aerosol pestisida, aki bekas, atau obat kedaluwarsa.",
+      "pedoman": "Tiga contoh tepat (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan mengapa menanam pohon di lingkungan sekolah membantu mengurangi pemanasan global!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena pohon menyerap gas CO₂ dari udara untuk proses fotosintesis, melepaskan oksigen, serta memberikan keteduhan yang menurunkan suhu mikro di sekitar sekolah.",
+      "pedoman": "Kaitan fotosintesis & CO₂ tepat (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa kita tidak dianjurkan membakar sampah plastik secara terbuka di halaman rumah?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pembakaran plastik melepaskan gas beracun seperti dioksin, karbon monoksida, dan partikel halus yang berbahaya bagi pernapasan, mencemari tanah, dan menambah emisi karbon.",
+      "pedoman": "Alasan kesehatan & lingkungan jelas (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan proses bahaya mikroplastik hingga dapat masuk ke tubuh manusia!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Sampah plastik yang dibuang ke sungai/laut terpecah oleh ombak dan sinar matahari menjadi serpihan mikroplastik (< 5 mm), lalu termakan plankton/ikan/kerang, kemudian dikonsumsi manusia.",
+      "pedoman": "Alur rantai makanan runtut (10)."
+    },
+    {
+      "id": "ipa-bab-7-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Pemanasan Global, Krisis Energi, dan Pengelolaan Sampah.",
+      "tipeTulisKembali": false,
+      "soal": "Rancanglah program sederhana pengurangan sampah plastik selama satu minggu di kelasmu!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: gerakan wajib membawa tumbler dan kotak makan dari rumah, menyediakan 3 tempat sampah terpilah, mencatat berat sampah plastik harian, dan memberi apresiasi kepada kelompok paling sedikit sampahnya.",
+      "pedoman": "Minimal 3 langkah konkret dan terukur (10)."
+    }
+  ]
+}

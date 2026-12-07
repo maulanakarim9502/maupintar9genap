@@ -1,0 +1,567 @@
+{
+  "key": "pai/bab-9/sub-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 9,
+  "babJudul": "Mengenal Imam Mazhab, Ibadah Semakin Mantap",
+  "subBabNo": 1,
+  "subBabJudul": "Empat Imam Mazhab Fikih dan Sikap Toleran",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Fikih Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik memahami pengertian mazhab, mengenal empat imam mazhab fikih, dan menumbuhkan sikap saling menghormati perbedaan furu’iyah."
+  ],
+  "atp": [
+    "Menjelaskan pengertian mazhab fikih dan sebab munculnya perbedaan pendapat (ikhtilaf) secara objektif.",
+    "Mengenal profil singkat Imam Abu Hanifah, Imam Malik, Imam asy-Syafi’i, dan Imam Ahmad bin Hanbal.",
+    "Menunjukkan sikap toleran (tasamuh) terhadap perbedaan amalan cabang (furu’iyah) di masyarakat."
+  ],
+  "petaBab": [
+    {
+      "subBab": "9.1 Empat Imam Mazhab Fikih dan Sikap Toleran",
+      "cp": "Elemen Fikih Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik memahami pengertian mazhab, mengenal empat imam mazhab fikih, dan menumbuhkan sikap saling menghormati perbedaan furu’iyah.",
+      "tujuan": "Menjelaskan pengertian mazhab fikih dan sebab munculnya perbedaan pendapat (ikhtilaf) secara objektif."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Mazhab",
+      "arti": "Jalan pikiran atau metode ijtihad seorang ulama mujtahid dalam memahami hukum fikih dari Al-Qur’an dan hadis.",
+      "contohKalimat": "Mayoritas muslim di Indonesia mengikuti Mazhab Syafi’i."
+    },
+    {
+      "istilah": "Fikih",
+      "arti": "Ilmu tentang hukum-hukum syariat Islam praktis (ibadah dan muamalah) yang digali dari dalil terperinci.",
+      "contohKalimat": "Tata cara wudu dan salat dipelajari dalam ilmu fikih."
+    },
+    {
+      "istilah": "Ijtihad",
+      "arti": "Upaya sungguh-sungguh ulama ahli untuk menetapkan hukum masalah yang tidak disebutkan secara rinci teksnya.",
+      "contohKalimat": "Keempat imam mazhab adalah mujtahid besar yang sangat berilmu."
+    },
+    {
+      "istilah": "Furu’iyah",
+      "arti": "Masalah cabang dalam fikih (bukan pokok akidah) yang wajar memiliki variasi pendapat ulama.",
+      "contohKalimat": "Membaca basmalah lirih atau keras dalam salat termasuk furu’iyah."
+    },
+    {
+      "istilah": "Tasamuh",
+      "arti": "Sikap toleran, lapang dada, dan saling menghormati perbedaan pendapat yang sah.",
+      "contohKalimat": "Tasamuh menjaga kerukunan jemaah di masjid kampung."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu melihat perbedaan kecil cara salat, seperti membaca doa qunut Subuh atau posisi tangan, namun keduanya tetap sah?",
+    "Mengapa keempat imam mazhab saling menghormati meskipun memiliki perbedaan pendapat pada sebagian masalah fikih?",
+    "Bagaimana cara menjaga kerukunan di lingkungan Sidoarjo ketika ada perbedaan pendapat cabang dalam ibadah?"
+  ],
+  "pengertian": {
+    "definisi": "Mazhab adalah metode atau aliran pemahaman hukum fikih yang dirumuskan oleh ulama mujtahid berdasarkan Al-Qur’an, hadis, ijmak, dan qiyas. Empat mazhab fikih Ahlussunnah wal Jamaah yang paling dikenal adalah Hanafi, Maliki, Syafi’i, dan Hanbali.",
+    "contoh": [
+      "Di rumah: memahami kebiasaan ibadah keluarga tanpa menjelekkan tata cara keluarga tetangga yang berbeda mazhab.",
+      "Di sekolah: salat Zuhur berjemaah dengan tertib bersama teman dari berbagai latar belakang organisasi Islam.",
+      "Di lingkungan Sidoarjo/Porong: menghormati keragaman tradisi amalan warga (seperti qunut atau tidak qunut saat Subuh) demi persatuan umat."
+    ],
+    "penerapan": "Mengenal empat imam mazhab menumbuhkan sikap rendah hati, gemar menuntut ilmu, dan menjauhkan kita dari kebiasaan mudah menyalahkan sesama muslim.",
+    "kaitanKonsep": "Sikap tasamuh terhadap perbedaan mazhab sejalan dengan semangat ukhuwah Islamiyah dan Bhinneka Tunggal Ika."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Profil Singkat Empat Imam Mazhab Fikih"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Empat Imam Mazhab Besar dalam Islam",
+      "kolom": [
+        "Nama Imam (Mazhab)",
+        "Lahir – Wafat (H)",
+        "Asal / Pusat Ilmu",
+        "Karya Terkenal"
+      ],
+      "baris": [
+        [
+          "Imam Abu Hanifah (Hanafi)",
+          "80 – 150 H",
+          "Kufah, Irak",
+          "Al-Fiqh al-Akbar"
+        ],
+        [
+          "Imam Malik bin Anas (Maliki)",
+          "93 – 179 H",
+          "Madinah",
+          "Al-Muwatta’"
+        ],
+        [
+          "Imam Muhammad bin Idris asy-Syafi’i (Syafi’i)",
+          "150 – 204 H",
+          "Gaza / Makkah / Mesir",
+          "Ar-Risalah, Al-Umm"
+        ],
+        [
+          "Imam Ahmad bin Hanbal (Hanbali)",
+          "164 – 241 H",
+          "Baghdad, Irak",
+          "Al-Musnad (kitab hadis)"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Teladan Saling Menghormati Antar-Imam"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Keempat imam mazhab memiliki hubungan guru dan murid yang erat. Imam asy-Syafi’i adalah murid Imam Malik, sedangkan Imam Ahmad bin Hanbal adalah murid Imam asy-Syafi’i. Ketika Imam asy-Syafi’i salat Subuh di dekat makam Imam Abu Hanifah di Baghdad, beliau tidak membaca qunut demi menghormati Imam Abu Hanifah. Teladan ini mengajarkan bahwa akhlak dan persaudaraan lebih tinggi daripada perdebatan."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Sebab Wajar Perbedaan Pendapat (Furu’iyah)"
+    },
+    {
+      "tipe": "daftar",
+      "item": [
+        "Perbedaan jangkauan periwayatan hadis pada masa sebelum teknologi cetak dan internet.",
+        "Perbedaan pemaknaan kata bahasa Arab yang memiliki lebih dari satu arti.",
+        "Perbedaan kondisi sosial, budaya, dan adat (‘urf) tempat masing-masing imam tinggal."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Mazhab adalah jalan pikiran/metode ijtihad ulama mujtahid dalam memahami hukum fikih dari Al-Qur’an dan hadis.",
+    "Empat imam mazhab fikih: (1) Abu Hanifah (Hanafi), (2) Malik bin Anas (Maliki), (3) Asy-Syafi’i (Syafi’i), (4) Ahmad bin Hanbal (Hanbali).",
+    "Karya terkenal: Al-Muwatta’ (Imam Malik), Ar-Risalah & Al-Umm (Imam Syafi’i), Al-Musnad (Imam Ahmad), Al-Fiqh al-Akbar (Imam Hanafi).",
+    "Hubungan guru-murid: Imam Syafi’i berguru kepada Imam Malik; Imam Ahmad berguru kepada Imam Syafi’i.",
+    "Furu’iyah adalah masalah cabang dalam fikih (bukan pokok akidah) yang wajar berbeda pendapat.",
+    "Sikap yang wajib dijaga menghadapi perbedaan furu’iyah adalah tasamuh (toleran) dan tidak fanatik buta (ta’assub)."
+  ],
+  "tahukahKamu": "Imam asy-Syafi’i lahir pada tahun 150 Hijriah—tahun yang sama ketika Imam Abu Hanifah wafat. Sejak kecil beliau hafal Al-Qur’an dan sangat mencintai perjalanan menuntut ilmu.",
+  "rangkuman": [
+    "Keempat imam mazhab sepakat pada pokok akidah (tauhid & rukun iman) dan hanya berbeda pada sebagian cabang fikih (furu’iyah).",
+    "Hubungan mereka penuh kasih sayang sebagai guru dan murid yang saling memuji keilmuan.",
+    "Pelajar meneladani semangat belajar dan sikap tasamuh untuk menjaga persatuan di masyarakat."
+  ],
+  "gambar": [
+    {
+      "id": "pai-bab-9-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema urutan masa hidup, hubungan guru-murid, dan karya empat imam mazhab fikih.",
+      "alt": "Skema urutan masa hidup, hubungan guru-murid, dan karya empat imam mazhab fikih.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Agama Islam dan Budi Pekerti grade 9 topic Empat Imam Mazhab Fikih dan Sikap Toleran, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 9 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Agama Islam dan Budi Pekerti",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Di Bab 9 kita mengenal empat imam mazhab fikih: Imam Hanafi, Maliki, Syafi’i, dan Hanbali! Mereka bukan hanya alim, tetapi juga teladan luar biasa dalam saling menghormati perbedaan pendapat.",
+  "pilgan": [
+    {
+      "id": "pai-bab-9-sub-1-pg-01",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (mudah).",
+      "soal": "Arti istilah mazhab dalam ilmu fikih adalah ....",
+      "pilihan": {
+        "A": "metode atau aliran pemahaman hukum fikih hasil ijtihad ulama",
+        "B": "nama bangunan masjid bersejarah",
+        "C": "jenis alat musik perkusi",
+        "D": "aturan lalu lintas kota"
+      },
+      "kunci": "A",
+      "pembahasan": "Mazhab berarti jalan pikiran/metode ulama mujtahid menggali hukum dari dalil.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-02",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (mudah).",
+      "soal": "Berikut ini yang merupakan empat imam mazhab fikih besar adalah ....",
+      "pilihan": {
+        "A": "Bukhari, Muslim, Tirmidzi, Nasa’i",
+        "B": "Hanafi, Maliki, Syafi’i, Hanbali",
+        "C": "Al-Khawarizmi, Ibnu Sina, Al-Farabi, Al-Kindi",
+        "D": "Abu Bakar, Umar, Utsman, Ali"
+      },
+      "kunci": "B",
+      "pembahasan": "Empat mazhab fikih terkenal ialah Hanafi, Maliki, Syafi’i, dan Hanbali.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-03",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (mudah).",
+      "soal": "Kitab hadis dan fikih terkenal \"Al-Muwatta’\" ditulis oleh ....",
+      "pilihan": {
+        "A": "Imam Abu Hanifah",
+        "B": "Imam Ahmad bin Hanbal",
+        "C": "Imam Malik bin Anas",
+        "D": "Imam al-Ghazali"
+      },
+      "kunci": "C",
+      "pembahasan": "Al-Muwatta’ merupakan karya monumental Imam Malik di Madinah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-04",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (mudah).",
+      "soal": "Kitab \"Ar-Risalah\" dan \"Al-Umm\" merupakan karya terkenal dari ....",
+      "pilihan": {
+        "A": "Imam Malik",
+        "B": "Imam Abu Hanifah",
+        "C": "Imam Ahmad bin Hanbal",
+        "D": "Imam asy-Syafi’i"
+      },
+      "kunci": "D",
+      "pembahasan": "Imam asy-Syafi’i menulis Ar-Risalah (ushul fikih) dan Al-Umm (fikih).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-05",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (mudah).",
+      "soal": "Sikap toleran dan lapang dada dalam menghadapi perbedaan pendapat disebut ....",
+      "pilihan": {
+        "A": "tasamuh",
+        "B": "takabur",
+        "C": "israf",
+        "D": "ghibah"
+      },
+      "kunci": "A",
+      "pembahasan": "Tasamuh berarti toleransi dan saling menghormati.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-06",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Imam mazhab yang paling awal lahir (80 H) di Kufah, Irak adalah ....",
+      "pilihan": {
+        "A": "Imam asy-Syafi’i",
+        "B": "Imam Abu Hanifah",
+        "C": "Imam Ahmad bin Hanbal",
+        "D": "Imam Malik"
+      },
+      "kunci": "B",
+      "pembahasan": "Imam Abu Hanifah lahir tahun 80 H dan wafat 150 H.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-07",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Imam Ahmad bin Hanbal terkenal menyusun kitab himpunan hadis besar berjudul ....",
+      "pilihan": {
+        "A": "Al-Umm",
+        "B": "Al-Muwatta’",
+        "C": "Al-Musnad",
+        "D": "Ar-Risalah"
+      },
+      "kunci": "C",
+      "pembahasan": "Musnad Imam Ahmad memuat puluhan ribu riwayat hadis.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-08",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Hubungan keilmuan antara Imam Malik dan Imam asy-Syafi’i adalah ....",
+      "pilihan": {
+        "A": "tidak pernah saling mengenal",
+        "B": "bermusuhan karena beda pendapat",
+        "C": "saudara kembar dari Kufah",
+        "D": "guru dan murid (Imam Syafi’i berguru kepada Imam Malik)"
+      },
+      "kunci": "D",
+      "pembahasan": "Imam asy-Syafi’i menuntut ilmu langsung kepada Imam Malik di Madinah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-09",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Perbedaan pendapat antar-mazhab dalam soal qunut Subuh atau bacaan basmalah termasuk masalah ....",
+      "pilihan": {
+        "A": "furu’iyah (cabang fikih)",
+        "B": "pokok akidah (tauhid)",
+        "C": "rukun iman",
+        "D": "pengingkaran Al-Qur’an"
+      },
+      "kunci": "A",
+      "pembahasan": "Masalah teknis tata cara ibadah seperti itu tergolong furu’iyah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-10",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Mazhab fikih yang paling banyak dianut oleh masyarakat muslim di Indonesia adalah ....",
+      "pilihan": {
+        "A": "Maliki",
+        "B": "Syafi’i",
+        "C": "Hanbali",
+        "D": "Zahiri"
+      },
+      "kunci": "B",
+      "pembahasan": "Mayoritas muslim di Nusantara dan Asia Tenggara mengikuti Mazhab Syafi’i.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-11",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Pusat kegiatan mengajar Imam Malik bin Anas berada di kota ....",
+      "pilihan": {
+        "A": "Kufah",
+        "B": "Baghdad",
+        "C": "Madinah",
+        "D": "Kairo"
+      },
+      "kunci": "C",
+      "pembahasan": "Imam Malik dijuluki Imam Darul Hijrah karena menetap dan mengajar di Madinah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-12",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Salah satu penyebab wajar munculnya perbedaan pendapat fikih pada masa klasik adalah ....",
+      "pilihan": {
+        "A": "keinginan para imam untuk mencari kekuasaan",
+        "B": "tidak adanya Al-Qur’an pada masa itu",
+        "C": "perbedaan agama yang dianut",
+        "D": "perbedaan jangkauan riwayat hadis dan kondisi sosial setempat"
+      },
+      "kunci": "D",
+      "pembahasan": "Sebelum ada internet/cetak, sebaran riwayat hadis dan konteks ‘urf tiap kota berbeda.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-13",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Sikap fanatik buta terhadap satu pendapat sambil mencela pendapat ulama lain disebut ....",
+      "pilihan": {
+        "A": "ta’assub",
+        "B": "tasamuh",
+        "C": "tawadu",
+        "D": "amanah"
+      },
+      "kunci": "A",
+      "pembahasan": "Ta’assub (fanatisme sempit) harus dihindari agar ukhuwah terjaga.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-14",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sedang).",
+      "soal": "Imam asy-Syafi’i lahir di Gaza pada tahun 150 H, bertepatan dengan tahun wafatnya ....",
+      "pilihan": {
+        "A": "Imam Ahmad bin Hanbal",
+        "B": "Imam Abu Hanifah",
+        "C": "Imam Bukhari",
+        "D": "Imam Malik"
+      },
+      "kunci": "B",
+      "pembahasan": "Imam Abu Hanifah wafat pada tahun 150 H.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-15",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sulit).",
+      "soal": "Kisah Imam asy-Syafi’i tidak membaca qunut Subuh saat salat di dekat makam Imam Abu Hanifah mengajarkan bahwa ....",
+      "pilihan": {
+        "A": "Imam Syafi’i lupa bacaan doa qunut",
+        "B": "salat Subuh menjadi tidak sah di Baghdad",
+        "C": "penghormatan terhadap ulama dan persaudaraan lebih diutamakan daripada memaksakan perbedaan cabang",
+        "D": "hukum fikih boleh diubah seenaknya tanpa ilmu"
+      },
+      "kunci": "C",
+      "pembahasan": "Kisah itu menjadi teladan adab dan toleransi antar-imam mazhab.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-16",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sulit).",
+      "soal": "Dua sahabat di sekolah berbeda kebiasaan: satu membaca basmalah keras saat salat jemaah, satu lagi membaca lirih. Sikap terbaik keduanya adalah ....",
+      "pilihan": {
+        "A": "saling berdebat keras di dalam musala",
+        "B": "tidak mau salat di masjid yang sama lagi",
+        "C": "memaksa semua siswa mengikuti satu pendapat dengan marah",
+        "D": "saling menghormati karena keduanya memiliki dasar dalil ulama yang diakui"
+      },
+      "kunci": "D",
+      "pembahasan": "Keduanya adalah khilafiyah furu’iyah yang sama-sama sah.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-17",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sulit).",
+      "soal": "Apakah keempat imam mazhab berbeda pendapat tentang keesaan Allah Swt. dan kewajiban salat lima waktu?",
+      "pilihan": {
+        "A": "Tidak, mereka sepakat 100% pada pokok akidah dan ibadah wajib utama",
+        "B": "Ya, setiap mazhab memiliki jumlah salat wajib berbeda",
+        "C": "Ya, mereka memiliki kitab suci yang berbeda",
+        "D": "Tidak dapat diketahui karena tidak ada kitabnya"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada perkara ushul (pokok akidah & rukun Islam), semua mazhab sepakat bulat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-18",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sulit).",
+      "soal": "Keteladanan intelektual yang paling relevan diambil pelajar kelas IX dari biografi empat imam mazhab adalah ....",
+      "pilihan": {
+        "A": "menghindari membaca buku pelajaran",
+        "B": "kegigihan menuntut ilmu, gemar menulis, dan sikap rendah hati",
+        "C": "merasa paling pintar setelah membaca satu artikel",
+        "D": "menolak mendengar penjelasan guru"
+      },
+      "kunci": "B",
+      "pembahasan": "Keempat imam tekun belajar, melakukan rihlah ilmiah, dan sangat tawadu.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-19",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sulit).",
+      "soal": "Jika seseorang mengajak kamu membenci kelompok muslim lain hanya karena berbeda pendapat furu’iyah, tindakan paling bijak adalah ....",
+      "pilihan": {
+        "A": "langsung menyebarkan pesan kebencian tersebut",
+        "B": "ikut mencela di grup kelas",
+        "C": "menolak ajakan tersebut dengan santun dan mengajak fokus pada persatuan (ukhuwah)",
+        "D": "memutus pertemanan dengan seluruh tetangga"
+      },
+      "kunci": "C",
+      "pembahasan": "Ukhuwah Islamiyah wajib dijaga di atas perbedaan cabang fikih.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-9-sub-1-pg-20",
+      "indikator": "Menguasai konsep Empat Imam Mazhab Fikih dan Sikap Toleran (sulit).",
+      "soal": "Sumber hukum utama yang sama-sama menjadi rujukan tertinggi keempat imam mazhab adalah ....",
+      "pilihan": {
+        "A": "adat istiadat modern saja",
+        "B": "opini pribadi tanpa dalil",
+        "C": "berita surat kabar harian",
+        "D": "Al-Qur’an dan hadis (Sunnah) Nabi Muhammad saw."
+      },
+      "kunci": "D",
+      "pembahasan": "Al-Qur’an dan Sunnah adalah fondasi utama ijtihad keempat imam mazhab.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-bab-9-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian mazhab dan ijtihad dalam ilmu fikih!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Mazhab: metode/aliran pemahaman hukum fikih dari ulama mujtahid. Ijtihad: usaha sungguh-sungguh ulama ahli menggali hukum dari Al-Qur’an dan hadis.",
+      "pedoman": "Mazhab = 5; ijtihad = 5."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali nama lengkap 4 imam mazhab fikih beserta nama mazhabnya!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "1) Imam Abu Hanifah (Hanafi); 2) Imam Malik bin Anas (Maliki); 3) Imam Muhammad bin Idris asy-Syafi’i (Syafi’i); 4) Imam Ahmad bin Hanbal (Hanbali).",
+      "pedoman": "4 imam × 3 poin = 12."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 1 karya terkenal dari masing-masing empat imam mazhab!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Hanafi: Al-Fiqh al-Akbar; Maliki: Al-Muwatta’; Syafi’i: Ar-Risalah/Al-Umm; Hanbali: Al-Musnad.",
+      "pedoman": "4 karya × 3 poin = 12."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali hubungan guru dan murid di antara Imam Malik, Imam Syafi’i, dan Imam Ahmad!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Imam asy-Syafi’i adalah murid Imam Malik, sedangkan Imam Ahmad bin Hanbal adalah murid Imam asy-Syafi’i.",
+      "pedoman": "2 hubungan × 4 poin = 8."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali arti istilah furu’iyah dan tasamuh!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Furu’iyah: masalah cabang dalam fikih (bukan pokok akidah). Tasamuh: sikap toleran dan saling menghormati perbedaan pendapat.",
+      "pedoman": "Furu’iyah = 4; tasamuh = 4."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 penyebab wajar terjadinya perbedaan pendapat antar-imam mazhab!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Perbedaan jangkauan periwayatan hadis; 2) Perbedaan pemaknaan kata bahasa Arab yang bermakna ganda; 3) Perbedaan kondisi sosial/adat setempat.",
+      "pedoman": "3 sebab lengkap = 10 poin."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": false,
+      "soal": "Ceritakan kembali hikmah dari sikap Imam asy-Syafi’i saat salat Subuh di dekat makam Imam Abu Hanifah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Beliau memilih tidak membaca qunut sebagai wujud hormat kepada Imam Abu Hanifah. Hikmahnya: akhlak, saling menghormati, dan persaudaraan lebih utama daripada memperdebatkan masalah cabang.",
+      "pedoman": "Kisah = 4; hikmah = 6."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan mengapa kita tidak boleh bersikap fanatik buta (ta’assub) terhadap satu perbedaan cabang fikih!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena perbedaan furu’iyah sama-sama berdasar dalil yang kuat dari ulama tepercaya; fanatisme buta memicu perpecahan dan merusak persaudaraan umat.",
+      "pedoman": "Penjelasan tepat = 10 poin."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": false,
+      "soal": "Berikan 2 contoh sikap tasamuh dalam ibadah di lingkungan sekolah atau kampungmu di Sidoarjo!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: salat berjemaah rukun mengikuti imam (baik berqunut maupun tidak), tidak mengejek tata cara ibadah teman yang berbeda organisasi Islam.",
+      "pedoman": "2 contoh × 5 poin = 10."
+    },
+    {
+      "id": "pai-bab-9-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Empat Imam Mazhab Fikih dan Sikap Toleran.",
+      "tipeTulisKembali": false,
+      "soal": "Sebutkan 2 teladan semangat menuntut ilmu dari empat imam mazhab yang ingin kamu terapkan di kelas IX!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: disiplin belajar & mencatat materi, menghormati guru, tekun membaca buku rujukan, dan tetap rendah hati meski berprestasi.",
+      "pedoman": "2 teladan × 5 poin = 10."
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "key": "pancasila/bab-4/sub-2",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Menjaga Tradisi, Kearifan Lokal, dan Budaya dalam Masyarakat Global",
+  "subBabNo": 2,
+  "subBabJudul": "Merawat Budaya Nasional di Tengah Arus Globalisasi",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Bhinneka Tunggal Ika Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menjaga kebinekaan dan merawat budaya nasional dalam masyarakat global."
+  ],
+  "atp": [
+    "Menganalisis dampak positif dan negatif arus globalisasi terhadap budaya daerah dan nasional.",
+    "Menjelaskan strategi penyaringan budaya asing berlandaskan nilai Pancasila.",
+    "Merancang aksi kreatif pelestarian budaya lokal di ruang digital."
+  ],
+  "petaBab": [
+    {
+      "subBab": "4.2 Merawat Budaya Nasional di Tengah Arus Globalisasi",
+      "cp": "Elemen Bhinneka Tunggal Ika Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menjaga kebinekaan dan merawat budaya nasional dalam masyarakat global.",
+      "tujuan": "Menganalisis dampak positif dan negatif arus globalisasi terhadap budaya daerah dan nasional."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Globalisasi",
+      "arti": "Proses mendunianya interaksi ekonomi, informasi, dan budaya lintas batas negara secara cepat.",
+      "contohKalimat": "Arus globalisasi memudahkan warga Porong menonton seni dari berbagai benua."
+    },
+    {
+      "istilah": "Akulturasi",
+      "arti": "Perpaduan dua budaya yang menghasilkan bentuk baru tanpa menghilangkan ciri budaya asli.",
+      "contohKalimat": "Arsitektur masjid kuno Jawa menunjukkan akulturasi budaya lokal dan Islam."
+    },
+    {
+      "istilah": "Asimilasi",
+      "arti": "Peleburan dua budaya atau lebih hingga ciri budaya lama berangsur menghilang.",
+      "contohKalimat": "Asimilasi terjadi bila bahasa ibu tidak lagi dipakai oleh generasi penerus."
+    },
+    {
+      "istilah": "Filter Budaya",
+      "arti": "Sikap selektif menyaring pengaruh luar agar selaras dengan Pancasila dan norma bangsa.",
+      "contohKalimat": "Pancasila berfungsi sebagai filter budaya di tengah derasnya tren media sosial."
+    },
+    {
+      "istilah": "Diplomasi Budaya",
+      "arti": "Pengenalan kesenian, kuliner, atau tradisi bangsa untuk mempererat persahabatan antarnegara.",
+      "contohKalimat": "Pertunjukan angklung dan batik di luar negeri menjadi sarana diplomasi budaya."
+    },
+    {
+      "istilah": "Westernisasi",
+      "arti": "Kecenderungan meniru gaya hidup Barat secara berlebihan tanpa menyesuaikan jati diri bangsa.",
+      "contohKalimat": "Remaja perlu kritis agar tidak terjebak westernisasi yang merusak sopan santun."
+    }
+  ],
+  "pemantik": [
+    "Tren media sosial luar negeri apa yang sering kamu lihat di lingkungan pertemanan?",
+    "Mengapa beberapa kesenian tradisional mulai jarang diminati anak muda jika tidak dikenalkan secara kreatif?",
+    "Bagaimana cara mempromosikan batik Jetis atau kuliner Sidoarjo lewat video singkat yang menarik?"
+  ],
+  "pengertian": {
+    "definisi": "Merawat budaya nasional di era globalisasi adalah upaya sadar, aktif, dan kreatif untuk mempertahankan, mengembangkan, serta memperkenalkan warisan budaya bangsa sambil menyaring pengaruh asing berdasarkan nilai-nilai Pancasila dan UUD NRI Tahun 1945.",
+    "contoh": [
+      "Di sekolah: memakai seragam batik khas Sidoarjo pada hari tertentu dan mementaskan tari daerah saat pentas seni.",
+      "Di ruang digital: membuat konten video pendek berbahasa Indonesia atau Jawa tentang jajanan pasar Porong.",
+      "Di lingkungan rumah: tetap membiasakan salam, sopan santun, dan gotong royong meski akrab dengan gawai."
+    ],
+    "penerapan": "Pelajar dapat memanfaatkan teknologi informasi untuk mendokumentasikan tradisi daerah agar tidak punah sekaligus menumbuhkan rasa bangga sebagai warga negara Indonesia.",
+    "kaitanKonsep": "Materi ini melanjutkan pengenalan kearifan lokal pada Sub Bab 4.1 dan berhubungan erat dengan semangat Pasal 32 ayat (1) UUD NRI Tahun 1945 tentang pemajuan kebudayaan nasional."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Landasan Konstitusional Pemajuan Kebudayaan"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Pasal 32 ayat (1) UUD NRI Tahun 1945 menegaskan bahwa negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya. Selain itu, UU Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan mengatur empat langkah utama: pelindungan, pengembangan, pemanfaatan, dan pembinaan."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Dampak Globalisasi terhadap Budaya Bangsa",
+      "kolom": [
+        "Aspek",
+        "Dampak Positif",
+        "Dampak Negatif / Tantangan"
+      ],
+      "baris": [
+        [
+          "Informasi & Seni",
+          "Karya seni lokal mudah dipromosikan ke seluruh dunia",
+          "Seni tradisional tergeser hiburan instan dari luar"
+        ],
+        [
+          "Gaya Hidup",
+          "Terbuka pada etos kerja disiplin dan tepat waktu",
+          "Muncul konsumerisme, individualisme, dan westernisasi"
+        ],
+        [
+          "Bahasa",
+          "Akses belajar bahasa asing untuk kerja sama global",
+          "Menurunnya penggunaan bahasa daerah dan bahasa baku"
+        ],
+        [
+          "Ekonomi Kreatif",
+          "Pasar kerajinan UMKM (batik, kulit, kuliner) meluas",
+          "Produk lokal kalah saing bila mutu dan kemasan lemah"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pancasila sebagai Penyaring (Filter) Budaya Asing"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Menghadapi globalisasi bukan berarti menutup diri dari dunia luar. Kita bersikap terbuka terhadap ilmu pengetahuan, teknologi, dan etos kerja yang baik, namun menolak hal yang bertentangan dengan nilai ketuhanan, kemanusiaan, persatuan, musyawarah, serta keadilan sosial."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Warisan Indonesia di UNESCO",
+      "isi": "Beberapa budaya Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda, seperti Wayang, Keris, Batik, Angklung, Tari Saman, Pinisi, Pencak Silat, Gamelan, dan Jamu. Pengakuan ini justru menuntut generasi muda ikut melestarikannya."
+    }
+  ],
+  "hafalkan": [
+    "Pasal 32 ayat (1) UUD NRI Tahun 1945 menjamin pemajuan kebudayaan nasional di tengah peradaban dunia.",
+    "UU No. 5 Tahun 2017 menetapkan 4 langkah pemajuan kebudayaan: pelindungan, pengembangan, pemanfaatan, dan pembinaan.",
+    "Pancasila berperan sebagai penyaring (filter) terhadap budaya asing yang masuk akibat globalisasi.",
+    "Akulturasi memadukan dua budaya tanpa menghilangkan jati diri budaya asli.",
+    "Globalisasi membawa peluang promosi budaya digital sekaligus tantangan konsumerisme dan lunturnya bahasa daerah.",
+    "Semboyan pelestarian bahasa: utamakan bahasa Indonesia, lestarikan bahasa daerah, kuasai bahasa asing."
+  ],
+  "tahukahKamu": "Kampung Batik Jetis di Sidoarjo telah eksis sejak ratusan tahun lalu dan kini banyak perajinnya memasarkan motif beras wutah serta udang-bandeng melalui lokapasar daring hingga ke luar pulau.",
+  "rangkuman": [
+    "Globalisasi mempercepat pertukaran budaya lintas negara sehingga menghadirkan peluang sekaligus tantangan bagi budaya nasional.",
+    "Pasal 32 ayat (1) UUD NRI Tahun 1945 dan UU No. 5 Tahun 2017 menjadi payung hukum pemajuan kebudayaan Indonesia.",
+    "Penyaringan budaya asing dilakukan dengan berpedoman pada lima sila Pancasila, bukan dengan menolak semua kemajuan luar.",
+    "Pelajar berperan merawat budaya nasional melalui penggunaan produk lokal, sopan santun, bahasa daerah, dan kreasi konten digital."
+  ],
+  "gambar": [
+    {
+      "id": "pancasila-bab-4-sub-2-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "alt": "Ilustrasi dan skema konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Pancasila grade 9 topic Merawat Budaya Nasional di Tengah Arus Globalisasi, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 4 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Pancasila",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di sub bab ini kita belajar cara merawat budaya nasional di tengah arus globalisasi. Teknologi membuat budaya dunia masuk sangat cepat ke gawai kita setiap hari. Dengan Pancasila sebagai penyaring, kita bisa tetap modern tanpa kehilangan jati diri bangsa Indonesia.",
+  "pilgan": [
+    {
+      "id": "pancasila-bab-4-sub-2-pg-01",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Ketentuan UUD NRI Tahun 1945 yang secara langsung mengatur kewajiban negara memajukan kebudayaan nasional terdapat pada pasal ....",
+      "pilihan": {
+        "A": "Pasal 32 ayat (1)",
+        "B": "Pasal 27 ayat (3)",
+        "C": "Pasal 30 ayat (1)",
+        "D": "Pasal 34 ayat (2)"
+      },
+      "kunci": "A",
+      "pembahasan": "Pasal 32 ayat (1) UUD NRI Tahun 1945 mengatur pemajuan kebudayaan nasional Indonesia di tengah peradaban dunia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-02",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Perpaduan dua kebudayaan yang menghasilkan bentuk budaya baru tanpa melenyapkan unsur budaya asli disebut ....",
+      "pilihan": {
+        "A": "asimilasi",
+        "B": "akulturasi",
+        "C": "westernisasi",
+        "D": "sekularisasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Akulturasi mempertahankan ciri khas budaya asli di dalam bentuk baru yang dihasilkan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-03",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Sikap paling bijak seorang pelajar saat menemukan tren tarian luar negeri yang viral di media sosial adalah ....",
+      "pilihan": {
+        "A": "menghapus semua akun media sosial agar tidak terpengaruh",
+        "B": "meniru seluruh gaya berpakaian tanpa melihat norma setempat",
+        "C": "menilai kesesuaian tren tersebut dengan nilai kesopanan dan Pancasila",
+        "D": "mengejek teman yang lebih menyukai kesenian daerah"
+      },
+      "kunci": "C",
+      "pembahasan": "Sikap selektif menjadikan Pancasila dan norma kesopanan sebagai filter budaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-04",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Empat langkah strategis pemajuan kebudayaan dalam UU Nomor 5 Tahun 2017 mencakup pelindungan, pengembangan, pemanfaatan, dan ....",
+      "pilihan": {
+        "A": "pengasingan",
+        "B": "penyeragaman",
+        "C": "pembatasan",
+        "D": "pembinaan"
+      },
+      "kunci": "D",
+      "pembahasan": "UU No. 5 Tahun 2017 menetapkan pelindungan, pengembangan, pemanfaatan, dan pembinaan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-05",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Dampak positif globalisasi bagi perajin batik tradisional di Sidoarjo tampak pada kegiatan ....",
+      "pilihan": {
+        "A": "memasarkan motif lokal ke pembeli mancanegara lewat katalog daring",
+        "B": "mengganti seluruh motif daerah dengan merek impor tiruan",
+        "C": "menutup sanggar batik karena tidak mau memakai kamera ponsel",
+        "D": "menurunkan kualitas kain agar selesai dalam satu jam"
+      },
+      "kunci": "A",
+      "pembahasan": "Akses pasar digital memperluas jangkauan promosi dan penjualan produk budaya lokal.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-06",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Berikut ini yang termasuk ancaman negatif globalisasi terhadap karakter remaja adalah ....",
+      "pilihan": {
+        "A": "meningkatnya minat belajar pemrograman komputer",
+        "B": "tumbuhnya sifat konsumerisme dan sikap individualis",
+        "C": "semakin mudahnya mencari referensi tugas sekolah",
+        "D": "bertambahnya komunitas diskusi buku daring"
+      },
+      "kunci": "B",
+      "pembahasan": "Konsumerisme (membeli barang demi gengsi) dan individualisme mengikis nilai gotong royong.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-07",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Ketika dua budaya melebur hingga ciri khas budaya lama perlahan hilang dan tidak dikenali lagi, proses itu dinamakan ....",
+      "pilihan": {
+        "A": "akulturasi",
+        "B": "enkulturasi",
+        "C": "asimilasi",
+        "D": "difusi"
+      },
+      "kunci": "C",
+      "pembahasan": "Asimilasi membuat unsur pembeda budaya lama menyatu menjadi budaya baru yang berbeda.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-08",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Pengenalan kuliner nusantara, gamelan, dan pencak silat di festival antarnegara merupakan contoh ....",
+      "pilihan": {
+        "A": "blokade ekonomi",
+        "B": "isolasi budaya",
+        "C": "monopoli pasar",
+        "D": "diplomasi budaya"
+      },
+      "kunci": "D",
+      "pembahasan": "Diplomasi budaya memanfaatkan kekayaan seni dan tradisi untuk membangun citra positif bangsa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-09",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Semboyan Trigatra Bangun Bahasa yang tepat diterapkan di tengah pergaulan global adalah ....",
+      "pilihan": {
+        "A": "utamakan bahasa Indonesia, lestarikan bahasa daerah, kuasai bahasa asing",
+        "B": "utamakan bahasa asing, lupakan bahasa daerah, kurangi bahasa Indonesia",
+        "C": "gunakan bahasa gaul di semua forum resmi sekolah",
+        "D": "larang penggunaan bahasa daerah di lingkungan keluarga"
+      },
+      "kunci": "A",
+      "pembahasan": "Trigatra Bangun Bahasa menyeimbangkan identitas nasional, akar lokal, dan daya saing global.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-10",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Meniru gaya hidup negara Barat secara membabi buta sehingga merendahkan tradisi sendiri disebut ....",
+      "pilihan": {
+        "A": "modernisasi sehat",
+        "B": "westernisasi",
+        "C": "industrialisasi",
+        "D": "nasionalisme"
+      },
+      "kunci": "B",
+      "pembahasan": "Westernisasi berarti pembaratan berlebihan tanpa mempertimbangkan kepribadian bangsa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-11",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Perbedaan mendasar antara modernisasi dan westernisasi terletak pada ....",
+      "pilihan": {
+        "A": "penggunaan listrik di desa dan di kota",
+        "B": "jumlah pengikut akun media sosial remaja",
+        "C": "penerapan ilmu pengetahuan secara rasional dibanding peniruan gaya hidup Barat",
+        "D": "kewajiban bepergian ke luar negeri setiap tahun"
+      },
+      "kunci": "C",
+      "pembahasan": "Modernisasi berorientasi pada kemajuan rasional dan iptek, sedangkan westernisasi meniru gaya hidup Barat secara buta.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-12",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Seorang siswa membuat komik digital yang mengangkat cerita rakyat Jawa Timur untuk diunggah di majalah dinding daring sekolah. Tindakan ini mencerminkan upaya ....",
+      "pilihan": {
+        "A": "penghapusan arsip sejarah daerah",
+        "B": "penolakan terhadap perangkat digital",
+        "C": "komersialisasi ilegal budaya asing",
+        "D": "pengembangan dan pemanfaatan budaya lokal"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengemas cerita rakyat ke medium digital membuat tradisi lebih dekat dengan generasi muda.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-13",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sulit).",
+      "soal": "Mengapa produk budaya yang sudah diakui UNESCO tetap berisiko punah?",
+      "pilihan": {
+        "A": "Karena pengakuan UNESCO tidak otomatis menjaga budaya jika masyarakatnya enggan mewariskan",
+        "B": "Karena UNESCO melarang masyarakat mempraktikkan tradisi itu setiap minggu",
+        "C": "Karena seluruh perajin wajib pindah ke kantor pusat PBB",
+        "D": "Karena pengakuan tersebut hanya berlaku selama satu bulan"
+      },
+      "kunci": "A",
+      "pembahasan": "Kelestarian budaya sangat bergantung pada pewarisan aktif oleh masyarakat pemiliknya.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-14",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Langkah konkret OSIS SMP di Porong untuk menumbuhkan kebanggaan pada produk dalam negeri adalah ....",
+      "pilihan": {
+        "A": "mewajibkan pembelian sepatu impor saat upacara",
+        "B": "mengadakan bazar karya siswa dan kuliner UMKM lokal saat jeda semester",
+        "C": "melarang siswa membawa bekal masakan tradisional",
+        "D": "mengganti seluruh lagu daerah dengan lagu asing"
+      },
+      "kunci": "B",
+      "pembahasan": "Bazar karya dan kuliner lokal melatih apresiasi langsung terhadap produk masyarakat sekitar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-15",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Perilaku memilih membeli barang bermerek luar negeri hanya demi pujian teman padahal tidak dibutuhkan mencerminkan sikap ....",
+      "pilihan": {
+        "A": "hemat dan bersahaja",
+        "B": "cinta produk kreatif",
+        "C": "konsumerisme",
+        "D": "filantropi"
+      },
+      "kunci": "C",
+      "pembahasan": "Konsumerisme mendorong pengeluaran berlebihan demi gengsi semata.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-16",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Salah satu manfaat mempelajari etos kerja positif dari bangsa lain, seperti budaya antre dan tepat waktu, adalah ....",
+      "pilihan": {
+        "A": "menghilangkan jati diri bangsa Indonesia",
+        "B": "membuat tradisi gotong royong tidak lagi berlaku",
+        "C": "melemahkan rasa hormat kepada orang tua",
+        "D": "meningkatkan kedisiplinan dan produktivitas diri"
+      },
+      "kunci": "D",
+      "pembahasan": "Nilai universal seperti disiplin dan tepat waktu selaras dengan semangat kemajuan bangsa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-17",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Dalam menyaring konten internet, sila kedua Pancasila mengajarkan pelajar untuk menolak budaya luar yang ....",
+      "pilihan": {
+        "A": "merendahkan martabat manusia dan menyuburkan perundungan",
+        "B": "mengajarkan cara mendaur ulang sampah plastik",
+        "C": "memperkenalkan teknik melukis cat air",
+        "D": "membahas pencegahan penyakit menular"
+      },
+      "kunci": "A",
+      "pembahasan": "Kemanusiaan yang adil dan beradab menolak segala bentuk kekerasan dan perundungan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-18",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sedang).",
+      "soal": "Dinas kebudayaan bersama warga mendokumentasikan gerakan tari tradisional dalam bentuk video arsip beresolusi tinggi. Kegiatan tersebut termasuk tahap ....",
+      "pilihan": {
+        "A": "penghapusan",
+        "B": "pelindungan",
+        "C": "pembubaran",
+        "D": "pengasingan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pencatatan dan pendokumentasian mencegah hilangnya pengetahuan budaya dari generasi ke generasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-19",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (mudah).",
+      "soal": "Ketika teman dari daerah lain mengenalkan makanan khasnya di kelas, sikap yang memperkuat Bhinneka Tunggal Ika adalah ....",
+      "pilihan": {
+        "A": "menertawakan aroma dan namanya di depan umum",
+        "B": "membandingkannya secara kasar dengan makanan cepat saji",
+        "C": "menghargai serta bersedia mengenal cerita di balik kuliner tersebut",
+        "D": "menyuruhnya menyimpan makanan di luar ruang kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Menghargai budaya teman menumbuhkan persatuan di dalam keberagaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-pg-20",
+      "indikator": "Menguasai konsep Merawat Budaya Nasional di Tengah Arus Globalisasi (sulit).",
+      "soal": "Strategi terbaik agar kesenian ludruk atau wayang tetap diminati pelajar masa kini adalah ....",
+      "pilihan": {
+        "A": "mempertahankan jadwal pentas larut malam tanpa promosi apa pun",
+        "B": "melarang penonton merekam cuplikan pertunjukan untuk dokumentasi positif",
+        "C": "mengganti seluruh pesan moral dengan ujaran kebencian",
+        "D": "memadukan nilai pakem dengan pementasan ringkas, kreatif, dan publikasi digital"
+      },
+      "kunci": "D",
+      "pembahasan": "Inovasi penyajian tanpa merusak nilai luhur membuat seni tradisi relevan bagi generasi muda.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-bab-4-sub-2-ur-01",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian globalisasi dan mengapa Pancasila berperan sebagai filter budaya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Globalisasi adalah proses mendunianya interaksi informasi, ekonomi, dan budaya lintas negara. Pancasila berperan sebagai filter agar pengaruh asing yang diambil hanya yang selaras dengan nilai ketuhanan, kemanusiaan, persatuan, musyawarah, dan keadilan.",
+      "pedoman": "Definisi tepat (5), peran filter Pancasila jelas (5)."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-02",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan bunyi pokok Pasal 32 ayat (1) UUD NRI Tahun 1945 tentang kebudayaan nasional!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya.",
+      "pedoman": "Memuat kewajiban negara memajukan kebudayaan (5) dan kebebasan masyarakat memelihara (5)."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-03",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali empat langkah pemajuan kebudayaan menurut UU Nomor 5 Tahun 2017!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pelindungan, pengembangan, pemanfaatan, dan pembinaan.",
+      "pedoman": "Setiap butir benar bernilai 2,5 poin."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-04",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan antara akulturasi dan asimilasi beserta satu contoh singkat!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Akulturasi adalah perpaduan dua budaya tanpa menghilangkan ciri budaya asli (contoh: masjid kuno beratap tumpang). Asimilasi adalah peleburan dua budaya sehingga ciri budaya lama perlahan hilang.",
+      "pedoman": "Perbedaan akurat (6), contoh tepat (4)."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-05",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali semboyan Trigatra Bangun Bahasa yang menjadi pedoman berbahasa di era global!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Utamakan bahasa Indonesia, lestarikan bahasa daerah, dan kuasai bahasa asing.",
+      "pedoman": "Ketiga unsur lengkap dan runtut (10)."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-06",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 warisan budaya Indonesia yang telah diakui UNESCO!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: Batik, Wayang, Angklung (juga benar: Keris, Tari Saman, Pinisi, Pencak Silat, Gamelan, Jamu).",
+      "pedoman": "Minimal 3 contoh benar (3,5 + 3,5 + 3)."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-07",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan perbedaan modernisasi dan westernisasi agar remaja tidak salah kaprah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Modernisasi adalah pembaruan cara berpikir dan pemanfaatan ilmu pengetahuan serta teknologi secara rasional tanpa meninggalkan jati diri bangsa. Westernisasi adalah peniruan gaya hidup Barat secara berlebihan tanpa seleksi nilai.",
+      "pedoman": "Kedua konsep dibandingkan dengan tepat (10)."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-08",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": false,
+      "soal": "Berikan 2 dampak positif dan 2 dampak negatif globalisasi di bidang sosial budaya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Positif: promosi budaya lokal lebih luas, terbuka pada etos kerja disiplin/iptek. Negatif: konsumerisme, individualisme, lunturnya penggunaan bahasa daerah.",
+      "pedoman": "Setiap dampak tepat bernilai 2,5 poin."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-09",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": false,
+      "soal": "Rancanglah satu ide konten digital kreatif untuk memperkenalkan budaya khas Sidoarjo atau Porong!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: seri video pendek berdurasi 60 detik yang menampilkan proses pembuatan batik Jetis atau kuliner kupang lontong lengkap dengan takarir bahasa Indonesia dan Inggris.",
+      "pedoman": "Ide orisinal (4), memuat unsur budaya lokal (3), sasaran/cara penyajian jelas (3)."
+    },
+    {
+      "id": "pancasila-bab-4-sub-2-ur-10",
+      "indikator": "Menjelaskan konsep Merawat Budaya Nasional di Tengah Arus Globalisasi.",
+      "tipeTulisKembali": false,
+      "soal": "Apa yang dapat kamu lakukan di lingkungan sekolah agar budaya gotong royong tidak tergerus sikap individualis?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Aktif mengikuti piket kelas, kerja bakti Jumat bersih, diskusi kelompok tanpa membeda-bedakan teman, serta mengurangi bermain gawai saat berkumpul bersama.",
+      "pedoman": "Minimal 3 aksi nyata yang logis (10)."
+    }
+  ]
+}

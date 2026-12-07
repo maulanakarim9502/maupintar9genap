@@ -1,0 +1,570 @@
+{
+  "key": "pjok/bab-7/sub-1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "babNo": 7,
+  "babJudul": "Kesehatan dan Pengembangan Budaya Hidup Sehat",
+  "subBabNo": 1,
+  "subBabJudul": "Pola Hidup Sehat dan Pencegahan Risiko P3K",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": false,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemanfaatan Gerak Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menerapkan pola hidup sehat, pencegahan cedera, dan prinsip dasar Pertolongan Pertama Pada Kecelakaan (P3K)."
+  ],
+  "atp": [
+    "Menjelaskan tujuan, prinsip dasar, dan isi pokok kotak P3K di sekolah/rumah.",
+    "Menerapkan langkah pertolongan pertama sederhana (luka lecet, mimisan, terkilir/RICE, luka bakar ringan).",
+    "Menganalisis peran aktivitas fisik, gizi seimbang, dan tidur cukup bagi kesehatan remaja."
+  ],
+  "petaBab": [
+    {
+      "subBab": "7.1 Pola Hidup Sehat dan Pencegahan Risiko P3K",
+      "cp": "Elemen Pemanfaatan Gerak Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menerapkan pola hidup sehat, pencegahan cedera, dan prinsip dasar Pertolongan Pertama Pada Kecelakaan (P3K).",
+      "tujuan": "Menjelaskan tujuan, prinsip dasar, dan isi pokok kotak P3K di sekolah/rumah."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "P3K",
+      "arti": "Pertolongan Pertama Pada Kecelakaan — penanganan cepat dan sementara sebelum korban ditangani tenaga medis.",
+      "contohKalimat": "Siswa PMR terlatih melakukan P3K dasar di UKS."
+    },
+    {
+      "istilah": "Metode RICE",
+      "arti": "Rest (istirahatkan), Ice (kompres dingin), Compression (balut tekan), Elevation (tinggikan) untuk cedera terkilir.",
+      "contohKalimat": "Keseleo pergelangan kaki ditangani dengan metode RICE."
+    },
+    {
+      "istilah": "Antiseptik",
+      "arti": "Zat pembersih untuk menghambat atau membunuh kuman pada luka terbuka ringan.",
+      "contohKalimat": "Bersihkan luka lecet dengan air mengalir lalu oleskan antiseptik."
+    },
+    {
+      "istilah": "Gizi Seimbang",
+      "arti": "Susunan makanan harian dengan porsi zat gizi tepat (karbohidrat, protein, sayur, buah, air).",
+      "contohKalimat": "Panduan Isi Piringku membantu remaja menerapkan gizi seimbang."
+    },
+    {
+      "istilah": "Ergonomi / Postur",
+      "arti": "Posisi tubuh yang sehat saat duduk, berjalan, atau memakai gawai agar tulang belakang terjaga.",
+      "contohKalimat": "Duduk tegak mencegah nyeri punggung saat belajar lama."
+    },
+    {
+      "istilah": "Kasa Steril",
+      "arti": "Kain penutup luka bersih bebas kuman untuk mencegah infeksi.",
+      "contohKalimat": "Setelah dibersihkan, luka ditutup kasa steril dan plester."
+    }
+  ],
+  "pemantik": [
+    "Jika temanmu jatuh di lapangan dan lututnya lecet berdarah, langkah pertama apa yang harus dilakukan?",
+    "Benarkah orang yang mimisan harus mendongakkan kepala ke atas? Mengapa?",
+    "Mengapa tidur cukup (8–10 jam untuk remaja) sangat memengaruhi daya ingat saat belajar?"
+  ],
+  "pengertian": {
+    "definisi": "Budaya hidup sehat adalah kebiasaan rutin menjaga kesehatan fisik, mental, dan sosial melalui gizi seimbang, olahraga teratur, istirahat cukup, kebersihan diri, serta menjauhi rokok dan narkoba. P3K adalah pertolongan sementara yang cepat, tepat, dan aman bagi korban cedera sebelum mendapat perawatan dokter atau puskesmas.",
+    "contoh": [
+      "Menangani pergelangan kaki terkilir saat bermain basket dengan prinsip RICE.",
+      "Membasuh luka bakar ringan akibat percikan air panas dengan air dingin mengalir selama 10–20 menit.",
+      "Menyiapkan bekal sehat mengikuti panduan Isi Piringku dan cukup minum air putih."
+    ],
+    "penerapan": "Pengetahuan P3K mencegah cedera ringan menjadi parah/infeksi di rumah, di sekolah (UKS), maupun saat kegiatan pramuka.",
+    "kaitanKonsep": "Melengkapi kebugaran jasmani pada Bab 5 PJOK dan keamanan diri remaja."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Tujuan dan Prinsip Dasar P3K"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Menyelamatkan jiwa korban dan mencegah kondisi bertambah parah.",
+        "Mengurangi rasa nyeri serta membantu proses penyembuhan awal.",
+        "Penolong wajib tetap tenang, amankan diri dan lingkungan, periksa kesadaran korban, lalu panggil guru/tenaga medis bila cedera berat."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Penanganan Pertama Cedera Ringan yang Benar"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Panduan Cepat P3K Dasar untuk Pelajar",
+      "kolom": [
+        "Jenis Cedera",
+        "Langkah Benar",
+        "Yang Harus Dihindari"
+      ],
+      "baris": [
+        [
+          "Luka lecet / gores",
+          "Cuci tangan, bilas luka dengan air bersih mengalir, beri antiseptik, tutup kasa steril",
+          "Menabur bubuk kopi atau meniup luka"
+        ],
+        [
+          "Terkilir / keseleo",
+          "Terapkan RICE (Rest, Ice 15 menit, Compression, Elevation)",
+          "Langsung dipijat keras saat masih bengkak akut"
+        ],
+        [
+          "Mimisan",
+          "Duduk tegak condong sedikit ke DEPAN, jepit cuping hidung 10 menit, bernapas lewat mulut",
+          "Mendongakkan kepala ke belakang (darah bisa tertelan)"
+        ],
+        [
+          "Luka bakar ringan",
+          "Aliri air sejuk/mengalir 10–20 menit, tutup longgar dengan kasa steril",
+          "Mengoles pasta gigi, mentega, atau kecap"
+        ],
+        [
+          "Pingsan (sinkop)",
+          "Bawa ke tempat teduh, baringkan telentang, tinggikan kaki ~30 cm, longgarkan kerah",
+          "Mengerumuni korban atau memaksa minum saat tak sadar"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mitos P3K yang Keliru",
+      "isi": "Pasta gigi TIDAK menyembuhkan luka bakar karena justru memerangkap panas di kulit dan memicu infeksi. Gunakan selalu air bersih mengalir bersuhu sejuk (bukan es batu langsung)."
+    }
+  ],
+  "hafalkan": [
+    "Tiga tujuan P3K: menyelamatkan jiwa, mencegah cedera makin parah, dan meringankan nyeri sebelum ke dokter.",
+    "Metode RICE untuk terkilir: Rest (istirahat), Ice (kompres dingin), Compression (balut tekan), Elevation (tinggikan).",
+    "Saat mimisan: duduk condong ke DEPAN dan jepit cuping hidung 10 menit—jangan mendongak!",
+    "Luka bakar ringan: aliri air bersih mengalir 10–20 menit; jangan dioles pasta gigi/mentega.",
+    "Korban pingsan: baringkan di tempat teduh, tinggikan kaki ±30 cm, jangan beri minum sebelum sadar penuh.",
+    "Remaja SMP membutuhkan tidur berkualitas sekitar 8–10 jam per malam dan pola makan gizi seimbang."
+  ],
+  "tahukahKamu": "Dalam panduan \"Isi Piringku\" Kemenkes RI, setengah piring sebaiknya diisi sayur dan buah, sedangkan setengah lainnya diisi makanan pokok (karbohidrat) dan lauk-pauk (protein).",
+  "rangkuman": [
+    "P3K bersifat pertolongan sementara sebelum korban ditangani tenaga medis profesional.",
+    "Penanganan cedera ringan harus berbasis ilmu kesehatan yang benar (RICE, air mengalir, posisi condong depan untuk mimisan).",
+    "Menghindari mitos keliru seperti mengoles pasta gigi pada luka bakar mencegah infeksi.",
+    "Pola hidup sehat meliputi gizi seimbang, olahraga teratur, tidur 8–10 jam, kebersihan diri, serta menjauhi rokok dan zat adiktif."
+  ],
+  "gambar": [
+    {
+      "id": "pjok-bab-7-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "alt": "Ilustrasi dan skema konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) grade 9 topic Pola Hidup Sehat dan Pencegahan Risiko P3K, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 7 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 7 PJOK ini kita belajar pola hidup sehat dan langkah P3K yang benar. Mengetahui cara menangani luka lecet, mimisan, keseleo, atau pingsan bisa sangat membantu teman dan keluargamu di saat darurat. Yuk bedakan pertolongan pertama yang benar dari mitos yang keliru!",
+  "pilgan": [
+    {
+      "id": "pjok-bab-7-sub-1-pg-01",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Tujuan utama pemberian Pertolongan Pertama Pada Kecelakaan (P3K) adalah ....",
+      "pilihan": {
+        "A": "menyelamatkan jiwa dan mencegah kondisi korban bertambah parah sebelum ditangani medis",
+        "B": "menggantikan seluruh tugas dokter bedah di rumah sakit",
+        "C": "menghukum pelaku penyebab kecelakaan",
+        "D": "merekam korban untuk diunggah ke media sosial"
+      },
+      "kunci": "A",
+      "pembahasan": "P3K adalah tindakan awal sementara guna menyelamatkan jiwa dan mencegah perburukan kondisi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-02",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Langkah paling tepat saat seorang teman mengalami MIMISAN di halaman sekolah adalah ....",
+      "pilihan": {
+        "A": "menyuruhnya berlari kencang mengelilingi lapangan",
+        "B": "mendudukkannya condong sedikit ke depan dan menjepit cuping hidung selama ±10 menit",
+        "C": "mendongakkan kepalanya jauh ke belakang",
+        "D": "memasukkan tisu kotor terlalu dalam ke rongga hidung"
+      },
+      "kunci": "B",
+      "pembahasan": "Condong ke depan mencegah darah mengalir ke tenggorokan yang bisa memicu tersedak/muntah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-03",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Dalam metode RICE untuk cedera terkilir (keseleo), huruf \"E\" adalah singkatan dari ....",
+      "pilihan": {
+        "A": "Exercise (olahraga berat)",
+        "B": "Eating (makan cepat)",
+        "C": "Elevation (meninggikan bagian cedera)",
+        "D": "Energy (minuman manis)"
+      },
+      "kunci": "C",
+      "pembahasan": "RICE = Rest, Ice, Compression, Elevation (meninggikan tungkai untuk mengurangi bengkak).",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-04",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Tindakan pertama yang BENAR saat tangan terkena percikan air panas (luka bakar ringan) adalah ....",
+      "pilihan": {
+        "A": "mengoleskan pasta gigi tebal",
+        "B": "mengoleskan mentega dan kecap",
+        "C": "memecahkan lepuhan kulit dengan jarum",
+        "D": "mengaliri area luka dengan air bersih sejuk selama 10–20 menit"
+      },
+      "kunci": "D",
+      "pembahasan": "Air mengalir mendinginkan jaringan kulit secara aman dan mengurangi kerusakan lebih dalam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-05",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Mengapa pasta gigi TIDAK boleh dioleskan pada luka bakar?",
+      "pilihan": {
+        "A": "Karena dapat memerangkap panas dan meningkatkan risiko infeksi",
+        "B": "Karena harganya terlalu murah",
+        "C": "Karena warnanya membuat kulit tampak putih",
+        "D": "Karena langsung membekukan tulang"
+      },
+      "kunci": "A",
+      "pembahasan": "Bahan kimia pasta gigi mengiritasi kulit terbakar dan menjebak panas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-06",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (sedang).",
+      "soal": "Saat menolong teman yang PINGSAN saat upacara bendera, hal yang DILARANG dilakukan adalah ....",
+      "pilihan": {
+        "A": "membawa korban ke tempat teduh dan berventilasi baik",
+        "B": "memaksa korban minum air ketika belum sadar penuh",
+        "C": "melonggarkan kerah baju atau ikat pinggang yang ketat",
+        "D": "meninggikan posisi kedua kaki sekitar 30 cm"
+      },
+      "kunci": "B",
+      "pembahasan": "Memberi minum saat tidak sadar berisiko menyebabkan tersedak ke saluran napas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-07",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Urutan membersihkan luka lecet ringan yang benar adalah ....",
+      "pilihan": {
+        "A": "tutup plester → tiup luka → biarkan kotor",
+        "B": "tabur kopi → bungkus kain bekas → siram minyak",
+        "C": "cuci tangan → bilas luka dengan air mengalir → beri antiseptik → tutup kasa steril",
+        "D": "gosok dengan pasir → jemur di bawah matahari"
+      },
+      "kunci": "C",
+      "pembahasan": "Kebersihan tangan penolong, air mengalir, antiseptik, dan kasa steril mencegah infeksi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-08",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (sedang).",
+      "soal": "Mengapa bagian tubuh yang baru saja terkilir tidak boleh langsung dipijat keras?",
+      "pilihan": {
+        "A": "Agar bengkaknya bertambah indah",
+        "B": "Karena pijatan selalu menyembuhkan patah tulang seketika",
+        "C": "Karena es batu lebih mahal daripada minyak urut",
+        "D": "Karena dapat memperparah robekan pembuluh darah kecil dan bengkak"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada fase akut (24–48 jam pertama), pijatan keras memperluas perdarahan internal/edema.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-09",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Benda berikut yang wajib tersedia di dalam kotak P3K sekolah atau rumah adalah ....",
+      "pilihan": {
+        "A": "kasa steril, plester, perban, gunting, sarung tangan, dan cairan antiseptik",
+        "B": "pasta gigi, kecap manis, dan bubuk kopi",
+        "C": "jarum jahit pakaian berkarat dan lem kayu",
+        "D": "parfum menyengat dan pewarna makanan"
+      },
+      "kunci": "A",
+      "pembahasan": "Perlengkapan steril dan antiseptik adalah standar dasar kotak P3K.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-10",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (sedang).",
+      "soal": "Durasi kompres dingin (Ice) yang disarankan dalam metode RICE per sesi agar kulit tidak cedera dingin adalah ....",
+      "pilihan": {
+        "A": "2 jam tanpa henti dengan es langsung ke kulit",
+        "B": "15–20 menit dengan es dibungkus kain/handuk tipis",
+        "C": "1 detik saja",
+        "D": "sepanjang malam saat tidur"
+      },
+      "kunci": "B",
+      "pembahasan": "Membungkus es dan membatasi 15–20 menit mencegah iritasi/frostbite pada kulit.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-11",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Menurut panduan \"Isi Piringku\" Kemenkes RI, proporsi sayur dan buah yang ideal dalam sekali makan adalah ....",
+      "pilihan": {
+        "A": "tidak perlu sama sekali",
+        "B": "sepersepuluh piring saja",
+        "C": "setengah (50%) dari isi piring",
+        "D": "hanya dimakan sebulan sekali"
+      },
+      "kunci": "C",
+      "pembahasan": "Setengah piring diisi sayur dan buah; setengah lainnya makanan pokok dan lauk berprotein.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-12",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Kebutuhan waktu tidur berkualitas yang dianjurkan bagi remaja usia SMP (13–15 tahun) adalah sekitar ....",
+      "pilihan": {
+        "A": "3–4 jam per malam",
+        "B": "5 jam per malam",
+        "C": "16 jam per malam",
+        "D": "8–10 jam per malam"
+      },
+      "kunci": "D",
+      "pembahasan": "Tidur 8–10 jam mendukung pertumbuhan, pemulihan fisik, kekebalan tubuh, dan konsentrasi belajar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-13",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (sedang).",
+      "soal": "Langkah paling awal sebelum penolong mendekati korban kecelakaan di jalan atau lapangan adalah ....",
+      "pilihan": {
+        "A": "memastikan keamanan diri dan lingkungan sekitar (amankan lokasi)",
+        "B": "langsung mengangkat korban sendirian secara kasar",
+        "C": "meninggalkan korban tanpa memanggil bantuan",
+        "D": "memberi obat keras tanpa resep dokter"
+      },
+      "kunci": "A",
+      "pembahasan": "Prinsip 3A (Aman diri, Aman lingkungan, Aman korban) melindungi agar tidak muncul korban baru.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-14",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Contoh perilaku budaya hidup sehat bagi pelajar kelas IX untuk menjaga kesehatan mental menjelang ujian adalah ....",
+      "pilihan": {
+        "A": "begadang setiap malam hingga subuh",
+        "B": "mengatur jadwal belajar, istirahat cukup, berolahraga, dan bercerita jika stres",
+        "C": "mengurung diri tanpa makan seharian",
+        "D": "bermain gim daring 10 jam nonstop"
+      },
+      "kunci": "B",
+      "pembahasan": "Keseimbangan belajar, istirahat, gerak fisik, dan dukungan sosial menjaga kesehatan mental.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-15",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Kebiasaan merokok termasuk vape/rokok elektrik berbahaya bagi remaja karena mengandung nikotin yang menyebabkan ....",
+      "pilihan": {
+        "A": "daya tahan paru meningkat pesat",
+        "B": "konsentrasi belajar semakin tajam",
+        "C": "kecanduan serta gangguan perkembangan otak dan paru-paru",
+        "D": "tulang menjadi lebih lentur"
+      },
+      "kunci": "C",
+      "pembahasan": "Nikotin bersifat adiktif dan mengganggu perkembangan otak remaja serta saluran napas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-16",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (sedang).",
+      "soal": "Dalam prinsip P3K, meninggikan kaki korban pingsan sekitar 30 cm bertujuan untuk ....",
+      "pilihan": {
+        "A": "membuat sepatu korban terlihat rapi",
+        "B": "menghentikan seluruh aliran darah tubuh",
+        "C": "mempercepat keringat keluar dari punggung",
+        "D": "membantu aliran darah kembali menuju otak"
+      },
+      "kunci": "D",
+      "pembahasan": "Pingsan umumnya dipicu kurangnya suplai darah sementara ke otak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-17",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Sarung tangan sekali pakai (lateks/nitril) dalam kotak P3K berguna untuk ....",
+      "pilihan": {
+        "A": "melindungi penolong dan korban dari penularan kuman lewat darah",
+        "B": "memperindah penampilan saat upacara",
+        "C": "menggantikan perban elastis",
+        "D": "menghangatkan tangan di ruang dingin"
+      },
+      "kunci": "A",
+      "pembahasan": "Alat pelindung diri mencegah kontaminasi silang saat menangani luka berdarah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-18",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (sulit).",
+      "soal": "Jika teman jatuh dari ketinggian dan dicurigai mengalami patah tulang leher/punggung, tindakan paling aman adalah ....",
+      "pilihan": {
+        "A": "segera menarik tangan dan menggendongnya berlari",
+        "B": "tidak memindahkan korban sembarangan dan segera panggil bantuan medis/ambulans",
+        "C": "menyuruhnya melakukan sit-up untuk mencoba",
+        "D": "memijat bagian leher dengan kuat"
+      },
+      "kunci": "B",
+      "pembahasan": "Memindahkan korban cedera tulang belakang tanpa teknik khusus dapat memicu kelumpuhan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-19",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Menjaga jarak mata dari layar gawai serta menerapkan aturan 20-20-20 saat belajar daring bermanfaat menjaga kesehatan ....",
+      "pilihan": {
+        "A": "telinga bagian dalam",
+        "B": "sendi lutut",
+        "C": "mata agar tidak cepat lelah",
+        "D": "sistem pencernaan"
+      },
+      "kunci": "C",
+      "pembahasan": "Setiap 20 menit, lihat objek sejauh 20 kaki (~6 m) selama 20 detik untuk merelaksasi mata.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-bab-7-sub-1-pg-20",
+      "indikator": "Menguasai konsep Pola Hidup Sehat dan Pencegahan Risiko P3K (mudah).",
+      "soal": "Langkah sederhana sehari-hari yang paling efektif mencegah penularan kuman penyebab diare dan flu adalah ....",
+      "pilihan": {
+        "A": "berbagi botol minum dengan semua orang",
+        "B": "jarang mandi setelah berolahraga",
+        "C": "menggigit kuku saat membaca buku",
+        "D": "mencuci tangan pakai sabun dan air mengalir (CTPS)"
+      },
+      "kunci": "D",
+      "pembahasan": "CTPS memutus rantai penularan bakteri dan virus paling efektif dan murah.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-bab-7-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian P3K dan 3 tujuan utamanya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "P3K adalah pertolongan sementara yang cepat dan tepat bagi korban cedera sebelum ditangani tenaga medis. Tujuan: menyelamatkan jiwa, mencegah cedera makin parah, dan meringankan nyeri.",
+      "pedoman": "Pengertian (4), 3 tujuan (6)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali kepanjangan dan arti metode RICE untuk menangani keseleo/terkilir!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Rest (istirahatkan bagian cedera), Ice (kompres dingin 15–20 menit dibungkus kain), Compression (balut tekan elastis tidak terlalu ketat), Elevation (tinggikan bagian cedera).",
+      "pedoman": "Setiap unsur benar bernilai 2,5 poin."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 6 benda wajib yang sebaiknya ada di dalam kotak P3K sekolah atau rumah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Kasa steril, plester/hansaplast, perban elastis, cairan antiseptik, gunting, sarung tangan medis, pinset, atau kapas steril.",
+      "pedoman": "Minimal 6 benda tepat (10)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali langkah P3K yang benar untuk menangani mimisan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Duduk tegak dan condongkan tubuh sedikit ke depan, jepit bagian lunak cuping hidung selama ±10 menit, bernapas lewat mulut, dan kompres dingin pangkal hidung jika perlu.",
+      "pedoman": "Langkah lengkap & benar (10)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali cara penanganan pertama luka bakar ringan dan 2 hal yang harus dihindari!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Benar: aliri air bersih sejuk mengalir 10–20 menit lalu tutup longgar dengan kasa steril. Hindari: mengoles pasta gigi/mentega/kecap dan memecahkan lepuhan.",
+      "pedoman": "Langkah benar (6), 2 larangan (4)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 pilar atau kebiasaan utama pola hidup sehat bagi remaja SMP!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Makan gizi seimbang (Isi Piringku), aktivitas fisik/olahraga teratur, tidur cukup 8–10 jam, cuci tangan/kebersihan diri, serta menjauhi rokok dan narkoba.",
+      "pedoman": "Minimal 4 kebiasaan tepat (10)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa korban pingsan tidak boleh dikerumuni banyak orang dan tidak boleh langsung dipaksa minum?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Kerumunan menghambat sirkulasi udara segar/oksigen bagi korban; memaksa minum saat belum sadar penuh dapat membuat cairan masuk saluran napas (tersedak).",
+      "pedoman": "Kedua alasan tepat (10)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan prinsip 3A sebelum menolong korban kecelakaan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Aman diri (pastikan penolong terlindungi), Aman lingkungan (jauhkan bahaya sekitar seperti lalu lintas/listrik), dan Aman korban (pindahkan hanya jika lokasi berbahaya).",
+      "pedoman": "Tiga unsur tepat (10)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": false,
+      "soal": "Bagaimana penerapan aturan 20-20-20 saat kamu belajar menggunakan layar komputer atau ponsel?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Setiap 20 menit menatap layar, alihkan pandangan ke objek sejauh 20 kaki (sekitar 6 meter) selama minimal 20 detik agar otot mata rileks.",
+      "pedoman": "Ketiga angka & tujuan tepat (10)."
+    },
+    {
+      "id": "pjok-bab-7-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Pola Hidup Sehat dan Pencegahan Risiko P3K.",
+      "tipeTulisKembali": false,
+      "soal": "Menurutmu, bagaimana cara menolak ajakan teman untuk mencoba rokok atau vape secara tegas namun tetap sopan?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: menolak langsung dengan tenang (\"Maaf, aku tidak ikut merokok/vape karena aku menjaga kesehatan paru-paru dan target olahragaku\"), lalu mengalihkan ke aktivitas positif bersama.",
+      "pedoman": "Tegas, sopan, dan realistis (10)."
+    }
+  ]
+}

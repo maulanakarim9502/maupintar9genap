@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, BookOpen, ChevronRight, Lock } from 'lucide-react';
+import { ArrowLeft, BookOpen, ChevronRight } from 'lucide-react';
 import kurikulum from '../data/kurikulum.json';
 import { isSubBabAvailable } from '../data/loader';
 import type { KurikulumData, SubBabProgress } from '../types/curriculum';
@@ -116,33 +116,7 @@ export function BabListPage({ progress, onClickSound }: Props) {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {bab.subBab.map((sub) => {
                   const key = `${mapel.id}/${bab.id}/${sub.id}`;
-                  const available = isSubBabAvailable(key);
                   const prog = progress[key];
-
-                  if (!available) {
-                    return (
-                      <div
-                        key={sub.id}
-                        className="p-3.5 block-slot opacity-75 flex items-start justify-between gap-3"
-                      >
-                        <div className="space-y-1">
-                          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-                            Sub Bab {sub.no} · Peta ATP Terverifikasi
-                          </div>
-                          <div className="font-bold text-sm text-slate-800 dark:text-slate-200">
-                            {sub.judul}
-                          </div>
-                          <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-2">
-                            {sub.atp}
-                          </p>
-                          <p className="text-[11px] text-amber-800 dark:text-amber-400 font-semibold pt-0.5">
-                            Konten materi &amp; soal disiapkan di tahap lanjutan
-                          </p>
-                        </div>
-                        <Lock className="w-4 h-4 text-slate-500 shrink-0 mt-1" />
-                      </div>
-                    );
-                  }
 
                   return (
                     <Link
@@ -154,7 +128,7 @@ export function BabListPage({ progress, onClickSound }: Props) {
                       <div className="space-y-1 min-w-0">
                         <div className="text-xs font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-2">
                           <BookOpen className="w-3.5 h-3.5" />
-                          <span>Sub Bab {sub.no} · Siap Dipelajari</span>
+                          <span>Sub Bab {sub.no} · Terbuka &amp; Siap</span>
                           {prog?.materiDibaca && <span>· Dibaca ✓</span>}
                         </div>
                         <div className="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white">

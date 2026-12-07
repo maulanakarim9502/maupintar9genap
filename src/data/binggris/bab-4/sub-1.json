@@ -1,0 +1,586 @@
+{
+  "key": "binggris/bab-4/sub-1",
+  "mapelId": "binggris",
+  "mapel": "Bahasa Inggris",
+  "babNo": 4,
+  "babJudul": "Chapter 4: Upcycling Used Materials",
+  "subBabNo": 1,
+  "subBabJudul": "Describing Upcycled Objects & Adjective Order",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Fase D Bahasa Inggris (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami dan memproduksi teks deskripsi sederhana tentang benda hasil upcycling menggunakan urutan kata sifat (adjective order) dan kalimat pasif sederhana."
+  ],
+  "atp": [
+    "Membedakan konsep upcycling dan recycling dalam bahasa Inggris.",
+    "Menyusun frasa benda menggunakan urutan kata sifat (OSASCOMP: Opinion–Size–Age–Shape–Color–Origin–Material–Purpose).",
+    "Menggunakan simple present passive (is/are made of, is/are used for) untuk mendeskripsikan benda."
+  ],
+  "petaBab": [
+    {
+      "subBab": "4.1 Describing Upcycled Objects & Adjective Order",
+      "cp": "Fase D Bahasa Inggris (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami dan memproduksi teks deskripsi sederhana tentang benda hasil upcycling menggunakan urutan kata sifat (adjective order) dan kalimat pasif sederhana.",
+      "tujuan": "Membedakan konsep upcycling dan recycling dalam bahasa Inggris."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Upcycling",
+      "arti": "Mengubah barang bekas menjadi produk baru yang bernilai guna dan estetika lebih tinggi.",
+      "contohKalimat": "Upcycling old jeans into a tote bag reduces textile waste."
+    },
+    {
+      "istilah": "Material",
+      "arti": "Bahan dasar pembuat suatu benda (plastic, denim, cardboard, bamboo, glass).",
+      "contohKalimat": "This lamp is made of used glass bottles."
+    },
+    {
+      "istilah": "Adjective Order",
+      "arti": "Urutan baku ketika lebih dari satu kata sifat menerangkan satu kata benda dalam bahasa Inggris.",
+      "contohKalimat": "She holds a beautiful small blue wooden box."
+    },
+    {
+      "istilah": "Passive Voice",
+      "arti": "Kalimat pasif (to be + V3) yang menekankan objek atau bahan pembuat benda.",
+      "contohKalimat": "The pencil case is made from recycled tin cans."
+    },
+    {
+      "istilah": "Eco-friendly",
+      "arti": "Ramah lingkungan, tidak mencemari alam.",
+      "contohKalimat": "Students create eco-friendly crafts for the school bazaar."
+    },
+    {
+      "istilah": "Beads / Patchwork",
+      "arti": "Manik-manik / kain perca yang disusun untuk mempercantik kerajinan.",
+      "contohKalimat": "The bag is decorated with colorful beads."
+    }
+  ],
+  "pemantik": [
+    "What used items at home (like bottles, cardboard, or old jeans) can you turn into something useful?",
+    "Manakah yang terasa lebih tepat: \"a blue big plastic bottle\" atau \"a big blue plastic bottle\"?",
+    "Bagaimana cara mengatakan \"Tas ini terbuat dari kain perca batik\" dalam bahasa Inggris?"
+  ],
+  "pengertian": {
+    "definisi": "Describing upcycled objects adalah keterampilan mendeskripsikan benda kerajinan dari barang bekas dalam bahasa Inggris dengan menyebutkan bentuk, ukuran, warna, bahan, harga/nilai, dan kegunaannya memakai adjective order (OSASCOMP) serta simple present passive voice.",
+    "contoh": [
+      "A cute small round blue plastic piggy bank (celengan dari botol plastik bekas).",
+      "A sturdy medium square brown cardboard organizer (kotak alat tulis dari kardus bekas).",
+      "This stylish batik patchwork tote bag is made of old denim and used cloth."
+    ],
+    "penerapan": "Sangat berguna saat mempresentasikan karya pameran sekolah, menulis label produk bazar UMKM Sidoarjo berbahasa Inggris, dan menjawab soal ujian akhir.",
+    "kaitanKonsep": "Terhubung dengan prinsip 3R pada IPA Bab 7 dan pameran karya pada Seni Rupa Bab 3."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Urutan Kata Sifat: Rumus OSASCOMP"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Urutan Adjective Order dalam Bahasa Inggris",
+      "kolom": [
+        "Urutan",
+        "Kategori",
+        "Contoh Kata"
+      ],
+      "baris": [
+        [
+          "1. O",
+          "Opinion (pendapat)",
+          "beautiful, unique, cute, nice, useful"
+        ],
+        [
+          "2. S",
+          "Size (ukuran)",
+          "big, small, tall, medium, tiny"
+        ],
+        [
+          "3. A",
+          "Age (usia)",
+          "new, old, antique, modern"
+        ],
+        [
+          "4. S",
+          "Shape (bentuk)",
+          "round, square, rectangular, oval"
+        ],
+        [
+          "5. C",
+          "Color (warna)",
+          "red, blue, green, dark brown, white"
+        ],
+        [
+          "6. O",
+          "Origin (asal)",
+          "Indonesian, Javanese, local"
+        ],
+        [
+          "7. M",
+          "Material (bahan)",
+          "plastic, wooden, glass, denim, paper"
+        ],
+        [
+          "8. P",
+          "Purpose (fungsi) + Noun",
+          "sleeping (bag), pencil (case), flower (vase)"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Kalimat Pasif Sederhana (Simple Present Passive)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Rumus: Subject + is / am / are + Verb 3 (past participle).",
+        "Tunggal (singular): This vase IS MADE of a used glass bottle. It IS DECORATED with jute rope.",
+        "Jamak (plural): These coasters ARE MADE of old newspapers. They ARE PAINTED neatly.",
+        "Menyebutkan fungsi: It is used for storing pens / It is used to keep coins."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Made of vs Made from",
+      "isi": "Gunakan \"made of\" jika bahan aslinya masih terlihat bentuknya (contoh: a chair is made of wood). Gunakan \"made from\" jika bahan sudah berubah bentuk/proses (contoh: paper is made from wood pulp)."
+    }
+  ],
+  "hafalkan": [
+    "Upcycling berarti mengubah barang bekas menjadi produk baru dengan nilai tambah lebih tinggi tanpa melebur bahan.",
+    "Jembatan keledai urutan kata sifat: OSASCOMP (Opinion, Size, Age, Shape, Color, Origin, Material, Purpose).",
+    "Contoh benar: a unique small round green glass bottle (Opinion–Size–Shape–Color–Material–Noun).",
+    "Rumus Simple Present Passive: Subject + is/are + Verb 3 (made, painted, decorated, used).",
+    "Benda tunggal memakai \"is\" (This bag is made of denim); jamak memakai \"are\" (These bags are made of denim).",
+    "Menyatakan kegunaan: \"is used for + V-ing\" (storing books) atau \"is used to + V1\" (store books)."
+  ],
+  "tahukahKamu": "Dalam percakapan alami bahasa Inggris, penutur jarang memakai lebih dari 3 atau 4 kata sifat sekaligus sebelum satu kata benda agar kalimat tetap enak dibaca.",
+  "rangkuman": [
+    "Upcycling mengurangi sampah dengan mengubah barang bekas menjadi karya kreatif bernilai guna tinggi.",
+    "Urutan kata sifat sebelum kata benda mengikuti pola OSASCOMP.",
+    "Simple present passive (is/are + V3) digunakan untuk menjelaskan bahan, hiasan, dan proses pembuatan benda.",
+    "Frasa \"used for + V-ing\" atau \"used to + V1\" menjelaskan fungsi benda hasil upcycling."
+  ],
+  "gambar": [
+    {
+      "id": "binggris-bab-4-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Describing Upcycled Objects & Adjective Order.",
+      "alt": "Ilustrasi dan skema konsep Describing Upcycled Objects & Adjective Order.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Bahasa Inggris grade 9 topic Describing Upcycled Objects & Adjective Order, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "English for Nusantara untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 4 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Bahasa Inggris",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Hello students! Welcome to English Chapter 4: Upcycling Used Materials. Di sub bab ini kita belajar mendeskripsikan benda kerajinan dari barang bekas memakai urutan kata sifat OSASCOMP dan passive voice. Ayo perhatikan contoh kalimatnya agar bahasa Inggrismu makin rapi dan natural!",
+  "pilgan": [
+    {
+      "id": "binggris-bab-4-sub-1-pg-01",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Which noun phrase follows the correct English adjective order (OSASCOMP)?",
+      "pilihan": {
+        "A": "a beautiful small blue wooden box",
+        "B": "a wooden blue small beautiful box",
+        "C": "a blue beautiful wooden small box",
+        "D": "a small wooden beautiful blue box"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan OSASCOMP: beautiful (Opinion) – small (Size) – blue (Color) – wooden (Material) – box (Noun).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-02",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "The meaning of \"upcycling\" is ....",
+      "pilihan": {
+        "A": "throwing all old items into the river",
+        "B": "turning used materials into new higher-value products creatively",
+        "C": "burning plastic waste in the backyard",
+        "D": "buying brand-new imported clothes every week"
+      },
+      "kunci": "B",
+      "pembahasan": "Upcycling memberi nilai guna dan estetika lebih tinggi pada barang bekas.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-03",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Complete the passive sentence: \"This colorful pencil case ___ of an old tin can.\"",
+      "pilihan": {
+        "A": "are make",
+        "B": "is making",
+        "C": "is made",
+        "D": "were making"
+      },
+      "kunci": "C",
+      "pembahasan": "Subjek tunggal (this pencil case) memakai \"is\" + V3 (made).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-04",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sedang).",
+      "soal": "Complete the sentence: \"These eco-friendly tote bags ___ by the ninth graders.\"",
+      "pilihan": {
+        "A": "is sew",
+        "B": "is sewn",
+        "C": "are sewing",
+        "D": "are sewn"
+      },
+      "kunci": "D",
+      "pembahasan": "Subjek jamak (these tote bags) memakai \"are\" + V3 (sewn).",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-05",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sedang).",
+      "soal": "Choose the correct order: (round / nice / glass / a / vase / green)",
+      "pilihan": {
+        "A": "a nice round green glass vase",
+        "B": "a green glass nice round vase",
+        "C": "a glass green round nice vase",
+        "D": "a round nice glass green vase"
+      },
+      "kunci": "A",
+      "pembahasan": "nice (Opinion) – round (Shape) – green (Color) – glass (Material) – vase (Noun).",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-06",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "In OSASCOMP, the letter \"M\" stands for ....",
+      "pilihan": {
+        "A": "Money",
+        "B": "Material",
+        "C": "Month",
+        "D": "Machine"
+      },
+      "kunci": "B",
+      "pembahasan": "M pada OSASCOMP berarti Material (bahan pembuat benda, seperti plastic, wood, denim).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-07",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sedang).",
+      "soal": "\"The cardboard organizer is used for ___ notebooks and rulers.\" The correct word is ....",
+      "pilihan": {
+        "A": "keep",
+        "B": "kept",
+        "C": "keeping",
+        "D": "keeps"
+      },
+      "kunci": "C",
+      "pembahasan": "Setelah preposisi \"for\", kata kerja berbentuk gerund (V-ing): keeping.",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-08",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Which sentence is in the Simple Present Passive form?",
+      "pilihan": {
+        "A": "Rina paints the plastic bottle yellow.",
+        "B": "We cut the old jeans carefully.",
+        "C": "They will sell the lamps tomorrow.",
+        "D": "The flower pot is decorated with white shells."
+      },
+      "kunci": "D",
+      "pembahasan": "Pola passive: Subject + is/are + V3 (is decorated).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-09",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sedang).",
+      "soal": "Change into passive: \"Students collect used newspapers every Friday.\"",
+      "pilihan": {
+        "A": "Used newspapers are collected by students every Friday.",
+        "B": "Used newspapers is collected by students every Friday.",
+        "C": "Used newspapers collected students every Friday.",
+        "D": "Students are collected by used newspapers every Friday."
+      },
+      "kunci": "A",
+      "pembahasan": "Objek jamak \"used newspapers\" menjadi subjek dengan to be \"are\" + V3 \"collected\".",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-10",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "What category does the adjective \"Javanese\" belong to in OSASCOMP?",
+      "pilihan": {
+        "A": "Shape",
+        "B": "Origin",
+        "C": "Size",
+        "D": "Age"
+      },
+      "kunci": "B",
+      "pembahasan": "Javanese menunjukkan asal (Origin).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-11",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Read: \"My sister made a cute tiny yellow wallet from a used milk carton.\" How many adjectives describe the wallet?",
+      "pilihan": {
+        "A": "One",
+        "B": "Two",
+        "C": "Three (cute, tiny, yellow)",
+        "D": "Five"
+      },
+      "kunci": "C",
+      "pembahasan": "Tiga kata sifat sebelum wallet: cute (Opinion), tiny (Size), yellow (Color).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-12",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sulit).",
+      "soal": "Choose the best phrase: \"He bought ___.\"",
+      "pilihan": {
+        "A": "an old brown square leather bag",
+        "B": "a leather old brown square bag",
+        "C": "a square leather brown old bag",
+        "D": "an old square brown leather bag"
+      },
+      "kunci": "D",
+      "pembahasan": "old (Age) – square (Shape) – brown (Color) – leather (Material) – bag (Noun).",
+      "level": "sulit"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-13",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sedang).",
+      "soal": "\"The bottle lamp is used to ___ the study desk.\"",
+      "pilihan": {
+        "A": "brighten",
+        "B": "brightening",
+        "C": "brightened",
+        "D": "brightens"
+      },
+      "kunci": "A",
+      "pembahasan": "Setelah \"used to\", gunakan kata kerja dasar (V1): brighten.",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-14",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Which pair of words are both MATERIALS?",
+      "pilihan": {
+        "A": "unique and tall",
+        "B": "denim and bamboo",
+        "C": "square and purple",
+        "D": "modern and tiny"
+      },
+      "kunci": "B",
+      "pembahasan": "Denim dan bamboo adalah nama bahan pembuat benda.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-15",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Passive form of the verb \"glue\" is ....",
+      "pilihan": {
+        "A": "gluing",
+        "B": "glues",
+        "C": "glued",
+        "D": "to glue"
+      },
+      "kunci": "C",
+      "pembahasan": "V3 (past participle) dari kata kerja beraturan glue adalah glued.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-16",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Read the label: \"Price: Rp25,000. Material: Patchwork batik & old denim. Function: Carrying books.\" What is the product most likely?",
+      "pilihan": {
+        "A": "A glass lamp",
+        "B": "A tin piggy bank",
+        "C": "A bamboo flute",
+        "D": "A tote bag"
+      },
+      "kunci": "D",
+      "pembahasan": "Terbuat dari kain perca batik dan denim untuk membawa buku adalah tas jinjing (tote bag).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-17",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sedang).",
+      "soal": "Identify the ERROR in the sentence: \"Two lovely big vases is painted with floral motifs.\"",
+      "pilihan": {
+        "A": "\"is\" should be \"are\"",
+        "B": "\"Two\" should be \"A\"",
+        "C": "\"lovely\" should be after \"big\"",
+        "D": "\"floral\" should be deleted"
+      },
+      "kunci": "A",
+      "pembahasan": "Subjek jamak \"Two lovely big vases\" harus menggunakan \"are\".",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-18",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Which material is BEST for upcycling into a sturdy bookshelf organizer?",
+      "pilihan": {
+        "A": "thin tissue paper",
+        "B": "thick used cardboard boxes",
+        "C": "fresh banana leaves",
+        "D": "used cotton swabs"
+      },
+      "kunci": "B",
+      "pembahasan": "Kardus tebal bekas (thick cardboard) cukup kokoh untuk menyusun buku/alat tulis.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-19",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (sedang).",
+      "soal": "\"A ___ chair\" — fill in with (wooden / antique / comfortable).",
+      "pilihan": {
+        "A": "wooden antique comfortable",
+        "B": "antique comfortable wooden",
+        "C": "comfortable antique wooden",
+        "D": "wooden comfortable antique"
+      },
+      "kunci": "C",
+      "pembahasan": "comfortable (Opinion) – antique (Age) – wooden (Material).",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-4-sub-1-pg-20",
+      "indikator": "Menguasai konsep Describing Upcycled Objects & Adjective Order (mudah).",
+      "soal": "Why is upcycling good for our environment in Sidoarjo?",
+      "pilihan": {
+        "A": "It increases plastic waste in the river",
+        "B": "It requires burning more coal",
+        "C": "It forces people to throw away usable clothes",
+        "D": "It reduces landfill waste and encourages local creativity"
+      },
+      "kunci": "D",
+      "pembahasan": "Upcycling mengurangi sampah ke TPA sekaligus memicu kreativitas dan peluang usaha.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "binggris-bab-4-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali kepanjangan lengkap OSASCOMP dalam urutan kata sifat bahasa Inggris!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Opinion, Size, Age, Shape, Color, Origin, Material, Purpose.",
+      "pedoman": "Delapan unsur berurutan benar (10)."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus Simple Present Passive Voice beserta 2 contoh kalimat (1 tunggal, 1 jamak)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Rumus: Subject + is/am/are + Verb 3. Tunggal: This vase is made of glass. Jamak: These bags are decorated with beads.",
+      "pedoman": "Rumus (4), dua contoh benar (6)."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan arti \"upcycling\" dan sebutkan 2 contoh produk upcycling!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Upcycling adalah mengubah barang bekas menjadi benda baru yang bernilai guna/estetika lebih tinggi. Contoh: tas dari jeans bekas, lampu hias dari botol kaca bekas.",
+      "pedoman": "Arti (5), 2 contoh (5)."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan penggunaan \"is used for\" dan \"is used to\" beserta masing-masing 1 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "\"is used for\" diikuti V-ing (It is used for keeping coins). \"is used to\" diikuti V1 (It is used to keep coins).",
+      "pedoman": "Aturan & contoh tepat (10)."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 5 contoh kata benda bahan (materials) dalam bahasa Inggris beserta artinya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: plastic (plastik), glass (kaca), wood (kayu), cardboard (kardus), denim (kain jins), paper (kertas), tin (kaleng).",
+      "pedoman": "Setiap pasangan benar bernilai 2 poin."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali bentuk Verb 3 (past participle) dari kata kerja berikut: make, paint, cut, sew, decorate!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "make → made; paint → painted; cut → cut; sew → sewn; decorate → decorated.",
+      "pedoman": "Setiap V3 benar bernilai 2 poin."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": false,
+      "soal": "Susunlah kata-kata acak berikut menjadi frasa benda yang benar: (bag / denim / nice / a / blue / medium)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "a nice medium blue denim bag.",
+      "pedoman": "Urutan OSASCOMP tepat (10)."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": false,
+      "soal": "Susunlah frasa benda berikut dengan tepat: (round / white / tiny / ceramic / three / buttons)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "three tiny round white ceramic buttons.",
+      "pedoman": "Urutan OSASCOMP tepat (10)."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": false,
+      "soal": "Ubahlah kalimat aktif berikut menjadi kalimat pasif (Simple Present Passive): \"Nadia decorates the old jar with colorful ribbons.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "The old jar is decorated with colorful ribbons by Nadia.",
+      "pedoman": "Subjek, to be \"is\", dan V3 tepat (10)."
+    },
+    {
+      "id": "binggris-bab-4-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Describing Upcycled Objects & Adjective Order.",
+      "tipeTulisKembali": false,
+      "soal": "Write a short description (3–4 sentences in English) of one upcycled object you would like to make! Use at least one adjective order phrase and one passive sentence.",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: \"I want to make a cute small green plastic pencil holder. It is made of a used soda bottle. It is decorated with batik cloth. It is used for keeping my pens and pencils neat.\"",
+      "pedoman": "Ada adjective order (4), passive voice (3), 3–4 kalimat jelas (3)."
+    }
+  ]
+}

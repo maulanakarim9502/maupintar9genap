@@ -16,17 +16,23 @@ interface Props {
 
 export function MapelPage({ progress, onClickSound }: Props) {
   const { speakClip } = useVoice();
-  const [filter, setFilter] = useState<'semua' | 'siap'>('semua');
+  const [filter, setFilter] = useState<'semua' | 'asesmen'>('semua');
 
   useEffect(() => {
     speakClip('layarMapel');
   }, [speakClip]);
 
+  const totalSubBab = data.mapel.reduce(
+    (sum, m) => sum + m.bab.reduce((s, b) => s + b.subBab.length, 0),
+    0
+  );
+  const asesmenMapelCount = data.mapel.filter((m) =>
+    m.bab.some((b) => b.persiapanAsesmenAkhir)
+  ).length;
+
   const list = data.mapel.filter((m) => {
     if (filter === 'semua') return true;
-    return m.bab.some((b) =>
-      b.subBab.some((s) => isSubBabAvailable(`${m.id}/${b.id}/${s.id}`))
-    );
+    return m.bab.some((b) => b.persiapanAsesmenAkhir);
   });
 
   return (
@@ -37,7 +43,7 @@ export function MapelPage({ progress, onClickSound }: Props) {
             Pilih Dunia (Mata Pelajaran)
           </h1>
           <p className="text-sm text-slate-600 dark:text-slate-300 mt-1">
-            12 mata pelajaran SMP/MTs Kelas 9 Semester Genap · Pilih satu kotak untuk membuka peta bab.
+            {data.mapel.length} mata pelajaran · Seluruh {totalSubBab} sub bab terbuka penuh tanpa kunci.
           </p>
         </div>
 
@@ -60,15 +66,15 @@ export function MapelPage({ progress, onClickSound }: Props) {
             type="button"
             onClick={() => {
               onClickSound();
-              setFilter('siap');
+              setFilter('asesmen');
             }}
             className={`px-3 py-1.5 text-xs font-bold cursor-pointer whitespace-nowrap ${
-              filter === 'siap'
+              filter === 'asesmen'
                 ? 'bg-emerald-700 text-white'
                 : 'text-slate-800 dark:text-slate-200 hover:bg-slate-300 dark:hover:bg-slate-700'
             }`}
           >
-            Konten Siap (6)
+            Fokus Asesmen Akhir ({asesmenMapelCount})
           </button>
         </div>
       </div>
@@ -111,16 +117,8 @@ export function MapelPage({ progress, onClickSound }: Props) {
 
               <div className="space-y-2">
                 <div className="flex items-center justify-between text-xs">
-                  <span
-                    className={
-                      readyKeys.length > 0
-                        ? 'font-bold text-emerald-700 dark:text-emerald-400'
-                        : 'text-slate-500 dark:text-slate-400'
-                    }
-                  >
-                    {readyKeys.length > 0
-                      ? `${readyKeys.length} sub bab konten lengkap siap`
-                      : 'Peta kurikulum siap (konten tahap lanjut)'}
+                  <span className="font-bold text-emerald-700 dark:text-emerald-400">
+                    {readyKeys.length} sub bab terbuka · konten lengkap
                   </span>
                   {readyKeys.length > 0 && (
                     <span className="inline-flex items-center gap-1 font-code font-bold text-amber-700 dark:text-amber-400">

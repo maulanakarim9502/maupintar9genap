@@ -1,0 +1,566 @@
+{
+  "key": "informatika/bab-7/sub-1",
+  "mapelId": "informatika",
+  "mapel": "Informatika",
+  "babNo": 7,
+  "babJudul": "Dampak Sosial Informatika dan Keamanan Digital",
+  "subBabNo": 1,
+  "subBabJudul": "Keamanan Data, Privasi, dan Etika Bermedia Digital",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Dampak Sosial Informatika Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami keamanan data pribadi, ancaman siber (phishing/malware), jejak digital, dan etika berinteraksi di ruang digital."
+  ],
+  "atp": [
+    "Mengidentifikasi jenis data pribadi yang wajib dilindungi dan risiko jejak digital permanen.",
+    "Mengenali ancaman keamanan digital (phishing, malware, social engineering, pencurian OTP).",
+    "Menerapkan praktik keamanan akun (kata sandi kuat, 2FA) dan etika bermedia sosial anti-hoaks."
+  ],
+  "petaBab": [
+    {
+      "subBab": "7.1 Keamanan Data, Privasi, dan Etika Bermedia Digital",
+      "cp": "Elemen Dampak Sosial Informatika Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami keamanan data pribadi, ancaman siber (phishing/malware), jejak digital, dan etika berinteraksi di ruang digital.",
+      "tujuan": "Mengidentifikasi jenis data pribadi yang wajib dilindungi dan risiko jejak digital permanen."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Phishing",
+      "arti": "Upaya penipuan daring yang menyamar sebagai pihak resmi untuk mencuri kata sandi, OTP, atau data bank.",
+      "contohKalimat": "Tautan hadiah palsu sering digunakan untuk phishing."
+    },
+    {
+      "istilah": "OTP",
+      "arti": "One-Time Password — kode rahasia sekali pakai untuk memverifikasi pemilik akun.",
+      "contohKalimat": "Jangan pernah memberikan kode OTP kepada siapa pun termasuk yang mengaku petugas."
+    },
+    {
+      "istilah": "2FA",
+      "arti": "Two-Factor Authentication — lapisan keamanan ganda selain kata sandi saat masuk akun.",
+      "contohKalimat": "Mengaktifkan 2FA melindungi akun meski kata sandi bocor."
+    },
+    {
+      "istilah": "Malware",
+      "arti": "Perangkat lunak berbahaya (virus, trojan, ransomware, spyware) yang merusak atau mencuri data.",
+      "contohKalimat": "Hindari memasang aplikasi dari file APK tidak resmi karena rawan malware."
+    },
+    {
+      "istilah": "Jejak Digital",
+      "arti": "Rekaman seluruh aktivitas seseorang di internet (komentar, foto, pencarian) yang sulit dihapus.",
+      "contohKalimat": "Jejak digital yang baik membantu reputasi saat melamar beasiswa."
+    },
+    {
+      "istilah": "Cyberbullying",
+      "arti": "Perundungan, penghinaan, atau ancaman terhadap orang lain melalui perangkat digital.",
+      "contohKalimat": "Setiap pelajar wajib menolak dan melaporkan cyberbullying."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu atau orang tuamu menerima pesan berisi file undangan berformat .APK dari nomor tak dikenal?",
+    "Mengapa foto atau komentar kasar yang sudah dihapus kadang masih tetap beredar di internet?",
+    "Bagaimana cara paling cepat memeriksa apakah sebuah berita viral adalah fakta atau hoaks?"
+  ],
+  "pengertian": {
+    "definisi": "Keamanan digital adalah rangkaian langkah teknis dan perilaku bijak untuk melindungi perangkat, akun, serta data pribadi dari akses ilegal, penipuan, maupun perusakan. Etika bermedia digital (netiket) adalah tata krama sopan santun, jujur, dan bertanggung jawab saat berinteraksi di ruang siber.",
+    "contoh": [
+      "Menolak memasang file .APK mencurigakan yang dikirim lewat grup pesan singkat.",
+      "Menggunakan kata sandi berbeda antara akun email sekolah dan akun media sosial, ditambah 2FA.",
+      "Mencantumkan sumber saat mengutip gambar/tulisan orang lain dan tidak menyebarkan foto teman tanpa izin."
+    ],
+    "penerapan": "Melindungi diri dan keluarga di Sidoarjo dari penipuan saldo e-wallet, pembajakan akun WhatsApp, perundungan siber, serta berita bohong.",
+    "kaitanKonsep": "Selaras dengan Bahasa Inggris Bab 5 (Digital Life) dan IPS Bab 3 (Literasi Finansial Digital)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Ancaman Umum Keamanan Siber"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Jenis Ancaman Digital dan Cara Pencegahannya",
+      "kolom": [
+        "Ancaman",
+        "Modus Umum",
+        "Pencegahan"
+      ],
+      "baris": [
+        [
+          "Phishing",
+          "Tautan/situs palsu menyerupai bank atau media sosial",
+          "Periksa URL resmi (HTTPS), jangan klik tautan mencurigakan"
+        ],
+        [
+          "Rekayasa Sosial (Social Engineering)",
+          "Memanipulasi emosi (panik/hadiah) agar korban memberi OTP",
+          "Jangan pernah beri OTP/PIN kepada siapa pun"
+        ],
+        [
+          "Malware / APK Palsu",
+          "File \"undangan.apk\" atau \"resi paket.apk\" pencuri data",
+          "Unduh aplikasi hanya dari toko resmi (Play Store/App Store)"
+        ],
+        [
+          "Brute Force / Sandi Lemah",
+          "Menebak sandi umum seperti \"123456\" atau tanggal lahir",
+          "Pakai sandi ≥ 12 karakter unik + aktifkan 2FA"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Melindungi Data Pribadi & Hak Cipta"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Data pribadi sensitif (NIK, nomor KK, foto KTP, alamat rumah lengkap, PIN, OTP) tidak boleh diunggah ke ruang publik.",
+        "Indonesia memiliki UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) untuk melindungi hak warga.",
+        "Hormati hak cipta (copyright): jangan menyalin karya orang lain tanpa izin/atribusi (plagiarisme).",
+        "Periksa kebenaran berita melalui media kredibel atau kanal cek fakta sebelum meneruskan (Saring sebelum Sharing)."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Waspada Wi-Fi Publik Terbuka",
+      "isi": "Hindari membuka aplikasi perbankan atau mengetik kata sandi penting saat terhubung ke jaringan Wi-Fi publik gratis tanpa sandi karena lalu lintas data lebih rentan disadap."
+    }
+  ],
+  "hafalkan": [
+    "Phishing adalah penipuan menyamar sebagai pihak resmi untuk mencuri kata sandi, PIN, atau data keuangan.",
+    "OTP (One-Time Password) bersifat sangat rahasia dan TIDAK BOLEH diberikan kepada siapa pun.",
+    "2FA (autentikasi dua faktor) menambah lapisan pelindung ganda pada akun digital.",
+    "Unduh aplikasi hanya dari toko resmi; jangan klik file .APK dari pengirim tidak dikenal.",
+    "Jejak digital sulit dihapus sepenuhnya—selalu unggah konten yang santun dan positif.",
+    "Prinsip anti-hoaks: Saring sebelum Sharing (cek sumber, tanggal, penulis, dan bandingkan media resmi)."
+  ],
+  "tahukahKamu": "Banyak pembajakan akun pesan singkat terjadi bukan karena peretas membobol server canggih, melainkan karena korban teperdaya membacakan 6 digit kode OTP melalui telepon!",
+  "rangkuman": [
+    "Keamanan digital melindungi data pribadi dari ancaman phishing, malware, rekayasa sosial, dan pencurian akun.",
+    "Kata sandi kuat yang berbeda-beda, 2FA, pembaruan perangkat lunak, dan menjaga kerahasiaan OTP adalah benteng utama.",
+    "Setiap unggahan meninggalkan jejak digital yang dapat memengaruhi reputasi masa depan.",
+    "Etika digital menuntut penghormatan privasi, hak cipta, penolakan cyberbullying, serta kebiasaan cek fakta."
+  ],
+  "gambar": [
+    {
+      "id": "informatika-bab-7-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "alt": "Ilustrasi dan skema konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Informatika grade 9 topic Keamanan Data, Privasi, dan Etika Bermedia Digital, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Informatika untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 7 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Informatika",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 7 Informatika kita belajar keamanan data, privasi, dan etika bermedia digital. Ingat aturan emas internet: jangan pernah membagikan kode OTP dan jangan sembarangan memasang file APK dari nomor asing! Mari menjadi warga digital yang cerdas, aman, dan santun.",
+  "pilgan": [
+    {
+      "id": "informatika-bab-7-sub-1-pg-01",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Upaya penipuan daring yang menyamar sebagai instansi resmi lewat tautan palsu untuk mencuri kata sandi atau data rekening disebut ....",
+      "pilihan": {
+        "A": "phishing",
+        "B": "coding",
+        "C": "rendering",
+        "D": "backup"
+      },
+      "kunci": "A",
+      "pembahasan": "Phishing memancing korban menyerahkan data rahasia pada situs/pesan tiruan.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-02",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Seseorang menelepon mengaku petugas bank dan meminta kamu menyebutkan 6 digit kode OTP yang baru masuk lewat SMS. Tindakan yang benar adalah ....",
+      "pilihan": {
+        "A": "segera membacakan kode agar cepat selesai",
+        "B": "menolak memberikan kode dan segera memutus telepon",
+        "C": "mengirim tangkapan layar SMS ke grup kelas",
+        "D": "menuliskan kode OTP di bio media sosial"
+      },
+      "kunci": "B",
+      "pembahasan": "Kode OTP hanya untuk diri sendiri; pihak resmi tidak pernah meminta OTP pelanggan.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-03",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Fungsi utama mengaktifkan autentikasi dua faktor (2FA) pada akun email adalah ....",
+      "pilihan": {
+        "A": "membuat koneksi internet 10 kali lebih cepat",
+        "B": "menghapus seluruh pesan lama secara otomatis",
+        "C": "menambah lapisan verifikasi kedua selain kata sandi",
+        "D": "membagikan kata sandi kepada semua teman"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan 2FA, pencuri sandi tetap gagal masuk tanpa kode verifikasi kedua.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-04",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Mengapa kita harus waspada terhadap file \"Undangan_Pernikahan.apk\" yang dikirim nomor tak dikenal?",
+      "pilihan": {
+        "A": "File APK hanya bisa dibuka di televisi",
+        "B": "File APK memperbesar kapasitas baterai",
+        "C": "File APK otomatis mencetak kartu undangan kertas",
+        "D": "File APK dapat berisi malware yang mencuri SMS/OTP dan data ponsel"
+      },
+      "kunci": "D",
+      "pembahasan": "File .apk adalah installer aplikasi Android yang sering disalahgunakan menyebar malware.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-05",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Rekaman seluruh aktivitas seseorang di internet—seperti foto, komentar, dan riwayat unggahan—disebut ....",
+      "pilihan": {
+        "A": "jejak digital",
+        "B": "papan ketik",
+        "C": "perangkat keras",
+        "D": "jaringan kabel"
+      },
+      "kunci": "A",
+      "pembahasan": "Jejak digital (digital footprint) bisa bertahan lama walau unggahan asli telah dihapus.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-06",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Contoh kata sandi yang paling KUAT di antara pilihan berikut adalah ....",
+      "pilihan": {
+        "A": "12345678",
+        "B": "S!d0@rj0_P1nt4r#26",
+        "C": "budi2012",
+        "D": "qwertyuiop"
+      },
+      "kunci": "B",
+      "pembahasan": "Panjang ≥ 12 karakter dengan kombinasi huruf besar, kecil, angka, dan simbol.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-07",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Perangkat lunak berbahaya seperti virus, trojan, spyware, dan ransomware secara umum disebut ....",
+      "pilihan": {
+        "A": "freeware",
+        "B": "hardware",
+        "C": "malware",
+        "D": "firmware"
+      },
+      "kunci": "C",
+      "pembahasan": "Malware (malicious software) dirancang untuk merusak, menyusup, atau mencuri data.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-08",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (sedang).",
+      "soal": "Tindakan memanipulasi emosi korban (rasa takut, panik, atau tergiur hadiah) agar membocorkan informasi rahasia dikenal sebagai ....",
+      "pilihan": {
+        "A": "pemrograman modular",
+        "B": "enkripsi simetris",
+        "C": "pengarsipan data",
+        "D": "rekayasa sosial (social engineering)"
+      },
+      "kunci": "D",
+      "pembahasan": "Social engineering memanfaatkan kelemahan psikologis manusia, bukan sekadar celah mesin.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-09",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Tindakan menyalin tugas makalah orang lain dari internet lalu mengakuinya sebagai karya sendiri tanpa menyebut sumber disebut ....",
+      "pilihan": {
+        "A": "plagiarisme",
+        "B": "kolaborasi resmi",
+        "C": "sitasi ilmiah",
+        "D": "debugging"
+      },
+      "kunci": "A",
+      "pembahasan": "Plagiarisme melanggar etika akademik dan hak cipta penulis asli.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-10",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Jika melihat teman mengalami perundungan siber (cyberbullying) di kolom komentar, sikap etis yang tepat adalah ....",
+      "pilihan": {
+        "A": "ikut mengejek agar terlihat lucu",
+        "B": "mendukung korban, tidak menyebarluaskan, serta melaporkan akun pelaku",
+        "C": "menyimpan tangkapan layar untuk memeras korban",
+        "D": "menyuruh korban membalas dengan kata kasar"
+      },
+      "kunci": "B",
+      "pembahasan": "Dukungan sosial dan fitur lapor membantu menghentikan perundungan siber.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-11",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Manakah yang termasuk data pribadi sensitif yang TIDAK boleh diunggah terbuka ke media sosial?",
+      "pilihan": {
+        "A": "Foto pemandangan matahari terbenam",
+        "B": "Judul lagu favorit",
+        "C": "Foto KTP/Kartu Keluarga dan nomor telepon rumah",
+        "D": "Resep nasi goreng sederhana"
+      },
+      "kunci": "C",
+      "pembahasan": "Data kependudukan dapat disalahgunakan untuk penipuan identitas atau pinjaman ilegal.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-12",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Langkah pertama yang paling aman sebelum meneruskan berita viral berisi imbauan darurat adalah ....",
+      "pilihan": {
+        "A": "langsung kirim ke semua grup agar jadi yang pertama",
+        "B": "menambahkan huruf kapital di seluruh judul",
+        "C": "mengganti nama penulisnya dengan nama sendiri",
+        "D": "memeriksa kebenaran berita pada media kredibel atau situs cek fakta"
+      },
+      "kunci": "D",
+      "pembahasan": "Prinsip \"Saring sebelum Sharing\" memutus rantai penyebaran hoaks.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-13",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (sedang).",
+      "soal": "Mengapa mengakses layanan keuangan lewat Wi-Fi publik gratis tanpa kata sandi berisiko?",
+      "pilihan": {
+        "A": "Data yang dikirim lebih rentan disadap pihak tidak bertanggung jawab",
+        "B": "Layar ponsel otomatis berubah hitam putih",
+        "C": "Baterai ponsel akan bertambah penuh sendiri",
+        "D": "Nomor HP otomatis berubah negara"
+      },
+      "kunci": "A",
+      "pembahasan": "Jaringan publik terbuka rentan terhadap serangan penyadapan (man-in-the-middle).",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-14",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (sedang).",
+      "soal": "Huruf \"S\" pada alamat situs \"https://\" menandakan bahwa koneksi situs tersebut ....",
+      "pilihan": {
+        "A": "sangat lambat",
+        "B": "terenkripsi (secure) lebih aman dibanding http biasa",
+        "C": "selalu berisi permainan gratis",
+        "D": "tidak membutuhkan internet"
+      },
+      "kunci": "B",
+      "pembahasan": "HTTPS mengenkripsi komunikasi antara peramban dan server.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-15",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (sedang).",
+      "soal": "Undang-Undang di Indonesia yang secara khusus mengatur pelindungan data pribadi warga negara adalah ....",
+      "pilihan": {
+        "A": "UU Lalu Lintas Jalan",
+        "B": "UU Sistem Pendidikan Nasional",
+        "C": "UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+        "D": "UU Cagar Budaya"
+      },
+      "kunci": "C",
+      "pembahasan": "UU No. 27 Tahun 2022 menjadi payung hukum pelindungan data pribadi di Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-16",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (sedang).",
+      "soal": "Dampak positif melakukan pembaruan (update) sistem operasi dan aplikasi secara berkala adalah ....",
+      "pilihan": {
+        "A": "menghapus seluruh foto kenangan",
+        "B": "membuat kata sandi terlihat oleh semua orang",
+        "C": "menonaktifkan fitur 2FA",
+        "D": "menutup celah keamanan yang dapat dimanfaatkan malware"
+      },
+      "kunci": "D",
+      "pembahasan": "Pembaruan perangkat lunak rutin membawa tambalan keamanan (security patch).",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-17",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (sedang).",
+      "soal": "Mengapa sebaiknya kita TIDAK memakai satu kata sandi yang sama untuk semua akun?",
+      "pilihan": {
+        "A": "Jika satu situs bocor, semua akun lain ikut terancam dibobol",
+        "B": "Karena komputer tidak mengizinkan huruf yang sama",
+        "C": "Agar lebih mudah ditebak oleh teman sekelas",
+        "D": "Karena memori ponsel akan penuh seketika"
+      },
+      "kunci": "A",
+      "pembahasan": "Penggunaan ulang sandi memicu risiko credential stuffing di berbagai akun.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-18",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (sulit).",
+      "soal": "Ransomware adalah jenis malware berbahaya yang cara kerjanya ....",
+      "pilihan": {
+        "A": "memperbaiki file rusak secara gratis",
+        "B": "mengunci/mengenkripsi data korban lalu meminta tebusan",
+        "C": "menghapus debu pada kipas laptop",
+        "D": "mempercepat unduhan film resmi"
+      },
+      "kunci": "B",
+      "pembahasan": "Ransomware menyandera data pengguna; pencegahannya adalah rutin mencadangkan (backup) data.",
+      "level": "sulit"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-19",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Salah satu cara menjaga jejak digital tetap positif bagi pelajar SMP adalah ....",
+      "pilihan": {
+        "A": "mengunggah keluhan kasar tentang teman setiap hari",
+        "B": "memakai akun palsu untuk menyebar rumor",
+        "C": "membagikan karya belajar, prestasi, atau komentar yang membangun",
+        "D": "memotret wajah orang asing tanpa izin untuk bahan lelucon"
+      },
+      "kunci": "C",
+      "pembahasan": "Konten positif dan sopan membangun reputasi digital yang baik di masa depan.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-7-sub-1-pg-20",
+      "indikator": "Menguasai konsep Keamanan Data, Privasi, dan Etika Bermedia Digital (mudah).",
+      "soal": "Sebelum mengunggah foto bersama teman ke akun media sosial publik, etika yang baik adalah ....",
+      "pilihan": {
+        "A": "mengunggahnya diam-diam saat malam hari",
+        "B": "menandai alamat rumah lengkap setiap teman",
+        "C": "mengedit wajah teman agar terlihat memalukan",
+        "D": "meminta izin terlebih dahulu kepada teman yang ada di foto"
+      },
+      "kunci": "D",
+      "pembahasan": "Menghormati privasi dan persetujuan (consent) orang lain adalah inti netiket.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "informatika-bab-7-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian phishing, malware, dan OTP!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Phishing: penipuan menyamar pihak resmi untuk mencuri data. Malware: perangkat lunak berbahaya perusak/pencuri data. OTP: kode rahasia sekali pakai untuk verifikasi akun.",
+      "pedoman": "Ketiga definisi akurat (10)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 ciri kata sandi (password) yang kuat!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Minimal 12 karakter, campuran huruf besar dan kecil, mengandung angka dan simbol, tidak memakai data pribadi (nama/tanggal lahir), serta unik untuk tiap akun.",
+      "pedoman": "Minimal 4 ciri tepat (10)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian autentikasi dua faktor (2FA) dan manfaatnya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "2FA adalah verifikasi ganda yang membutuhkan kata sandi sekaligus bukti kedua (misal kode aplikasi autentikator/OTP). Manfaatnya mencegah pembobolan meski sandi bocor.",
+      "pedoman": "Pengertian (5), manfaat (5)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 jenis data pribadi sensitif yang wajib dijaga kerahasiaannya di internet!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "NIK/KTP, nomor KK, alamat rumah lengkap, kode OTP/PIN/kata sandi, nomor rekening bank, dan lokasi langsung.",
+      "pedoman": "Setiap butir tepat 2,5 poin."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 langkah cek fakta (Saring sebelum Sharing) sebelum meneruskan berita viral!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Periksa kejelasan dan kredibilitas sumber/penulis, 2) Cek tanggal terbit dan konteks foto/video, 3) Bandingkan dengan berita dari media resmi atau kanal cek fakta.",
+      "pedoman": "Tiga langkah tepat (10)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan apa yang dimaksud jejak digital (digital footprint)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Jejak digital adalah rekaman semua aktivitas yang kita tinggalkan saat memakai internet—seperti komentar, unggahan foto/video, dan pencarian—yang sulit dihapus sepenuhnya.",
+      "pedoman": "Definisi tepat & lengkap (10)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": false,
+      "soal": "Nenekmu menerima pesan WhatsApp berisi file \"Resi_Paket_JNE.apk\" dari nomor asing. Apa saran yang harus kamu berikan kepadanya?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Melarang mengeklik atau memasang file .apk tersebut, menjelaskan bahwa itu modus penipuan pencuri data, lalu menghapus pesan dan memblokir nomor pengirim.",
+      "pedoman": "Saran aman, lengkap, dan santun (10)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan 2 cara mencegah kerugian besar akibat serangan ransomware pada komputer!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Rutin mencadangkan (backup) data penting di media terpisah/cloud, tidak mengunduh software bajakan atau membuka lampiran mencurigakan, serta rutin memperbarui sistem operasi/antivirus.",
+      "pedoman": "Dua cara pencegahan tepat (10)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": false,
+      "soal": "Apa perbedaan mengutip karya secara etis dan melakukan plagiarisme?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Mengutip secara etis menyertakan nama penulis/sumber asli (dan izin jika perlu). Plagiarisme menyalin karya orang lain lalu mengakuinya sebagai buatan sendiri tanpa mencantumkan sumber.",
+      "pedoman": "Perbedaan jelas (10)."
+    },
+    {
+      "id": "informatika-bab-7-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Keamanan Data, Privasi, dan Etika Bermedia Digital.",
+      "tipeTulisKembali": false,
+      "soal": "Buatlah 4 aturan etika bermedia sosial (netiket) yang cocok disepakati untuk grup kelas IX!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: gunakan bahasa sopan dan sapaan baik, fokus pada informasi belajar, dilarang menyebar hoaks/ejekan/foto teman tanpa izin, serta hormati jam istirahat saat mengirim pesan.",
+      "pedoman": "Empat aturan konkret dan relevan (10)."
+    }
+  ]
+}

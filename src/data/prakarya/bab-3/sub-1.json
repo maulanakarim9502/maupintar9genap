@@ -1,0 +1,575 @@
+{
+  "key": "prakarya/bab-3/sub-1",
+  "mapelId": "prakarya",
+  "mapel": "Prakarya (Pengolahan — Opsional)",
+  "babNo": 3,
+  "babJudul": "Pengolahan Pangan Setengah Jadi & Hasil Samping Perikanan",
+  "subBabNo": 1,
+  "subBabJudul": "Olahan Perikanan Bandeng dan Udang yang Higienis",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": false,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Fase D Prakarya Pengolahan (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu merancang, membuat, mengemas, serta menghitung biaya sederhana produk olahan pangan setengah jadi dan hasil samping perikanan secara higienis."
+  ],
+  "atp": [
+    "Mengidentifikasi jenis olahan pangan setengah jadi dan hasil samping dari ikan bandeng serta udang.",
+    "Menjelaskan teknik pengolahan/pengawetan pangan yang higienis dan aman (sanitasi, presto, pengeringan, pembekuan).",
+    "Merancang kemasan informatif serta menghitung Harga Pokok Produksi (HPP) dan harga jual sederhana."
+  ],
+  "petaBab": [
+    {
+      "subBab": "3.1 Olahan Perikanan Bandeng dan Udang yang Higienis",
+      "cp": "Fase D Prakarya Pengolahan (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu merancang, membuat, mengemas, serta menghitung biaya sederhana produk olahan pangan setengah jadi dan hasil samping perikanan secara higienis.",
+      "tujuan": "Mengidentifikasi jenis olahan pangan setengah jadi dan hasil samping dari ikan bandeng serta udang."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pangan Setengah Jadi",
+      "arti": "Bahan pangan mentah yang telah diolah awal sehingga lebih awet dan praktis dimasak kembali.",
+      "contohKalimat": "Fillet ikan beku, kerupuk udang mentah, dan bakso ikan adalah pangan setengah jadi."
+    },
+    {
+      "istilah": "Hasil Samping",
+      "arti": "Bagian bahan pangan selain daging utama yang masih bisa dimanfaatkan bernilai gizi/ekonomi.",
+      "contohKalimat": "Kepala dan kulit udang dapat diolah menjadi kaldu bubuk atau petis."
+    },
+    {
+      "istilah": "Higiene & Sanitasi",
+      "arti": "Upaya menjaga kebersihan penjamah makanan, alat, bahan, dan ruang masak agar pangan aman.",
+      "contohKalimat": "Mencuci tangan dan memisahkan talenan mentah-matang adalah praktik higiene."
+    },
+    {
+      "istilah": "Presto (Tekanan Tinggi)",
+      "arti": "Teknik memasak dengan panci bertekanan uap tinggi untuk melunakkan duri/tulang ikan.",
+      "contohKalimat": "Bandeng presto khas Sidoarjo memiliki duri lunak yang kaya kalsium."
+    },
+    {
+      "istilah": "HPP",
+      "arti": "Harga Pokok Produksi — total biaya pembuatan dibagi jumlah unit produk yang dihasilkan.",
+      "contohKalimat": "Menghitung HPP mencegah penjual mengalami kerugian."
+    },
+    {
+      "istilah": "Kontaminasi Silang",
+      "arti": "Perpindahan kuman dari bahan mentah ke makanan matang melalui tangan atau alat yang sama.",
+      "contohKalimat": "Pakai pisau berbeda untuk ikan mentah dan sayur lalapan."
+    }
+  ],
+  "pemantik": [
+    "Olahan bandeng dan udang khas Sidoarjo apa saja yang paling sering kamu temui di rumah atau toko oleh-oleh?",
+    "Biasanya kulit dan kepala udang dibuang begitu saja—padahal bisa diolah menjadi produk apa yang bernilai jual?",
+    "Mengapa makanan kemasan wajib mencantumkan tanggal kedaluwarsa dan komposisi bahan?"
+  ],
+  "pengertian": {
+    "definisi": "Pengolahan pangan setengah jadi dan hasil samping perikanan adalah proses mengubah hasil laut/tambak (seperti ikan bandeng dan udang) menjadi produk berdaya simpan lebih lama, praktis dimasak, higienis, serta meminimalkan limbah dapur (zero waste) melalui pemanfaatan kepala, kulit, dan tulang ikan.",
+    "contoh": [
+      "Pangan setengah jadi khas Sidoarjo: kerupuk udang mentah, bandeng cabut duri beku, otak-otak bandeng beku, terasi udang, dan petis udang.",
+      "Hasil samping: kaldu udang bubuk dari kepala/kulit udang, tepung tulang bandeng kaya kalsium, dan kerupuk kulit ikan.",
+      "Pengemasan higienis: kemasan vakum (hampa udara) untuk bandeng presto atau standing pouch bersegel untuk kerupuk udang."
+    ],
+    "penerapan": "Sangat relevan dengan potensi unggulan Kabupaten Sidoarjo sebagai kota bandeng dan udang, melatih jiwa kewirausahaan sejak SMP.",
+    "kaitanKonsep": "Terhubung dengan IPS Bab 3 (UMKM & Ekonomi Digital) serta IPA Bab 5 (Laju Reaksi & Pengawetan)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Ciri Ikan Bandeng dan Udang Segar"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Membedakan Bahan Perikanan Segar vs Tidak Segar",
+      "kolom": [
+        "Bagian",
+        "Segar (Layak Olah)",
+        "Tidak Segar (Hindari)"
+      ],
+      "baris": [
+        [
+          "Mata ikan",
+          "Jernih, cembung, mengilap",
+          "Keruh, cekung, kemerahan"
+        ],
+        [
+          "Insang",
+          "Merah cerah, tidak berlendir tebal",
+          "Pucat/cokelat keabuan, bau menyengat"
+        ],
+        [
+          "Daging",
+          "Kenyal (kembali saat ditekan)",
+          "Lembek, membekas saat ditekan"
+        ],
+        [
+          "Aroma",
+          "Segar khas ikan/laut",
+          "Amis busuk / bau amonia tajam"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Teknik Pengawetan & Pengemasan Higienis"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Pengeringan (penjemuran/oven): menurunkan kadar air agar mikroba sulit tumbuh (contoh: kerupuk udang mentah, ikan asin).",
+        "Pembekuan (freezing −18 °C): menghambat pembusukan untuk bandeng cabut duri dan otak-otak beku.",
+        "Pengasapan: memberi aroma khas sekaligus memperpanjang simpan (bandeng asap Sidoarjo).",
+        "Presto + kemasan vakum: melunakkan duri bandeng dan mengeluarkan udara agar tidak cepat basi.",
+        "Syarat label kemasan pangan: nama produk, daftar komposisi, berat bersih (netto), nama/alamat produsen, tanggal kedaluwarsa, saran penyimpanan, dan izin edar/halal (untuk komersial)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Menghitung HPP dan Harga Jual Sederhana"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Total Biaya Produksi = Biaya Bahan Baku + Biaya Kemasan + Biaya Operasional (gas/listrik/tenaga). HPP per kemasan = Total Biaya ÷ Jumlah Kemasan. Contoh: jika total biaya Rp200.000 menghasilkan 20 bungkus kaldu udang, maka HPP = Rp10.000/bungkus. Dengan margin keuntungan 30% (Rp3.000), harga jualnya Rp13.000/bungkus."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Simbol Daerah Sidoarjo",
+      "isi": "Lambang Kabupaten Sidoarjo menampilkan gambar ikan bandeng dan udang yang melambangkan kekayaan tambak pesisir dan identitas ekonomi masyarakat lokal!"
+    }
+  ],
+  "hafalkan": [
+    "Ciri ikan segar: mata jernih cembung, insang merah cerah, daging kenyal, aroma segar khas laut.",
+    "Keunggulan pangan setengah jadi: daya simpan lebih lama, praktis diolah, hemat ruang simpan, dan nilai jual meningkat.",
+    "Contoh hasil samping perikanan: kepala/kulit udang (kaldu bubuk, petis) dan tulang ikan (tepung kalsium).",
+    "Hindari kontaminasi silang dengan memisahkan talenan/pisau bahan mentah dan makanan matang.",
+    "Informasi wajib label kemasan: nama produk, komposisi, berat bersih, produsen, dan tanggal kedaluwarsa.",
+    "Rumus HPP = Total Biaya Produksi ÷ Jumlah Unit Produk."
+  ],
+  "tahukahKamu": "Petis udang khas Sidoarjo memanfaatkan sari rebusan kepala dan kulit udang yang dimasak perlahan bersama gula dan rempah hingga kental—contoh nyata kearifan lokal zero waste sejak dulu!",
+  "rangkuman": [
+    "Pemilihan ikan bandeng dan udang segar adalah kunci mutu dan keamanan produk olahan.",
+    "Pengolahan setengah jadi (beku, kering, asap, presto) memperpanjang masa simpan dan meningkatkan nilai ekonomi.",
+    "Pemanfaatan hasil samping (kepala/kulit udang, tulang ikan) mengurangi limbah sekaligus menciptakan peluang usaha.",
+    "Higiene sanitasi, kemasan aman berlabel lengkap, dan perhitungan HPP yang tepat menjadi dasar usaha kuliner berkelanjutan."
+  ],
+  "gambar": [
+    {
+      "id": "prakarya-bab-3-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "alt": "Ilustrasi dan skema konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Prakarya (Pengolahan — Opsional) grade 9 topic Olahan Perikanan Bandeng dan Udang yang Higienis, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Prakarya: Pengolahan untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 3 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Prakarya (Pengolahan — Opsional)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 3 Prakarya Pengolahan kita mengenal olahan bandeng dan udang khas Sidoarjo yang higienis. Kamu akan belajar memilih ikan segar, mengolah hasil samping seperti kulit udang menjadi kaldu, serta menghitung HPP dan harga jual. Siapa tahu kelak kamu bisa merintis usaha kuliner sehat kebanggaan daerahmu!",
+  "pilgan": [
+    {
+      "id": "prakarya-bab-3-sub-1-pg-01",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Ciri fisik ikan bandeng SEGAR yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "mata jernih cembung, insang merah cerah, dan daging kenyal",
+        "B": "mata keruh cekung dan bau busuk menyengat",
+        "C": "insang cokelat keabuan berlendir tebal",
+        "D": "daging lembek dan mudah hancur saat disentuh"
+      },
+      "kunci": "A",
+      "pembahasan": "Ikan segar memiliki mata bening, insang merah cerah, tekstur elastis, dan aroma khas segar.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-02",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Berikut ini yang merupakan contoh produk pangan SETENGAH JADI berbahan udang atau bandeng adalah ....",
+      "pilihan": {
+        "A": "nasi goreng siap santap di piring",
+        "B": "kerupuk udang mentah kering dan bandeng cabut duri beku",
+        "C": "sambal tomat segar buatan barusan",
+        "D": "es teh manis gelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Kerupuk mentah dan ikan fillet beku masih perlu dimasak singkat sebelum disantap dan lebih awet disimpan.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-03",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Pemanfaatan kepala dan kulit udang menjadi kaldu bubuk atau sari petis termasuk pengolahan ....",
+      "pilihan": {
+        "A": "bahan impor sintetis",
+        "B": "limbah plastik B3",
+        "C": "hasil samping perikanan",
+        "D": "bumbu pewarna tekstil"
+      },
+      "kunci": "C",
+      "pembahasan": "Kepala dan kulit adalah bagian non-utama (hasil samping) yang kaya cita rasa umami.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-04",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Tujuan utama memasak ikan bandeng dengan teknik PRESTO (tekanan uap tinggi) adalah ....",
+      "pilihan": {
+        "A": "mengubah warna daging menjadi hitam pekat",
+        "B": "menghilangkan seluruh protein ikan",
+        "C": "membuat ikan menjadi keras seperti batu",
+        "D": "melunakkan duri-duri halus bandeng agar aman dan mudah dikonsumsi"
+      },
+      "kunci": "D",
+      "pembahasan": "Bandeng terkenal banyak duri halus; tekanan tinggi melunakkan durinya sehingga kaya kalsium dan nyaman dimakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-05",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Apa yang dimaksud dengan kontaminasi silang di dapur pengolahan?",
+      "pilihan": {
+        "A": "Perpindahan kuman dari bahan mentah ke makanan matang melalui alat atau tangan yang sama",
+        "B": "Mencampur gula dan garam dalam satu resep",
+        "C": "Menjemur kerupuk di bawah sinar matahari",
+        "D": "Menimbang bahan dengan timbangan digital"
+      },
+      "kunci": "A",
+      "pembahasan": "Talenan/pisau ikan mentah harus dipisah dari makanan matang agar bakteri tidak berpindah.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-06",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (sedang).",
+      "soal": "Keuntungan mengemas bandeng presto dengan metode VAKUM (hampa udara) adalah ....",
+      "pilihan": {
+        "A": "menambah kadar oksigen agar bakteri cepat tumbuh",
+        "B": "menghambat pertumbuhan mikroba aerob sehingga masa simpan lebih lama",
+        "C": "membuat kemasan mudah robek",
+        "D": "menghilangkan label nama produk"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengeluaran udara memperlambat oksidasi lemak (ketengikan) dan pertumbuhan bakteri/jamur.",
+      "level": "sedang"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-07",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Teknik pengawetan kerupuk udang mentah dengan cara dijemur atau dioven bertujuan untuk ....",
+      "pilihan": {
+        "A": "menambah kadar air hingga 90%",
+        "B": "melarutkan tepung tapioka",
+        "C": "menurunkan kadar air agar mikroorganisme pembusuk sulit berkembang",
+        "D": "mengubah udang menjadi cuka"
+      },
+      "kunci": "C",
+      "pembahasan": "Mikroba membutuhkan air untuk hidup; kadar air rendah membuat produk kering awet.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-08",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Total biaya membuat 25 bungkus kaldu udang adalah Rp250.000. Harga Pokok Produksi (HPP) per bungkus adalah ....",
+      "pilihan": {
+        "A": "Rp5.000",
+        "B": "Rp8.000",
+        "C": "Rp12.500",
+        "D": "Rp10.000"
+      },
+      "kunci": "D",
+      "pembahasan": "HPP = Rp250.000 ÷ 25 = Rp10.000 per bungkus.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-09",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (sedang).",
+      "soal": "Jika HPP satu kotak otak-otak bandeng adalah Rp15.000 dan siswa ingin mengambil keuntungan 20%, harga jualnya adalah ....",
+      "pilihan": {
+        "A": "Rp18.000",
+        "B": "Rp16.000",
+        "C": "Rp17.000",
+        "D": "Rp20.000"
+      },
+      "kunci": "A",
+      "pembahasan": "Keuntungan = 20% × Rp15.000 = Rp3.000. Harga jual = 15.000 + 3.000 = Rp18.000.",
+      "level": "sedang"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-10",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Informasi yang WAJIB tercantum pada label kemasan makanan olahan demi keamanan konsumen adalah ....",
+      "pilihan": {
+        "A": "nomor sepatu pembuat makanan",
+        "B": "nama produk, komposisi, berat bersih, produsen, dan tanggal kedaluwarsa",
+        "C": "daftar nilai rapor pemilik usaha",
+        "D": "riwayat hobi keluarga"
+      },
+      "kunci": "B",
+      "pembahasan": "Kelima informasi tersebut melindungi konsumen (termasuk cek alergen dan masa layak konsumsi).",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-11",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Zat gizi utama yang sangat melimpah pada daging ikan bandeng dan udang untuk pertumbuhan remaja adalah ....",
+      "pilihan": {
+        "A": "serat kayu",
+        "B": "karbon monoksida",
+        "C": "protein hewani dan asam lemak omega-3",
+        "D": "plastik mikro"
+      },
+      "kunci": "C",
+      "pembahasan": "Ikan dan udang merupakan sumber protein tinggi, mineral, dan omega-3 baik untuk otak.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-12",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Bahan pengawet BERBAHAYA yang DILARANG keras ditambahkan pada ikan atau bakso ikan adalah ....",
+      "pilihan": {
+        "A": "garam dapur",
+        "B": "bawang putih",
+        "C": "air jeruk nipis",
+        "D": "formalin dan boraks"
+      },
+      "kunci": "D",
+      "pembahasan": "Formalin dan boraks adalah bahan kimia non-pangan beracun yang dilarang BPOM.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-13",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Salah satu manfaat utama mengolah hasil samping perikanan (prinsip zero waste) bagi lingkungan adalah ....",
+      "pilihan": {
+        "A": "mengurangi limbah organik berbau yang mencemari saluran air",
+        "B": "menambah tumpukan sampah di TPA",
+        "C": "menghabiskan seluruh air sungai",
+        "D": "menurunkan pendapatan pengolah ikan"
+      },
+      "kunci": "A",
+      "pembahasan": "Kulit/kepala udang yang diolah tidak terbuang membusuk ke lingkungan.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-14",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Kebiasaan higiene pribadi yang wajib dilakukan siswa sebelum menyentuh bahan makanan di ruang praktik adalah ....",
+      "pilihan": {
+        "A": "memanjangkan kuku dan memakai cat kuku",
+        "B": "mencuci tangan dengan sabun, memakai celemek, dan mengikat rambut/tutup kepala",
+        "C": "batuk langsung ke arah adonan",
+        "D": "memakai cincin longgar di semua jari"
+      },
+      "kunci": "B",
+      "pembahasan": "Perlindungan tangan, pakaian, dan rambut mencegah kotoran fisik maupun mikroba masuk ke pangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-15",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Produk khas Sidoarjo yang diolah dengan teknik pengasapan alami menggunakan sabut kelapa/batok hingga beraroma harum kecokelatan adalah ....",
+      "pilihan": {
+        "A": "keripik kentang balado",
+        "B": "es dawet ayu",
+        "C": "bandeng asap",
+        "D": "roti tawar kukus"
+      },
+      "kunci": "C",
+      "pembahasan": "Bandeng asap adalah salah satu ikon kuliner unggulan Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-16",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Jenis kemasan yang paling tepat untuk produk kering seperti kerupuk udang goreng agar tetap renyah adalah ....",
+      "pilihan": {
+        "A": "kertas koran bekas yang dilipat terbuka",
+        "B": "daun kering berlubang",
+        "C": "karung goni kasar",
+        "D": "standing pouch plastik food grade dengan segel rapat (zipper/sealer)"
+      },
+      "kunci": "D",
+      "pembahasan": "Kemasan kedap udara food grade menahan uap air masuk agar kerupuk tidak melempem.",
+      "level": "mudah"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-17",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (sedang).",
+      "soal": "Fungsi mencantumkan \"daftar komposisi\" (ingredients) pada kemasan olahan udang sangat penting bagi konsumen untuk ....",
+      "pilihan": {
+        "A": "mengetahui bahan penyusun dan mewaspadai alergi makanan laut (seafood)",
+        "B": "menebak keuntungan penjual",
+        "C": "menghitung jarak pabrik",
+        "D": "menggantikan tanggal kedaluwarsa"
+      },
+      "kunci": "A",
+      "pembahasan": "Udang termasuk alergen umum sehingga informasi komposisi melindungi penderita alergi.",
+      "level": "sedang"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-18",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (sedang).",
+      "soal": "Manakah yang termasuk biaya OPERASIONAL dalam perhitungan modal produksi olahan bandeng?",
+      "pilihan": {
+        "A": "Ikan bandeng segar 2 kg",
+        "B": "Gas elpiji, listrik, dan air untuk memasak",
+        "C": "Bawang merah dan kunyit",
+        "D": "Tepung tapioka"
+      },
+      "kunci": "B",
+      "pembahasan": "Gas, listrik, dan air adalah biaya operasional (overhead); ikan/bumbu adalah bahan baku.",
+      "level": "sedang"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-19",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (sedang).",
+      "soal": "Tulang ikan bandeng yang dikeringkan dan digiling halus menjadi tepung dapat ditambahkan ke adonan kerupuk untuk meningkatkan kandungan mineral ....",
+      "pilihan": {
+        "A": "merkuri",
+        "B": "timbal",
+        "C": "kalsium dan fosfor",
+        "D": "belerang murni"
+      },
+      "kunci": "C",
+      "pembahasan": "Tulang ikan kaya kalsium dan fosfor yang baik untuk kesehatan tulang dan gigi.",
+      "level": "sedang"
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-pg-20",
+      "indikator": "Menguasai konsep Olahan Perikanan Bandeng dan Udang yang Higienis (mudah).",
+      "soal": "Mengapa produk beku (frozen food) seperti otak-otak bandeng sebaiknya disimpan pada suhu freezer (−18 °C)?",
+      "pilihan": {
+        "A": "Agar segera mendidih sendiri",
+        "B": "Agar baunya menyebar ke seluruh rumah",
+        "C": "Agar warna kemasannya pudar",
+        "D": "Agar aktivitas bakteri pembusuk terhenti sementara dan tekstur tetap terjaga"
+      },
+      "kunci": "D",
+      "pembahasan": "Suhu beku menghentikan perkembangbiakan mikroba sehingga produk aman disimpan lebih lama.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "prakarya-bab-3-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 ciri ikan segar yang layak diolah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Mata jernih cembung, insang merah cerah tanpa lendir tebal, daging kenyal saat ditekan, sisik menempel kuat, dan aroma segar khas laut.",
+      "pedoman": "Setiap ciri benar bernilai 2,5 poin."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan pangan setengah jadi dan hasil samping perikanan, lalu beri masing-masing 2 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pangan setengah jadi: olahan awal yang lebih awet (contoh: kerupuk udang mentah, bandeng beku cabut duri). Hasil samping: bagian non-utama yang dimanfaatkan (contoh: kepala/kulit udang untuk kaldu/petis, tulang ikan untuk tepung kalsium).",
+      "pedoman": "Perbedaan (4), 4 contoh (6)."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 teknik pengawetan alami/aman untuk produk perikanan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pengeringan, pembekuan (pendinginan), pengasapan, penggaraman, dan presto berkemasan vakum.",
+      "pedoman": "Minimal 4 teknik tepat (10)."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 5 informasi penting yang wajib ada pada label kemasan produk pangan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Nama produk, komposisi bahan, berat bersih (netto), nama/alamat produsen, dan tanggal kedaluwarsa (baik juga saran penyimpanan & logo halal/PIRT).",
+      "pedoman": "Setiap unsur benar bernilai 2 poin."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus menghitung HPP (Harga Pokok Produksi) dan harga jual!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "HPP = Total Biaya Produksi ÷ Jumlah Unit Produk. Harga Jual = HPP + Margin Keuntungan.",
+      "pedoman": "Masing-masing 5 poin."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan apa itu kontaminasi silang dan 2 cara mencegahnya saat memasak!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Kontaminasi silang adalah perpindahan kuman dari bahan mentah ke makanan matang. Cara mencegah: pisahkan talenan/pisau mentah dan matang, cuci tangan pakai sabun setelah memegang ikan mentah.",
+      "pedoman": "Pengertian (4), 2 cara (6)."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": false,
+      "soal": "Kelompokmu membuat 20 kotak otak-otak bandeng dengan rincian biaya: bahan baku Rp180.000, kemasan Rp40.000, gas/listrik Rp20.000. Hitunglah HPP per kotak!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Total biaya = 180.000 + 40.000 + 20.000 = Rp240.000. HPP = 240.000 ÷ 20 = Rp12.000 per kotak.",
+      "pedoman": "Total biaya (5), HPP = Rp12.000 (5)."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": false,
+      "soal": "Dari soal nomor 7, jika kalian menjual setiap kotak seharga Rp16.000 dan seluruhnya laku terjual, berapa total keuntungan bersih kelompokmu?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Omzet = 20 × 16.000 = Rp320.000. Keuntungan = 320.000 − 240.000 = Rp80.000 (atau Rp4.000 × 20 = Rp80.000).",
+      "pedoman": "Langkah jelas & hasil Rp80.000 tepat (10)."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa penggunaan kertas koran bekas untuk membungkus langsung kerupuk goreng tidak dianjurkan?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena tinta cetak koran mengandung zat kimia berbahaya (seperti logam berat/pelarut) yang dapat luruh terkena minyak panas dan mencemari makanan, serta tidak higienis.",
+      "pedoman": "Alasan keamanan pangan tepat (10)."
+    },
+    {
+      "id": "prakarya-bab-3-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Olahan Perikanan Bandeng dan Udang yang Higienis.",
+      "tipeTulisKembali": false,
+      "soal": "Rancanglah secara singkat alur pembuatan 1 produk olahan hasil samping udang (misal kaldu udang bubuk) sebanyak 4–5 langkah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Cuci bersih kepala/kulit udang segar, 2) Sangrai atau oven hingga kering dan harum (bisa ditambah bawang putih), 3) Haluskan dengan blender/ulekan hingga jadi bubuk, 4) Ayak halus lalu sangrai sebentar agar benar-benar kering, 5) Dinginkan dan kemas dalam toples/pouch kedap udara berlabel.",
+      "pedoman": "Alur logis, higienis, dan lengkap (10)."
+    }
+  ]
+}

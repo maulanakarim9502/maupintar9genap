@@ -1,0 +1,570 @@
+{
+  "key": "ipa/bab-6/sub-1",
+  "mapelId": "ipa",
+  "mapel": "Ilmu Pengetahuan Alam (IPA)",
+  "babNo": 6,
+  "babJudul": "Pewarisan Sifat dan Bioteknologi",
+  "subBabNo": 1,
+  "subBabJudul": "Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemahaman IPA Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami konsep pewarisan sifat (DNA, kromosom, hukum Mendel sederhana) serta penerapan bioteknologi konvensional dan modern."
+  ],
+  "atp": [
+    "Menjelaskan hubungan antara sel, nukleus, kromosom, DNA, dan gen.",
+    "Menentukan rasio genotipe dan fenotipe pada persilangan monohibrid dominan penuh dan intermediet.",
+    "Mengidentifikasi mikroorganisme yang berperan dalam produk bioteknologi pangan konvensional."
+  ],
+  "petaBab": [
+    {
+      "subBab": "6.1 Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan",
+      "cp": "Elemen Pemahaman IPA Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami konsep pewarisan sifat (DNA, kromosom, hukum Mendel sederhana) serta penerapan bioteknologi konvensional dan modern.",
+      "tujuan": "Menjelaskan hubungan antara sel, nukleus, kromosom, DNA, dan gen."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "DNA",
+      "arti": "Deoxyribonucleic Acid — molekul berbentuk untai ganda (double helix) pembawa informasi genetik.",
+      "contohKalimat": "DNA tersimpan di dalam inti sel makhluk hidup."
+    },
+    {
+      "istilah": "Gen",
+      "arti": "Segmen pendek DNA yang mengode satu sifat tertentu seperti warna bunga atau jenis rambut.",
+      "contohKalimat": "Anak mewarisi gen dari ayah dan ibunya."
+    },
+    {
+      "istilah": "Genotipe",
+      "arti": "Susunan gen penyusun sifat yang ditulis dengan simbol huruf (misal MM, Mm, mm).",
+      "contohKalimat": "Genotipe Mm disebut heterozigot."
+    },
+    {
+      "istilah": "Fenotipe",
+      "arti": "Sifat yang tampak dan dapat diamati dari luar (misal bunga merah, rambut keriting).",
+      "contohKalimat": "Fenotipe dipengaruhi genotipe dan lingkungan."
+    },
+    {
+      "istilah": "Bioteknologi",
+      "arti": "Pemanfaatan makhluk hidup atau mikroorganisme untuk menghasilkan produk/jasa bermanfaat bagi manusia.",
+      "contohKalimat": "Pembuatan tempe dan tapai termasuk bioteknologi konvensional."
+    },
+    {
+      "istilah": "Fermentasi",
+      "arti": "Proses penguraian bahan organik oleh mikroorganisme (jamur/bakteri) tanpa oksigen atau oksigen terbatas.",
+      "contohKalimat": "Ragi melakukan fermentasi singkong menjadi tapai."
+    }
+  ],
+  "pemantik": [
+    "Mengapa wajah, warna kulit, atau bentuk rambutmu bisa mirip ayah, ibu, atau perpaduan keduanya?",
+    "Jika bunga mawar merah (MM) disilangkan dengan putih (mm), warna apa yang muncul pada keturunan pertama?",
+    "Mikroorganisme apa yang mengubah kedelai rebus menjadi tempe padat yang gurih?"
+  ],
+  "pengertian": {
+    "definisi": "Pewarisan sifat (hereditas) adalah penurunan sifat genetik dari induk (parental) kepada keturunannya (filial) melalui gen pada DNA di dalam kromosom. Bioteknologi adalah penerapan prinsip biologi yang memanfaatkan mikroorganisme atau rekayasa genetika untuk menghasilkan produk bernilai tambah.",
+    "contoh": [
+      "Pewarisan sifat: bentuk cuping telinga (melekat/bebas), lesung pipi, golongan darah, dan warna bunga.",
+      "Bioteknologi konvensional di sekitar Sidoarjo: tempe kedelai, tapai singkong, kecap manis, terasi/petis fermentasi udang, dan yoghurt.",
+      "Bioteknologi modern: produksi hormon insulin manusia melalui bakteri hasil rekayasa genetika, kultur jaringan tanaman."
+    ],
+    "penerapan": "Pemahaman genetika membantu pemuliaan bibit unggul pertanian dan perikanan, sedangkan bioteknologi pangan meningkatkan gizi, cita rasa, dan daya simpan makanan lokal.",
+    "kaitanKonsep": "Menghubungkan konsep sel (kelas VIII) dan reaksi kimia (Bab 5) ke dalam aplikasi nyata genetika dan pangan."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Materi Genetik: Kromosom, DNA, dan Gen"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Di dalam inti sel (nukleus) terdapat benang-benang kromosom yang tersusun atas molekul DNA (berbentuk tangga berpilin / double helix) dan protein histon. Manusia memiliki 46 kromosom (23 pasang) pada sel tubuh (diploid/2n) dan 23 kromosom pada sel kelamin/gamet (haploid/n). Dua jenis kromosom kelamin adalah XX (perempuan) dan XY (laki-laki)."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Persilangan Monohibrid Mendel"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Persilangan monohibrid adalah persilangan dengan satu sifat beda. Jika dominan penuh (MM = merah × mm = putih): keturunan F₁ seluruhnya Mm (merah). Jika F₁ disilangkan sesamanya (Mm × Mm), diperoleh F₂ dengan perbandingan genotipe MM : Mm : mm = 1 : 2 : 1 dan perbandingan fenotipe Merah : Putih = 3 : 1. Pada sifat intermediet (dominansi tak penuh), Mm berwarna merah muda sehingga rasio fenotipe F₂ = 1 : 2 : 1."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Produk Bioteknologi Pangan Konvensional & Mikroorganismenya",
+      "kolom": [
+        "Produk Pangan",
+        "Bahan Baku",
+        "Mikroorganisme Utama"
+      ],
+      "baris": [
+        [
+          "Tempe",
+          "Kedelai",
+          "Rhizopus oryzae (jamur)"
+        ],
+        [
+          "Tapai / Roti",
+          "Singkong / Tepung terigu",
+          "Saccharomyces cerevisiae (ragi)"
+        ],
+        [
+          "Kecap",
+          "Kedelai hitam",
+          "Aspergillus wentii (jamur)"
+        ],
+        [
+          "Yoghurt",
+          "Susu",
+          "Lactobacillus bulgaricus & Streptococcus thermophilus"
+        ],
+        [
+          "Nata de coco",
+          "Air kelapa",
+          "Acetobacter xylinum (bakteri)"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Gregor Mendel — Bapak Genetika",
+      "isi": "Gregor Johann Mendel menemukan hukum pewarisan sifat pada abad ke-19 lewat percobaan teliti menggunakan ribuan tanaman kacang ercis (Pisum sativum) karena mudah disilangkan, cepat berbuah, dan memiliki sifat beda yang kontras."
+    }
+  ],
+  "hafalkan": [
+    "Urutan dari besar ke kecil: Sel → Nukleus → Kromosom → DNA → Gen.",
+    "Sel tubuh manusia memiliki 46 kromosom (23 pasang); sel gamet memiliki 23 kromosom.",
+    "Kromosom kelamin perempuan adalah XX dan laki-laki adalah XY.",
+    "Monohibrid dominan penuh F₂ (Mm × Mm): rasio genotipe 1 : 2 : 1, rasio fenotipe 3 : 1.",
+    "Monohibrid intermediet F₂ (Mm × Mm): rasio fenotipe 1 : 2 : 1 (merah : merah muda : putih).",
+    "Mikroba pangan: tempe (Rhizopus oryzae), tapai (Saccharomyces cerevisiae), kecap (Aspergillus wentii), yoghurt (Lactobacillus bulgaricus), nata de coco (Acetobacter xylinum)."
+  ],
+  "tahukahKamu": "Tempe adalah warisan bioteknologi pangan tradisional asli Indonesia yang kaya protein nabati mudah cerna dan vitamin B12 hasil kerja jamur Rhizopus!",
+  "rangkuman": [
+    "Sifat makhluk hidup diwariskan melalui gen yang merupakan potongan molekul DNA di dalam kromosom.",
+    "Genotipe adalah susunan gen (simbol huruf), sedangkan fenotipe adalah sifat tampak yang dapat diamati.",
+    "Persilangan monohibrid F₂ menghasilkan rasio genotipe 1:2:1; rasio fenotipe 3:1 (dominan penuh) atau 1:2:1 (intermediet).",
+    "Bioteknologi konvensional memanfaatkan fermentasi mikroorganisme untuk menghasilkan tempe, tapai, kecap, yoghurt, dan nata de coco."
+  ],
+  "gambar": [
+    {
+      "id": "ipa-bab-6-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "alt": "Ilustrasi dan skema konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Ilmu Pengetahuan Alam (IPA) grade 9 topic Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 6 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Ilmu Pengetahuan Alam (IPA)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 6 IPA ini kita menjelajahi pewarisan sifat dan bioteknologi pangan. Kamu akan mengenal rahasia DNA, cara menghitung rasio persilangan Mendel, serta mikroba baik pembuat tempe dan yoghurt. Ayo hafalkan pasangan produk pangan dan nama mikroorganismenya karena sering keluar saat asesmen akhir!",
+  "pilgan": [
+    {
+      "id": "ipa-bab-6-sub-1-pg-01",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Urutan struktur pembawa sifat dari yang paling besar hingga paling kecil adalah ....",
+      "pilihan": {
+        "A": "sel → nukleus → kromosom → DNA → gen",
+        "B": "gen → DNA → kromosom → sel → nukleus",
+        "C": "kromosom → sel → gen → nukleus → DNA",
+        "D": "DNA → gen → nukleus → sel → kromosom"
+      },
+      "kunci": "A",
+      "pembahasan": "Gen adalah segmen DNA, DNA menyusun kromosom di dalam nukleus sel.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-02",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Jumlah kromosom pada sel tubuh (somatis) manusia normal adalah ....",
+      "pilihan": {
+        "A": "23 buah",
+        "B": "46 buah (23 pasang)",
+        "C": "48 buah",
+        "D": "92 buah"
+      },
+      "kunci": "B",
+      "pembahasan": "Sel somatis manusia bersifat diploid (2n) berjumlah 46 kromosom atau 23 pasang.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-03",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Susunan sifat tampak yang dapat diamati langsung dari luar, seperti bunga ungu atau batang tinggi, disebut ....",
+      "pilihan": {
+        "A": "genotipe",
+        "B": "alel",
+        "C": "fenotipe",
+        "D": "gamet"
+      },
+      "kunci": "C",
+      "pembahasan": "Fenotipe adalah ekspresi sifat yang tampak secara fisik.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-04",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Genotipe berikut yang tergolong heterozigot adalah ....",
+      "pilihan": {
+        "A": "MM",
+        "B": "mm",
+        "C": "TT",
+        "D": "Mm"
+      },
+      "kunci": "D",
+      "pembahasan": "Heterozigot tersusun atas dua alel berbeda (satu huruf kapital dan satu huruf kecil).",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-05",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Bunga merah dominan penuh (MM) disilangkan dengan bunga putih (mm). Fenotipe seluruh keturunan pertama (F₁) adalah ....",
+      "pilihan": {
+        "A": "merah (Mm)",
+        "B": "putih (mm)",
+        "C": "merah muda (Mm)",
+        "D": "kuning (MM)"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada dominansi penuh, alel M menutupi m sehingga Mm berfenotipe merah.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-06",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Jika F₁ (Mm) dari persilangan dominan penuh disilangkan sesamanya (Mm × Mm), rasio fenotipe F₂ (Merah : Putih) adalah ....",
+      "pilihan": {
+        "A": "1 : 1",
+        "B": "3 : 1",
+        "C": "1 : 2 : 1",
+        "D": "2 : 1"
+      },
+      "kunci": "B",
+      "pembahasan": "F₂ terdiri atas 1 MM (merah), 2 Mm (merah), dan 1 mm (putih) → 3 merah : 1 putih.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-07",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (sedang).",
+      "soal": "Dari 120 tanaman F₂ hasil persilangan monohibrid dominan penuh (Tt × Tt, T = tinggi), perkiraan jumlah tanaman berbatang pendek (tt) adalah ....",
+      "pilihan": {
+        "A": "90 tanaman",
+        "B": "60 tanaman",
+        "C": "30 tanaman",
+        "D": "15 tanaman"
+      },
+      "kunci": "C",
+      "pembahasan": "Proporsi tt adalah 1/4 → (1/4) × 120 = 30 tanaman.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-08",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Pada persilangan intermediet bunga pukul empat (MM merah × mm putih), warna bunga keturunan F₁ (Mm) adalah ....",
+      "pilihan": {
+        "A": "merah tua",
+        "B": "putih bersih",
+        "C": "ungu gelap",
+        "D": "merah muda"
+      },
+      "kunci": "D",
+      "pembahasan": "Sifat intermediet memunculkan fenotipe campuran di antara kedua induknya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-09",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Jamur yang berperan mengubah kedelai rebus menjadi tempe adalah ....",
+      "pilihan": {
+        "A": "Rhizopus oryzae",
+        "B": "Acetobacter xylinum",
+        "C": "Lactobacillus bulgaricus",
+        "D": "Escherichia coli"
+      },
+      "kunci": "A",
+      "pembahasan": "Rhizopus oryzae membentuk benang hifa putih yang mengikat biji kedelai menjadi tempe.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-10",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Mikroorganisme Saccharomyces cerevisiae (ragi) dimanfaatkan pada proses pembuatan ....",
+      "pilihan": {
+        "A": "nata de coco dan keju",
+        "B": "tapai singkong dan adonan roti",
+        "C": "kecap dan cuka",
+        "D": "yoghurt dan mentega"
+      },
+      "kunci": "B",
+      "pembahasan": "Saccharomyces cerevisiae memfermentasi gula menjadi alkohol dan gas CO₂ (mengembangkan roti).",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-11",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (sedang).",
+      "soal": "Produk nata de coco dari air kelapa dibuat dengan bantuan bakteri ....",
+      "pilihan": {
+        "A": "Aspergillus wentii",
+        "B": "Rhizopus oligosporus",
+        "C": "Acetobacter xylinum",
+        "D": "Streptococcus lactis"
+      },
+      "kunci": "C",
+      "pembahasan": "Acetobacter xylinum membentuk lapisan selulosa kenyal dari fermentasi air kelapa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-12",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Jamur Aspergillus wentii banyak dimanfaatkan dalam industri pangan tradisional pembuatan ....",
+      "pilihan": {
+        "A": "yoghurt",
+        "B": "roti tawar",
+        "C": "tapai ketan",
+        "D": "kecap"
+      },
+      "kunci": "D",
+      "pembahasan": "Aspergillus wentii membantu fermentasi kedelai hitam menjadi kecap.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-13",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (sedang).",
+      "soal": "Perbedaan utama bioteknologi konvensional dan bioteknologi modern terletak pada ....",
+      "pilihan": {
+        "A": "penggunaan fermentasi sederhana dibanding rekayasa genetika/DNA tingkat molekuler",
+        "B": "bioteknologi konvensional tidak memakai makhluk hidup sama sekali",
+        "C": "bioteknologi modern hanya membuat tempe dan tapai",
+        "D": "bioteknologi konvensional selalu lebih mahal"
+      },
+      "kunci": "A",
+      "pembahasan": "Bioteknologi modern melibatkan manipulasi langsung DNA, kultur jaringan, atau kloning.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-14",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Bentuk struktur molekul DNA yang ditemukan Watson dan Crick adalah ....",
+      "pilihan": {
+        "A": "bola padat tunggal",
+        "B": "tangga berpilin / untai ganda (double helix)",
+        "C": "lingkaran datar kosong",
+        "D": "kubus berongga"
+      },
+      "kunci": "B",
+      "pembahasan": "DNA memiliki struktur untai ganda berpilin (double helix).",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-15",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Susunan kromosom kelamin (gonosom) pada seorang anak laki-laki normal adalah ....",
+      "pilihan": {
+        "A": "XX",
+        "B": "XO",
+        "C": "XY",
+        "D": "YY"
+      },
+      "kunci": "C",
+      "pembahasan": "Perempuan memiliki kromosom kelamin XX, sedangkan laki-laki XY.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-16",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (sedang).",
+      "soal": "Mengapa adonan roti dapat mengembang saat difermentasi dengan ragi sebelum dipanggang?",
+      "pilihan": {
+        "A": "Karena tepung menyerap minyak goreng",
+        "B": "Karena ragi menghasilkan gas oksigen murni",
+        "C": "Karena garam berubah menjadi es",
+        "D": "Karena ragi menghasilkan gas karbon dioksida (CO₂) yang terperangkap dalam adonan"
+      },
+      "kunci": "D",
+      "pembahasan": "Fermentasi alkohol menghasilkan CO₂ yang membentuk pori-pori pengembang roti.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-17",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (mudah).",
+      "soal": "Tanaman yang digunakan Gregor Mendel dalam percobaan hukum pewarisan sifat adalah ....",
+      "pilihan": {
+        "A": "kacang ercis (Pisum sativum)",
+        "B": "pohon jati (Tectona grandis)",
+        "C": "padi liar",
+        "D": "kelapa sawit"
+      },
+      "kunci": "A",
+      "pembahasan": "Kacang ercis dipilih karena daur hidup singkat, mudah disilangkan, dan punya 7 pasang sifat kontras.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-18",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (sedang).",
+      "soal": "Contoh penerapan bioteknologi modern di bidang kedokteran adalah ....",
+      "pilihan": {
+        "A": "pembuatan tapai singkong di dapur rumah",
+        "B": "produksi hormon insulin manusia menggunakan bakteri rekombinan",
+        "C": "penjemuran ikan asin di tepi pantai",
+        "D": "penggorengan kerupuk udang tradisional"
+      },
+      "kunci": "B",
+      "pembahasan": "Insulin rekombinan diproduksi lewat penyisipan gen insulin manusia ke plasmid bakteri.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-19",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (sedang).",
+      "soal": "Persilangan antara kelinci hitam heterozigot (Hh) dan kelinci putih (hh) menghasilkan keturunan dengan perbandingan fenotipe ....",
+      "pilihan": {
+        "A": "3 hitam : 1 putih",
+        "B": "semua hitam",
+        "C": "1 hitam : 1 putih",
+        "D": "semua putih"
+      },
+      "kunci": "C",
+      "pembahasan": "Gamet Hh = {H, h}, gamet hh = {h}. Hasil: 1 Hh (hitam) : 1 hh (putih).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-6-sub-1-pg-20",
+      "indikator": "Menguasai konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan (sedang).",
+      "soal": "Salah satu manfaat utama fermentasi kedelai menjadi tempe bagi kesehatan adalah ....",
+      "pilihan": {
+        "A": "menghilangkan seluruh kandungan protein",
+        "B": "meningkatkan kadar kolesterol hewani",
+        "C": "membuat makanan tidak dapat dicerna usus",
+        "D": "menguraikan protein kompleks menjadi lebih mudah dicerna tubuh"
+      },
+      "kunci": "D",
+      "pembahasan": "Enzim jamur Rhizopus memecah protein dan lemak kompleks sehingga lebih mudah diserap tubuh.",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipa-bab-6-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali urutan struktur materi genetik dari sel hingga gen!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Sel → Nukleus (inti sel) → Kromosom → DNA → Gen.",
+      "pedoman": "Urutan tepat dan lengkap (10)."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan antara genotipe dan fenotipe beserta masing-masing 1 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Genotipe adalah susunan gen dalam simbol huruf (contoh: Mm, TT). Fenotipe adalah sifat tampak yang dapat diamati (contoh: bunga merah, batang tinggi).",
+      "pedoman": "Definisi & contoh keduanya tepat (10)."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali jumlah kromosom sel tubuh dan sel gamet manusia, serta simbol kromosom kelamin perempuan dan laki-laki!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Sel tubuh: 46 (23 pasang); sel gamet: 23. Perempuan: XX; laki-laki: XY.",
+      "pedoman": "Setiap butir tepat bernilai 2,5 poin."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbandingan genotipe dan fenotipe F₂ pada persilangan monohibrid dominan penuh (Mm × Mm)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Rasio genotipe MM : Mm : mm = 1 : 2 : 1. Rasio fenotipe Merah : Putih = 3 : 1.",
+      "pedoman": "Masing-masing 5 poin."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 produk bioteknologi pangan konvensional lengkap dengan nama mikroorganismenya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Tempe (Rhizopus oryzae), tapai/roti (Saccharomyces cerevisiae), kecap (Aspergillus wentii), yoghurt (Lactobacillus bulgaricus), atau nata de coco (Acetobacter xylinum).",
+      "pedoman": "Setiap pasangan tepat bernilai 2,5 poin."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan pokok antara bioteknologi konvensional dan bioteknologi modern!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bioteknologi konvensional menggunakan teknik fermentasi sederhana dan peralatan tradisional. Bioteknologi modern memanfaatkan rekayasa genetika (manipulasi DNA), alat canggih, dan kondisi steril.",
+      "pedoman": "Kedua konsep jelas (10)."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": false,
+      "soal": "Buatlah diagram persilangan (tabel Punnett) antara tanaman biji bulat heterozigot (Bb) dan biji keriput (bb)! Tentukan persentase biji bulat!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Gamet Bb: B, b; gamet bb: b. Hasil: Bb (bulat) dan bb (keriput) = 1 : 1. Persentase biji bulat = 50%.",
+      "pedoman": "Bagan tepat (5), persentase 50% benar (5)."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": false,
+      "soal": "Dari persilangan bunga mawar merah (MM) × putih (mm) yang bersifat intermediet, diperoleh F₂ sebanyak 80 tanaman. Berapa jumlah tanaman berbunga merah muda (Mm)?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Rasio F₂ intermediet = 1 MM : 2 Mm : 1 mm. Proporsi merah muda = 2/4 = 1/2. Jumlah = 1/2 × 80 = 40 tanaman.",
+      "pedoman": "Rasio benar (5), hitungan 40 tanaman tepat (5)."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa dalam pembuatan tapai singkong, singkong harus didinginkan dulu sebelum ditaburi ragi?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena suhu yang masih terlalu panas dapat mematikan sel ragi (Saccharomyces cerevisiae) sehingga proses fermentasi gagal.",
+      "pedoman": "Alasan biologis tepat (10)."
+    },
+    {
+      "id": "ipa-bab-6-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Kromosom, DNA, Persilangan Mendel, dan Bioteknologi Pangan.",
+      "tipeTulisKembali": false,
+      "soal": "Menurutmu, mengapa penggunaan tanaman transgenik (bioteknologi modern) tetap perlu diawasi secara ketat?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Untuk memastikan keamanan pangan bagi konsumen (mencegah alergi), menjaga kelestarian keanekaragaman hayati lokal, serta mencegah ketergantungan benih pada satu pihak.",
+      "pedoman": "Minimal 2 alasan ilmiah/etis (10)."
+    }
+  ]
+}

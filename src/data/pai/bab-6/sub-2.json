@@ -1,0 +1,583 @@
+{
+  "key": "pai/bab-6/sub-2",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 6,
+  "babJudul": "Menjadi Khalifatullah fil Ard Penebar Kasih Sayang",
+  "subBabNo": 2,
+  "subBabJudul": "Hukum Bacaan Mad dalam Ayat Pelestarian Alam",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Al-Qur'an dan Hadis Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu membaca Al-Qur'an sesuai kaidah ilmu tajwid dengan tartil."
+  ],
+  "atp": [
+    "Membedakan mad tabi’i (asli) dan macam-macam mad far’i (cabang).",
+    "Menentukan panjang harakat pada mad wajib muttasil, mad jaiz munfasil, mad arid lissukun, dan mad iwad.",
+    "Menerapkan bacaan mad secara tepat ketika membaca ayat tentang pelestarian alam."
+  ],
+  "petaBab": [
+    {
+      "subBab": "6.2 Hukum Bacaan Mad dalam Ayat Pelestarian Alam",
+      "cp": "Elemen Al-Qur'an dan Hadis Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu membaca Al-Qur'an sesuai kaidah ilmu tajwid dengan tartil.",
+      "tujuan": "Membedakan mad tabi’i (asli) dan macam-macam mad far’i (cabang)."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Mad",
+      "arti": "Memanjangkan suara ketika membaca huruf hijaiyah karena bertemu salah satu huruf mad.",
+      "contohKalimat": "Membaca panjang dua harakat termasuk kaidah mad dasar."
+    },
+    {
+      "istilah": "Huruf Mad",
+      "arti": "Tiga huruf pemanjang bacaan: alif (ا), wawu (و), dan ya’ (ي) sesuai syarat harakatnya.",
+      "contohKalimat": "Alif mati setelah fathah adalah syarat huruf mad."
+    },
+    {
+      "istilah": "Harakat",
+      "arti": "Satuan ketukan panjang bacaan huruf dalam ilmu tajwid.",
+      "contohKalimat": "Mad tabi’i dibaca panjang tepat dua harakat."
+    },
+    {
+      "istilah": "Mad Tabi’i",
+      "arti": "Mad asli yang tidak bertemu hamzah atau sukun, panjangnya 2 harakat.",
+      "contohKalimat": "Kata qala dan qila memuat bacaan mad tabi’i."
+    },
+    {
+      "istilah": "Mad Far’i",
+      "arti": "Mad cabang yang panjangnya lebih dari mad asli karena bertemu hamzah, sukun, atau tasydid.",
+      "contohKalimat": "Mad wajib muttasil adalah salah satu jenis mad far’i."
+    },
+    {
+      "istilah": "Tartil",
+      "arti": "Membaca Al-Qur’an secara perlahan, tenang, dan tepat sesuai tajwid serta makhraj.",
+      "contohKalimat": "Siswa berlatih membaca QS. ar-Rum ayat 41 dengan tartil di musala."
+    }
+  ],
+  "pemantik": [
+    "Mengapa panjang-pendek bacaan dalam Al-Qur’an harus diperhatikan dengan teliti saat tadarus?",
+    "Apa yang terjadi jika seorang pembaca memendekkan bacaan yang seharusnya panjang?",
+    "Jenis mad apa yang paling sering kamu temui di akhir ayat Al-Qur’an?"
+  ],
+  "pengertian": {
+    "definisi": "Mad secara bahasa berarti panjang atau bertambah. Dalam ilmu tajwid, mad adalah memanjangkan suara pada salah satu dari tiga huruf mad (alif setelah fathah, wawu sukun setelah dammah, ya’ sukun setelah kasrah) dengan ukuran harakat tertentu.",
+    "contoh": [
+      "Di rumah: membaca Al-Qur’an bersama orang tua selepas Magrib dengan menjaga panjang mad tabi’i 2 harakat.",
+      "Di sekolah: kegiatan tadarus pagi sebelum pelajaran di SMP di Porong dengan bimbingan guru PAI.",
+      "Di musala/TPQ Sidoarjo: mempraktikkan mad arid lissukun pada setiap waqaf akhir ayat ketika menjadi imam salat."
+    ],
+    "penerapan": "Menguasai hukum bacaan mad menjaga keaslian makna ayat Al-Qur’an, memperindah lantunan tilawah, dan menumbuhkan kekhusyukan dalam salat.",
+    "kaitanKonsep": "Hukum mad merupakan bagian inti ilmu tajwid yang langsung dipraktikkan saat membaca ayat pelestarian alam (QS. al-Baqarah/2: 30, QS. ar-Rum/30: 41, dan QS. al-Qasas/28: 77)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Tiga Huruf Mad dan Mad Tabi’i (Mad Asli)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Ayo kita pelajari kunci utama hukum mad. Mad terbagi dua kelompok besar, yaitu mad tabi’i (mad asli) dan mad far’i (mad cabang). Mad tabi’i terjadi apabila huruf berharakat fathah bertemu alif (ا), dammah bertemu wawu sukun (وْ), atau kasrah bertemu ya’ sukun (يْ), serta tidak diikuti hamzah atau sukun. Panjang bacaannya tepat 2 harakat (1 alif)."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan Jenis Mad yang Sering Muncul di Kelas IX",
+      "kolom": [
+        "Nama Hukum Mad",
+        "Sebab Terjadinya",
+        "Panjang Bacaan",
+        "Keterangan"
+      ],
+      "baris": [
+        [
+          "Mad Tabi’i (Asli)",
+          "Huruf mad tanpa hamzah/sukun sesudahnya",
+          "2 harakat",
+          "Menjadi dasar semua mad cabang"
+        ],
+        [
+          "Mad Wajib Muttasil",
+          "Mad tabi’i bertemu hamzah dalam satu kata",
+          "4–5 harakat",
+          "Muttasil = bersambung"
+        ],
+        [
+          "Mad Jaiz Munfasil",
+          "Mad tabi’i bertemu hamzah di kata berbeda",
+          "2, 4, atau 5 harakat",
+          "Munfasil = terpisah"
+        ],
+        [
+          "Mad Arid Lissukun",
+          "Mad tabi’i sebelum huruf terakhir yang diwaqafkan",
+          "2, 4, atau 6 harakat",
+          "Sering muncul di akhir ayat"
+        ],
+        [
+          "Mad Iwad",
+          "Berhenti (waqaf) pada huruf berharakat fathatain",
+          "2 harakat",
+          "Kecuali ta’ marbutah (ة)"
+        ],
+        [
+          "Mad Badal",
+          "Hamzah bertemu huruf mad (pengganti hamzah)",
+          "2 harakat",
+          "Contoh: aamanuu, uutuu"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengapa Salah Panjang Bisa Mengubah Makna?"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Dalam bahasa Arab, perbedaan panjang-pendek vokal dapat mengubah arti sebuah kata secara drastis. Oleh karena itu, belajar hukum mad melatih ketelitian, kesabaran, dan rasa hormat kita terhadap kitab suci Al-Qur’an."
+    },
+    {
+      "tipe": "kotakFakta",
+      "isi": "Tips praktis saat membaca akhir ayat: pilih satu ukuran panjang mad arid lissukun yang konsisten (misalnya selalu 4 harakat) dari awal sampai akhir bacaan agar tilawah terdengar rapi dan merdu.",
+      "judul": "Tips Tartil Siswa SMP"
+    }
+  ],
+  "hafalkan": [
+    "Mad berarti memanjangkan suara bacaan karena bertemu huruf mad: alif (setelah fathah), wawu sukun (setelah dammah), dan ya’ sukun (setelah kasrah).",
+    "Mad terbagi dua kelompok besar: mad tabi’i (asli) dan mad far’i (cabang).",
+    "Mad tabi’i dibaca panjang tepat 2 harakat (1 alif).",
+    "Mad wajib muttasil: mad tabi’i bertemu hamzah dalam satu kata, panjang 4–5 harakat.",
+    "Mad jaiz munfasil: mad tabi’i bertemu hamzah di lain kata, panjang 2, 4, atau 5 harakat.",
+    "Mad arid lissukun: mad tabi’i bertemu huruf hidup yang dimatikan karena waqaf, panjang 2, 4, atau 6 harakat.",
+    "Mad iwad: waqaf pada fathatain (selain ta’ marbutah), dibaca panjang 2 harakat.",
+    "Mad badal: hamzah bertemu huruf mad (misal aamanuu), dibaca 2 harakat."
+  ],
+  "tahukahKamu": "Imam Al-Jazari dalam syair tajwidnya menegaskan bahwa membaca Al-Qur’an sesuai tajwid menjaga lisan dari kekeliruan makna sekaligus menghadirkan ketenangan hati.",
+  "rangkuman": [
+    "Tiga huruf mad adalah alif, wawu sukun, dan ya’ sukun sesuai harakat pasangannya.",
+    "Mad tabi’i dibaca 2 harakat, sedangkan mad far’i bercabang karena hamzah atau sukun.",
+    "Konsistensi panjang harakat membuat bacaan tartil dan mudah diikuti jemaah."
+  ],
+  "gambar": [
+    {
+      "id": "pai-bab-6-sub-2-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema perbandingan mad tabi’i dan lima jenis mad far’i beserta panjang harakatnya.",
+      "alt": "Skema perbandingan mad tabi’i dan lima jenis mad far’i beserta panjang harakatnya.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Agama Islam dan Budi Pekerti grade 9 topic Hukum Bacaan Mad dalam Ayat Pelestarian Alam, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 6 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Agama Islam dan Budi Pekerti",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Sekarang kita lanjut ke Sub Bab 2 tentang hukum bacaan mad dalam ilmu tajwid! Dengan menghafal tiga huruf mad dan perbedaan panjang harakatnya, bacaan Al-Qur’anmu akan semakin tartil dan indah.",
+  "pilgan": [
+    {
+      "id": "pai-bab-6-sub-2-pg-01",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (mudah).",
+      "soal": "Arti kata mad menurut bahasa adalah ....",
+      "pilihan": {
+        "A": "panjang atau bertambah",
+        "B": "dengung di hidung",
+        "C": "memantul kuat",
+        "D": "jelas di tenggorokan"
+      },
+      "kunci": "A",
+      "pembahasan": "Secara bahasa, mad berarti panjang atau bertambah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-02",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (mudah).",
+      "soal": "Berikut ini yang termasuk tiga huruf mad adalah ....",
+      "pilihan": {
+        "A": "ba, ta, tsa",
+        "B": "alif, wawu, ya’",
+        "C": "nun, mim, lam",
+        "D": "qaf, tha, dal"
+      },
+      "kunci": "B",
+      "pembahasan": "Tiga huruf mad ialah alif (ا), wawu (و), dan ya’ (ي).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-03",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (mudah).",
+      "soal": "Panjang bacaan mad tabi’i adalah ....",
+      "pilihan": {
+        "A": "1 harakat",
+        "B": "6 harakat",
+        "C": "2 harakat",
+        "D": "8 harakat"
+      },
+      "kunci": "C",
+      "pembahasan": "Mad tabi’i (asli) selalu dibaca panjang 2 harakat atau 1 alif.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-04",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (mudah).",
+      "soal": "Huruf wawu sukun berfungsi sebagai huruf mad apabila huruf sebelumnya berharakat ....",
+      "pilihan": {
+        "A": "fathah",
+        "B": "kasrah",
+        "C": "sukun",
+        "D": "dammah"
+      },
+      "kunci": "D",
+      "pembahasan": "Pasangan huruf mad wawu sukun adalah harakat dammah sebelumnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-05",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (mudah).",
+      "soal": "Agar ya’ mati (يْ) dapat dibaca panjang dua harakat sebagai mad tabi’i, tanda baca yang harus mendahuluinya adalah ....",
+      "pilihan": {
+        "A": "kasrah",
+        "B": "fathah",
+        "C": "dammah",
+        "D": "fathatain"
+      },
+      "kunci": "A",
+      "pembahasan": "Ya’ sukun menjadi huruf mad bila didahului kasrah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-06",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Mad tabi’i yang bertemu huruf hamzah dalam satu kata disebut ....",
+      "pilihan": {
+        "A": "mad jaiz munfasil",
+        "B": "mad wajib muttasil",
+        "C": "mad iwad",
+        "D": "mad badal"
+      },
+      "kunci": "B",
+      "pembahasan": "Muttasil berarti bersambung (dalam satu kata), panjangnya 4–5 harakat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-07",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Panjang bacaan mad wajib muttasil yang masyhur digunakan adalah ....",
+      "pilihan": {
+        "A": "1 harakat",
+        "B": "2 harakat",
+        "C": "4 sampai 5 harakat",
+        "D": "10 harakat"
+      },
+      "kunci": "C",
+      "pembahasan": "Mad wajib muttasil dibaca 4–5 harakat (2 sampai 2,5 alif).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-08",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Kata \"munfasil\" pada mad jaiz munfasil memiliki arti ....",
+      "pilihan": {
+        "A": "bersambung rapat",
+        "B": "hilang bunyinya",
+        "C": "berhenti mendadak",
+        "D": "terpisah pada kata berbeda"
+      },
+      "kunci": "D",
+      "pembahasan": "Mad jaiz munfasil terjadi saat huruf mad di akhir kata bertemu hamzah di awal kata berikutnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-09",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Ketika berhenti (waqaf) pada kata berharakat fathatain selain ta’ marbutah, hukum bacaannya adalah ....",
+      "pilihan": {
+        "A": "mad iwad",
+        "B": "mad lazim",
+        "C": "mad wajib",
+        "D": "qalqalah kubra"
+      },
+      "kunci": "A",
+      "pembahasan": "Mad iwad mengganti tanwin fathah menjadi bacaan mad 2 harakat saat waqaf.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-10",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Hukum bacaan yang paling sering ditemui pada akhir ayat saat huruf sebelum akhir berupa mad tabi’i dan diwaqafkan adalah ....",
+      "pilihan": {
+        "A": "mad badal",
+        "B": "mad arid lissukun",
+        "C": "ikhfa haqiqi",
+        "D": "idgam bigunnah"
+      },
+      "kunci": "B",
+      "pembahasan": "Mad arid lissukun terjadi karena huruf terakhir dimatikan akibat waqaf.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-11",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Pilihan panjang bacaan yang diperbolehkan untuk mad arid lissukun adalah ....",
+      "pilihan": {
+        "A": "1 atau 3 harakat",
+        "B": "3 atau 5 harakat",
+        "C": "2, 4, atau 6 harakat",
+        "D": "7 atau 8 harakat"
+      },
+      "kunci": "C",
+      "pembahasan": "Mad arid lissukun boleh dibaca 2, 4, atau 6 harakat secara konsisten.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-12",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Mad yang terjadi pada kata \"aamanuu\" karena hamzah bertemu huruf mad disebut ....",
+      "pilihan": {
+        "A": "mad iwad",
+        "B": "mad lin",
+        "C": "mad tamkin",
+        "D": "mad badal"
+      },
+      "kunci": "D",
+      "pembahasan": "Mad badal adalah mad pengganti hamzah sukun, panjangnya 2 harakat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-13",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Huruf yang dikecualikan dari hukum mad iwad ketika berhenti pada fathatain adalah ....",
+      "pilihan": {
+        "A": "ta’ marbutah (ة)",
+        "B": "ba’ (ب)",
+        "C": "dal (د)",
+        "D": "mim (م)"
+      },
+      "kunci": "A",
+      "pembahasan": "Ta’ marbutah yang diwaqafkan berubah bunyinya menjadi ha’ sukun, bukan mad iwad.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-14",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sedang).",
+      "soal": "Istilah membaca Al-Qur’an dengan perlahan, tenang, serta memperhatikan tajwid dan makhraj disebut ....",
+      "pilihan": {
+        "A": "israf",
+        "B": "tartil",
+        "C": "tawazun",
+        "D": "fasad"
+      },
+      "kunci": "B",
+      "pembahasan": "Tartil berarti membaca perlahan dan tepat sesuai kaidah tajwid.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-15",
+      "indikator": "Menganalisis kasus mad jaiz munfasil.",
+      "soal": "Dalam tadarus pagi di kelas 9A Porong, Dika menemukan huruf mad di akhir kata pertama lalu diikuti hamzah pada awal kata kedua. Cara membaca yang benar adalah ....",
+      "pilihan": {
+        "A": "memantulkan bunyi huruf mad",
+        "B": "memendekkan menjadi 1 harakat",
+        "C": "menerapkan mad jaiz munfasil (2, 4, atau 5 harakat)",
+        "D": "mendengungkan ke hidung selama 3 harakat"
+      },
+      "kunci": "C",
+      "pembahasan": "Bertemunya huruf mad dan hamzah di dua kata berbeda adalah mad jaiz munfasil.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-16",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sulit).",
+      "soal": "Seorang siswa membaca akhir ayat pertama dengan mad arid lissukun 4 harakat, ayat kedua 2 harakat, dan ayat ketiga 6 harakat. Saran perbaikan tajwid terbaik adalah ....",
+      "pilihan": {
+        "A": "mempercepat seluruh bacaan tanpa berhenti",
+        "B": "menghapus semua harakat di akhir ayat",
+        "C": "mengganti waqaf dengan wasal selamanya",
+        "D": "menjaga satu ukuran panjang yang konsisten, misalnya 4 harakat setiap akhir ayat"
+      },
+      "kunci": "D",
+      "pembahasan": "Dalam kaidah tilawah, panjang mad arid lissukun sebaiknya konsisten dalam satu sesi bacaan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-17",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sulit).",
+      "soal": "Mengapa kesalahan memanjangkan atau memendekkan mad sangat perlu dihindari saat membaca Al-Qur’an?",
+      "pilihan": {
+        "A": "Karena perbedaan panjang vokal bahasa Arab dapat mengubah makna kata",
+        "B": "Karena huruf mad hanya boleh dibaca oleh imam besar",
+        "C": "Karena bacaan panjang selalu membatalkan wudu",
+        "D": "Karena Al-Qur’an tidak memiliki tanda baca"
+      },
+      "kunci": "A",
+      "pembahasan": "Dalam bahasa Arab, panjang pendek (mad) membedakan arti leksikal suatu kata.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-18",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sulit).",
+      "soal": "Dua faktor utama yang menyebabkan mad tabi’i berkembang menjadi mad far’i adalah ....",
+      "pilihan": {
+        "A": "fathah dan kasrah biasa",
+        "B": "pertemuan dengan hamzah atau sukun (termasuk tasydid)",
+        "C": "letak ayat di awal surat saja",
+        "D": "perbedaan warna sampul mushaf"
+      },
+      "kunci": "B",
+      "pembahasan": "Mad far’i (cabang) muncul karena sebab lafzi berupa hamzah atau sukun.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-19",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sulit).",
+      "soal": "Perhatikan dua contoh: (1) berhenti pada lafaz \"‘aliiman\", (2) berhenti pada lafaz \"rahmatan\". Perbedaan cara membacanya adalah ....",
+      "pilihan": {
+        "A": "keduanya dibaca ha’ sukun",
+        "B": "keduanya dibaca panjang 6 harakat",
+        "C": "(1) dibaca mad iwad 2 harakat (\"‘aliimaa\"), (2) ta’ marbutah menjadi ha’ sukun (\"rahmah\")",
+        "D": "(1) dibaca dengung, (2) dibaca memantul"
+      },
+      "kunci": "C",
+      "pembahasan": "Fathatain pada mim menjadi mad iwad 2 harakat, sedangkan ta’ marbutah berubah menjadi ha’ sukun.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-6-sub-2-pg-20",
+      "indikator": "Menguasai konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam (sulit).",
+      "soal": "Siswa yang memahami QS. al-Baqarah/2: 30 dan membacanya sesuai kaidah mad akan memadukan dua hal, yaitu ....",
+      "pilihan": {
+        "A": "bacaan cepat tanpa makna dan sikap acuh",
+        "B": "suara keras saja tanpa memperhatikan harakat",
+        "C": "hafalan huruf tanpa mengamalkan isi ayat",
+        "D": "kebenaran tilawah (tajwid) sekaligus pengamalan menjaga kelestarian alam"
+      },
+      "kunci": "D",
+      "pembahasan": "Tujuan belajar Al-Qur’an mencakup membaca benar (tartil), memahami makna, dan mengamalkannya.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-bab-6-sub-2-ur-01",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian mad menurut bahasa dan istilah ilmu tajwid!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bahasa: panjang/bertambah. Istilah: memanjangkan suara pada huruf mad (alif, wawu sukun, ya’ sukun) sesuai syarat harakat dan ukuran ketukannya.",
+      "pedoman": "Bahasa = 4; istilah lengkap = 6."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-02",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 huruf mad beserta harakat huruf sebelumnya masing-masing!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "1) Alif (ا) didahului fathah; 2) Wawu sukun (وْ) didahului dammah; 3) Ya’ sukun (يْ) didahului kasrah.",
+      "pedoman": "Setiap pasangan huruf + harakat = 3 poin."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-03",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian dan panjang bacaan mad tabi’i (mad asli)!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Mad tabi’i adalah mad asli yang tidak bertemu hamzah atau sukun sesudahnya, dibaca panjang tepat 2 harakat (1 alif).",
+      "pedoman": "Pengertian = 5; panjang = 3."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-04",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan mad wajib muttasil dan mad jaiz munfasil (sebab & panjang bacaannya)!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Mad wajib muttasil: mad tabi’i bertemu hamzah dalam satu kata (4–5 harakat). Mad jaiz munfasil: mad tabi’i bertemu hamzah pada kata berbeda (2, 4, atau 5 harakat).",
+      "pedoman": "Masing-masing sebab + panjang = 6 poin."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-05",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian dan ukuran panjang mad arid lissukun!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Mad arid lissukun adalah mad tabi’i yang diikuti huruf hidup lalu dimatikan karena berhenti (waqaf). Panjangnya 2, 4, atau 6 harakat.",
+      "pedoman": "Pengertian = 6; panjang = 3."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-06",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian mad iwad beserta satu huruf yang dikecualikan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Mad iwad adalah bacaan panjang 2 harakat ketika berhenti pada huruf berharakat fathatain. Pengecualian: ta’ marbutah (ة) yang dibaca ha’ sukun.",
+      "pedoman": "Pengertian + panjang = 6; pengecualian = 4."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-07",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian mad badal dan satu contoh bacaannya!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Mad badal adalah mad pengganti hamzah sukun (hamzah bertemu huruf mad), dibaca 2 harakat. Contoh: aamanuu atau uutuu.",
+      "pedoman": "Pengertian = 5; contoh = 3."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-08",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa konsistensi panjang harakat penting ketika membaca mad arid lissukun di akhir ayat?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Agar irama tilawah rapi, tartil, enak didengar, dan sesuai kesepakatan para ulama tajwid dalam satu sesi bacaan.",
+      "pedoman": "Alasan jelas dan tepat = 10 poin."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-09",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan perbedaan cara berhenti (waqaf) pada kata \"hakiiman\" dan \"jannatan\"!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Pada \"hakiiman\" (fathatain di mim) berlaku mad iwad sehingga dibaca \"hakiimaa\" (2 harakat). Pada \"jannatan\" (ta’ marbutah) tidak berlaku mad iwad, dibaca \"jannah\" (ha’ sukun).",
+      "pedoman": "Setiap kata + alasan = 6 poin."
+    },
+    {
+      "id": "pai-bab-6-sub-2-ur-10",
+      "indikator": "Menjelaskan konsep Hukum Bacaan Mad dalam Ayat Pelestarian Alam.",
+      "tipeTulisKembali": false,
+      "soal": "Sebutkan 3 cara sederhana yang dapat kamu lakukan untuk melatih kelancaran tajwid hukum mad setiap minggu!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Contoh: (1) tadarus rutin 1 halaman/hari dengan mushaf tajwid, (2) menyimak bacaan qari tartil lalu menirukan, (3) saling menyimak (simakan) dengan guru atau teman di TPQ/musala.",
+      "pedoman": "3 langkah konkret = 12 poin (4/langkah)."
+    }
+  ]
+}

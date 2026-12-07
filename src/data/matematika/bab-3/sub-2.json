@@ -1,0 +1,565 @@
+{
+  "key": "matematika/bab-3/sub-2",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 3,
+  "babJudul": "Transformasi Geometri",
+  "subBabNo": 2,
+  "subBabJudul": "Rotasi, Kekongruenan, dan Dilatasi",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Geometri Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik dapat melakukan transformasi tunggal (refleksi, translasi, rotasi, dan dilatasi) titik, garis, dan bangun datar pada bidang koordinat Kartesius serta mengaitkannya dengan kekongruenan dan kesebangunan."
+  ],
+  "atp": [
+    "Menentukan koordinat bayangan titik hasil rotasi 90°, -90°, dan 180° berpusat di O(0, 0).",
+    "Menentukan koordinat bayangan titik dan bangun hasil dilatasi dengan pusat O(0, 0) dan faktor skala k.",
+    "Membedakan transformasi yang menghasilkan bangun kongruen (isometri) dan bangun sebangun."
+  ],
+  "petaBab": [
+    {
+      "subBab": "3.2 Rotasi, Kekongruenan, dan Dilatasi",
+      "cp": "Elemen Geometri Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik dapat melakukan transformasi tunggal (refleksi, translasi, rotasi, dan dilatasi) titik, garis, dan bangun datar pada bidang koordinat Kartesius serta mengaitkannya dengan kekongruenan dan kesebangunan.",
+      "tujuan": "Menentukan koordinat bayangan titik hasil rotasi 90°, -90°, dan 180° berpusat di O(0, 0)."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Rotasi",
+      "arti": "Transformasi memutar setiap titik terhadap titik pusat tertentu dengan besar sudut dan arah tertentu.",
+      "contohKalimat": "Baling-baling kincir angin bergerak mengikuti konsep rotasi."
+    },
+    {
+      "istilah": "Sudut Positif (+)",
+      "arti": "Arah putaran berlawanan dengan arah jarum jam pada bidang koordinat Kartesius.",
+      "contohKalimat": "Rotasi +90° berarti memutar 90° berlawanan arah jarum jam."
+    },
+    {
+      "istilah": "Sudut Negatif (−)",
+      "arti": "Arah putaran searah dengan jarum jam pada bidang koordinat Kartesius.",
+      "contohKalimat": "Rotasi −90° sama posisinya dengan rotasi +270°."
+    },
+    {
+      "istilah": "Dilatasi",
+      "arti": "Transformasi yang mengubah ukuran bangun (memperbesar atau memperkecil) berdasarkan faktor skala k.",
+      "contohKalimat": "Memperbesar foto 2 kali lipat adalah contoh dilatasi dengan k = 2."
+    },
+    {
+      "istilah": "Kongruen",
+      "arti": "Dua bangun yang memiliki bentuk dan ukuran sama persis.",
+      "contohKalimat": "Translasi, refleksi, dan rotasi selalu menghasilkan bayangan yang kongruen."
+    },
+    {
+      "istilah": "Sebangun",
+      "arti": "Dua bangun yang bentuknya sama (sudut bersesuaian sama besar), tetapi ukurannya dapat berbeda sebanding.",
+      "contohKalimat": "Hasil dilatasi dengan k ≠ ±1 sebangun dengan bangun asalnya."
+    }
+  ],
+  "pemantik": [
+    "Saat jarum jam bergerak dari angka 12 ke angka 3, berapa derajat putarannya dan ke arah mana?",
+    "Ketika kamu memperbesar peta Kecamatan Porong di layar ponsel, apakah bentuk jalannya berubah atau hanya ukurannya?",
+    "Mengapa hasil rotasi tetap kongruen, sedangkan hasil dilatasi dengan k = 3 menjadi lebih besar?"
+  ],
+  "pengertian": {
+    "definisi": "Rotasi (perputaran) memindahkan titik dengan memutarnya terhadap suatu pusat sejauh sudut tertentu tanpa mengubah ukuran bangun. Dilatasi (perkalian) mengubah jarak setiap titik dari pusat dilatasi sebesar faktor skala k sehingga mengubah ukuran bangun namun mempertahankan bentuknya.",
+    "contoh": [
+      "Rotasi: gerak roda sepeda, jarum jam dinding kelas, dan komidi putar di pasar malam.",
+      "Dilatasi: memperbesar atau memperkecil pasfoto di percetakan, proyektor LCD menampilkan slide ke layar lebar.",
+      "Kekongruenan: ubin keramik lantai kelas berukuran sama yang dipasang berjajar rapi."
+    ],
+    "penerapan": "Konsep rotasi dan dilatasi dipakai dalam desain grafis, animasi gim 2D/3D, pemetaan GPS, arsitektur maket bangunan, dan cetak batik simetris.",
+    "kaitanKonsep": "Melanjutkan Sub Bab 3.1 (Translasi dan Refleksi). Keempat transformasi tunggal ini menjadi fondasi geometri transformasi di SMA."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Rumus Rotasi Berpusat di O(0, 0)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Bayangan Titik P(x, y) pada Rotasi Pusat O(0, 0)",
+      "kolom": [
+        "Sudut & Arah Rotasi",
+        "Bayangan P′",
+        "Contoh P(3, 5)"
+      ],
+      "baris": [
+        [
+          "+90° (berlawanan jarum jam) / −270°",
+          "(−y, x)",
+          "(−5, 3)"
+        ],
+        [
+          "−90° (searah jarum jam) / +270°",
+          "(y, −x)",
+          "(5, −3)"
+        ],
+        [
+          "180° (atau −180°)",
+          "(−x, −y)",
+          "(−3, −5)"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Rumus Dilatasi dan Sifat Faktor Skala k"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Jika titik P(x, y) didilatasikan terhadap pusat O(0, 0) dengan faktor skala k, maka bayangannya adalah P′(kx, ky). Bila berpusat di A(a, b), bayangannya adalah P′(a + k(x − a), b + k(y − a))."
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Jika |k| > 1, bangun diperbesar (contoh: k = 2 atau k = −3).",
+        "Jika 0 < |k| < 1, bangun diperkecil (contoh: k = 1/2).",
+        "Jika k < 0, posisi bayangan berlawanan arah terhadap pusat dilatasi (terbalik 180°).",
+        "Jika suatu bangun datar berluas L didilatasikan dengan faktor skala k, luas bayangannya adalah L′ = k² × L."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Isometri vs Non-Isometri",
+      "isi": "Translasi, refleksi, dan rotasi disebut transformasi isometri karena jarak dan ukuran tidak berubah (bangun kongruen). Dilatasi dengan |k| ≠ 1 bukan isometri karena ukurannya berubah, namun sudut tetap sama (bangun sebangun)."
+    }
+  ],
+  "hafalkan": [
+    "Rotasi pusat O(0, 0) sejauh +90° (berlawanan jarum jam): (x, y) → (−y, x).",
+    "Rotasi pusat O(0, 0) sejauh −90° (searah jarum jam): (x, y) → (y, −x).",
+    "Rotasi pusat O(0, 0) sejauh 180°: (x, y) → (−x, −y).",
+    "Dilatasi pusat O(0, 0) dengan faktor skala k: (x, y) → (kx, ky).",
+    "Dilatasi pusat A(a, b) faktor skala k: (x, y) → (a + k(x − a), b + k(y − a)).",
+    "Translasi, refleksi, dan rotasi menghasilkan bangun kongruen; dilatasi menghasilkan bangun sebangun (luas baru = k² × luas awal)."
+  ],
+  "tahukahKamu": "Dalam pengembangan gim video, setiap kali karakter memutar arah pandang atau kamera melakukan zoom in/zoom out, mesin gim menghitung jutaan operasi rotasi dan dilatasi setiap detik!",
+  "rangkuman": [
+    "Rotasi ditentukan oleh titik pusat, besar sudut, dan arah putaran (positif berlawanan jarum jam, negatif searah jarum jam).",
+    "Bayangan rotasi di O(0,0): +90° → (−y, x), −90° → (y, −x), dan 180° → (−x, −y).",
+    "Dilatasi mengubah ukuran bangun berdasarkan faktor skala k: diperbesar jika |k| > 1 dan diperkecil jika 0 < |k| < 1.",
+    "Translasi, refleksi, dan rotasi mempertahankan kekongruenan, sedangkan dilatasi mempertahankan kesebangunan."
+  ],
+  "gambar": [
+    {
+      "id": "matematika-bab-3-sub-2-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "alt": "Ilustrasi dan skema konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Matematika grade 9 topic Rotasi, Kekongruenan, dan Dilatasi, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 3 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Matematika",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Ayo lanjutkan petualangan Transformasi Geometri dengan mempelajari rotasi, kekongruenan, dan dilatasi. Ingat ya: sudut rotasi positif berarti berlawanan arah jarum jam, sedangkan dilatasi mengalikan koordinat dengan faktor skala k. Kerjakan setiap hitungan dengan teliti agar tanda positif dan negatif tidak tertukar!",
+  "pilgan": [
+    {
+      "id": "matematika-bab-3-sub-2-pg-01",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Bayangan titik A(4, 7) jika dirotasikan sejauh +90° (berlawanan arah jarum jam) terhadap pusat O(0, 0) adalah ....",
+      "pilihan": {
+        "A": "(−7, 4)",
+        "B": "(7, −4)",
+        "C": "(−4, −7)",
+        "D": "(4, −7)"
+      },
+      "kunci": "A",
+      "pembahasan": "Rotasi +90° di O(0,0): (x, y) → (−y, x), sehingga (4, 7) → (−7, 4).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-02",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Bayangan titik B(6, −2) oleh rotasi searah jarum jam 90° (−90°) dengan pusat O(0, 0) adalah ....",
+      "pilihan": {
+        "A": "(2, 6)",
+        "B": "(−2, −6)",
+        "C": "(−6, 2)",
+        "D": "(6, 2)"
+      },
+      "kunci": "B",
+      "pembahasan": "Rotasi −90° di O(0,0): (x, y) → (y, −x), sehingga (6, −2) → (−2, −6).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-03",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Jika titik C(−5, 3) diputar 180° berpusat di O(0, 0), maka koordinat bayangannya adalah ....",
+      "pilihan": {
+        "A": "(3, −5)",
+        "B": "(−3, 5)",
+        "C": "(5, −3)",
+        "D": "(−5, −3)"
+      },
+      "kunci": "C",
+      "pembahasan": "Rotasi 180° di O(0,0): (x, y) → (−x, −y), sehingga (−5, 3) → (5, −3).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-04",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Rotasi sebesar +270° terhadap pusat O(0, 0) menghasilkan bayangan yang sama dengan rotasi ....",
+      "pilihan": {
+        "A": "+90°",
+        "B": "+180°",
+        "C": "−270°",
+        "D": "−90°"
+      },
+      "kunci": "D",
+      "pembahasan": "270° − 360° = −90°, sehingga posisi akhirnya identik.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-05",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Titik D(3, −4) didilatasikan dengan pusat O(0, 0) dan faktor skala k = 3. Koordinat bayangan D′ adalah ....",
+      "pilihan": {
+        "A": "(9, −12)",
+        "B": "(6, −1)",
+        "C": "(1, −4/3)",
+        "D": "(−9, 12)"
+      },
+      "kunci": "A",
+      "pembahasan": "D′(kx, ky) = (3×3, 3×(−4)) = (9, −12).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-06",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Hasil dilatasi titik E(−8, 12) dengan pusat O(0, 0) dan faktor skala k = 1/4 adalah ....",
+      "pilihan": {
+        "A": "(−32, 48)",
+        "B": "(−2, 3)",
+        "C": "(2, −3)",
+        "D": "(−4, 8)"
+      },
+      "kunci": "B",
+      "pembahasan": "E′((1/4)×(−8), (1/4)×12) = (−2, 3).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-07",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sedang).",
+      "soal": "Manakah faktor skala k berikut yang menghasilkan bayangan DIPERKECIL dan terletak berlawanan arah terhadap pusat dilatasi?",
+      "pilihan": {
+        "A": "k = 2",
+        "B": "k = 1/2",
+        "C": "k = −1/2",
+        "D": "k = −3"
+      },
+      "kunci": "C",
+      "pembahasan": "Syarat diperkecil adalah 0 < |k| < 1 dan berlawanan arah adalah k < 0, yaitu k = −1/2.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-08",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Transformasi yang selalu menghasilkan bangun bayangan KONGRUEN dengan bangun asalnya adalah ....",
+      "pilihan": {
+        "A": "dilatasi dengan k = 4",
+        "B": "dilatasi dengan k = 0,5",
+        "C": "dilatasi dengan k = −2",
+        "D": "translasi, refleksi, dan rotasi"
+      },
+      "kunci": "D",
+      "pembahasan": "Translasi, refleksi, dan rotasi adalah transformasi isometri yang mempertahankan ukuran dan bentuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-09",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sedang).",
+      "soal": "Sebuah titik F didilatasikan terhadap O(0, 0) dengan k = −2 menghasilkan F′(10, −6). Koordinat titik asal F adalah ....",
+      "pilihan": {
+        "A": "(−5, 3)",
+        "B": "(5, −3)",
+        "C": "(−20, 12)",
+        "D": "(20, −12)"
+      },
+      "kunci": "A",
+      "pembahasan": "−2x = 10 → x = −5; −2y = −6 → y = 3. Jadi F(−5, 3).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-10",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sedang).",
+      "soal": "Titik G(−2, −9) dirotasikan +90° terhadap O(0, 0). Koordinat bayangan G′ adalah ....",
+      "pilihan": {
+        "A": "(−9, −2)",
+        "B": "(9, −2)",
+        "C": "(2, 9)",
+        "D": "(−9, 2)"
+      },
+      "kunci": "B",
+      "pembahasan": "(x, y) → (−y, x) = (−(−9), −2) = (9, −2).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-11",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sedang).",
+      "soal": "Sebuah persegi panjang memiliki luas 15 cm². Setelah didilatasikan dengan faktor skala k = 3, luas bayangannya menjadi ....",
+      "pilihan": {
+        "A": "45 cm²",
+        "B": "90 cm²",
+        "C": "135 cm²",
+        "D": "180 cm²"
+      },
+      "kunci": "C",
+      "pembahasan": "Luas bayangan = k² × L = 3² × 15 = 9 × 15 = 135 cm².",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-12",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sulit).",
+      "soal": "Titik H(4, 2) didilatasikan terhadap pusat P(1, 1) dengan faktor skala k = 2. Koordinat H′ adalah ....",
+      "pilihan": {
+        "A": "(8, 4)",
+        "B": "(6, 2)",
+        "C": "(5, 4)",
+        "D": "(7, 3)"
+      },
+      "kunci": "D",
+      "pembahasan": "x′ = 1 + 2(4 − 1) = 7; y′ = 1 + 2(2 − 1) = 3. Jadi H′(7, 3).",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-13",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Jika titik K(5, 1) dipetakan oleh dilatasi pusat O(0, 0) menjadi K′(20, 4), maka faktor skala k adalah ....",
+      "pilihan": {
+        "A": "4",
+        "B": "5",
+        "C": "15",
+        "D": "−4"
+      },
+      "kunci": "A",
+      "pembahasan": "k = 20 / 5 = 4 (cek: 4 × 1 = 4, cocok).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-14",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Jarum panjang jam dinding bergerak dari angka 12 ke angka 6. Dalam aturan koordinat Kartesius, pergerakan ini setara rotasi ....",
+      "pilihan": {
+        "A": "+90°",
+        "B": "−180° (atau 180°)",
+        "C": "−90°",
+        "D": "+45°"
+      },
+      "kunci": "B",
+      "pembahasan": "Dari 12 ke 6 adalah setengah putaran penuh searah jarum jam = −180°.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-15",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sedang).",
+      "soal": "Segitiga PQR berluas 40 cm² didilatasikan dengan k = 1/2. Luas segitiga P′Q′R′ adalah ....",
+      "pilihan": {
+        "A": "20 cm²",
+        "B": "80 cm²",
+        "C": "10 cm²",
+        "D": "5 cm²"
+      },
+      "kunci": "C",
+      "pembahasan": "L′ = (1/2)² × 40 = (1/4) × 40 = 10 cm².",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-16",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Sebuah pasfoto berukuran 3 cm × 4 cm diperbesar dengan dilatasi k = 5. Ukuran foto setelah diperbesar adalah ....",
+      "pilihan": {
+        "A": "8 cm × 9 cm",
+        "B": "12 cm × 16 cm",
+        "C": "15 cm × 12 cm",
+        "D": "15 cm × 20 cm"
+      },
+      "kunci": "D",
+      "pembahasan": "3 × 5 = 15 cm dan 4 × 5 = 20 cm.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-17",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sulit).",
+      "soal": "Titik M menghasilkan bayangan M′(−4, 9) setelah dirotasikan +90° pusat O(0, 0). Koordinat awal M adalah ....",
+      "pilihan": {
+        "A": "(9, 4)",
+        "B": "(−9, −4)",
+        "C": "(4, −9)",
+        "D": "(−4, −9)"
+      },
+      "kunci": "A",
+      "pembahasan": "Karena (−y, x) = (−4, 9), maka y = 4 dan x = 9. Jadi M(9, 4).",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-18",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sedang).",
+      "soal": "Bayangan titik N(0, −7) jika dirotasikan −90° terhadap pusat O(0, 0) adalah ....",
+      "pilihan": {
+        "A": "(7, 0)",
+        "B": "(−7, 0)",
+        "C": "(0, 7)",
+        "D": "(0, −7)"
+      },
+      "kunci": "B",
+      "pembahasan": "Rotasi −90°: (x, y) → (y, −x) = (−7, 0).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-19",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (mudah).",
+      "soal": "Dua bangun hasil dilatasi dengan faktor skala k = 2,5 selalu memiliki sifat ....",
+      "pilihan": {
+        "A": "keliling sama besar",
+        "B": "luas sama besar",
+        "C": "sudut-sudut bersesuaian sama besar (sebangun)",
+        "D": "bentuk berubah menjadi lingkaran"
+      },
+      "kunci": "C",
+      "pembahasan": "Dilatasi mempertahankan besar sudut sehingga kedua bangun sebangun.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-bab-3-sub-2-pg-20",
+      "indikator": "Menguasai konsep Rotasi, Kekongruenan, dan Dilatasi (sulit).",
+      "soal": "Titik Q(2, −3) pertama dirotasikan 180° di O(0, 0), kemudian didilatasikan dengan pusat O(0, 0) dan k = 2. Koordinat akhir Q″ adalah ....",
+      "pilihan": {
+        "A": "(4, −6)",
+        "B": "(−2, 3)",
+        "C": "(6, −4)",
+        "D": "(−4, 6)"
+      },
+      "kunci": "D",
+      "pembahasan": "Rotasi 180°: (2, −3) → (−2, 3). Dilatasi k = 2: (−2×2, 3×2) = (−4, 6).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-bab-3-sub-2-ur-01",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus bayangan titik P(x, y) oleh rotasi pusat O(0, 0) untuk sudut +90°, −90°, dan 180°!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "+90° → (−y, x); −90° → (y, −x); 180° → (−x, −y).",
+      "pedoman": "Ketiga rumus tepat (3,5 + 3,5 + 3)."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-02",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus dilatasi titik P(x, y) dengan faktor skala k untuk pusat O(0, 0) dan pusat A(a, b)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pusat O(0, 0): P′(kx, ky). Pusat A(a, b): P′(a + k(x − a), b + k(y − a)).",
+      "pedoman": "Masing-masing rumus bernilai 5 poin."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-03",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan arti tanda sudut positif (+) dan sudut negatif (−) dalam rotasi!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Sudut positif (+) berarti arah putaran berlawanan arah jarum jam. Sudut negatif (−) berarti arah putaran searah jarum jam.",
+      "pedoman": "Masing-masing 5 poin."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-04",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengaruh nilai faktor skala k (|k| > 1, 0 < |k| < 1, dan k < 0) terhadap ukuran dan arah bayangan dilatasi!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "|k| > 1 memperbesar ukuran; 0 < |k| < 1 memperkecil ukuran; k < 0 membalik posisi bayangan berlawanan arah terhadap pusat dilatasi.",
+      "pedoman": "Tiga kondisi tepat (10)."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-05",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan antara dua bangun yang kongruen dan dua bangun yang sebangun!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Kongruen berarti bentuk dan ukuran sama persis. Sebangun berarti bentuk sama (sudut bersesuaian sama, sisi sebanding) namun ukuran boleh berbeda.",
+      "pedoman": "Definisi keduanya akurat (10)."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-06",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 contoh penerapan rotasi atau dilatasi dalam kehidupan sehari-hari!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Rotasi: jarum jam, roda sepeda, kincir angin. Dilatasi: cetak pasfoto diperbesar, zoom peta digital, tampilan proyektor.",
+      "pedoman": "Minimal 3 contoh benar (10)."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-07",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": false,
+      "soal": "Tentukan bayangan titik A(−3, 8) jika dirotasikan terhadap O(0, 0) sejauh: a) +90°, b) −90°, c) 180°!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "a) (−8, −3); b) (8, 3); c) (3, −8).",
+      "pedoman": "Masing-masing benar (3,5 + 3,5 + 3)."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-08",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": false,
+      "soal": "Segitiga ABC memiliki titik A(2, 1), B(6, 1), dan C(2, 4). Tentukan bayangannya setelah didilatasikan dengan pusat O(0, 0) dan k = 3!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "A′(6, 3), B′(18, 3), dan C′(6, 12).",
+      "pedoman": "Langkah perkalian jelas dan tiga titik benar (10)."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-09",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": false,
+      "soal": "Hitunglah luas bayangan segitiga ABC dari soal nomor 8 menggunakan rumus L′ = k² × L!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Alas AB = 6 − 2 = 4, tinggi AC = 4 − 1 = 3. Luas awal L = 1/2 × 4 × 3 = 6 satuan luas. Luas bayangan L′ = 3² × 6 = 9 × 6 = 54 satuan luas.",
+      "pedoman": "Luas awal (5), luas bayangan (5)."
+    },
+    {
+      "id": "matematika-bab-3-sub-2-ur-10",
+      "indikator": "Menjelaskan konsep Rotasi, Kekongruenan, dan Dilatasi.",
+      "tipeTulisKembali": false,
+      "soal": "Tentukan bayangan titik R(5, −2) yang didilatasikan dengan pusat P(2, 1) dan faktor skala k = 4!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "x′ = 2 + 4(5 − 2) = 2 + 12 = 14; y′ = 1 + 4(−2 − 1) = 1 − 12 = −11. Jadi R′(14, −11).",
+      "pedoman": "Substitusi tepat (5), hasil akhir akurat (5)."
+    }
+  ]
+}

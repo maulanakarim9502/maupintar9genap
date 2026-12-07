@@ -1,0 +1,570 @@
+{
+  "key": "bindo/bab-6/sub-1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 6,
+  "babJudul": "Merencanakan Masa Depan (Teks Argumentasi)",
+  "subBabNo": 1,
+  "subBabJudul": "Menyusun Argumen Logis dan Peta Cita-Cita",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Berbicara & Menulis Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menyampaikan gagasan argumentatif secara logis, santun, dan disertai bukti yang relevan."
+  ],
+  "atp": [
+    "Membedakan pernyataan fakta, opini, dan asumsi dalam teks argumentasi.",
+    "Mengidentifikasi struktur teks argumentasi (pendahuluan/tesis, badan argumen + bukti, simpulan).",
+    "Menyusun paragraf argumentasi santun dan peta rencana studi/cita-cita selepas SMP."
+  ],
+  "petaBab": [
+    {
+      "subBab": "6.1 Menyusun Argumen Logis dan Peta Cita-Cita",
+      "cp": "Elemen Berbicara & Menulis Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menyampaikan gagasan argumentatif secara logis, santun, dan disertai bukti yang relevan.",
+      "tujuan": "Membedakan pernyataan fakta, opini, dan asumsi dalam teks argumentasi."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Argumentasi",
+      "arti": "Uraian yang bertujuan meyakinkan pembaca/pendengar melalui alasan logis dan bukti nyata.",
+      "contohKalimat": "Teks argumentasi membantu siswa memilih antara SMA, SMK, atau MA."
+    },
+    {
+      "istilah": "Tesis",
+      "arti": "Pernyataan pendapat utama atau posisi penulis yang akan dipertahankan.",
+      "contohKalimat": "Tesis diletakkan pada paragraf pembuka teks argumentasi."
+    },
+    {
+      "istilah": "Opini",
+      "arti": "Pendapat, penilaian, atau keyakinan seseorang yang masih bisa diperdebatkan.",
+      "contohKalimat": "Opini perlu diperkuat dengan bukti agar terdengar meyakinkan."
+    },
+    {
+      "istilah": "Bukti Pendukung",
+      "arti": "Data, statistik, contoh konkret, atau pendapat ahli yang menguatkan argumen.",
+      "contohKalimat": "Tingkat serapan lulusan menjadi bukti pendukung dalam memilih jurusan."
+    },
+    {
+      "istilah": "Konjungsi Kausalitas",
+      "arti": "Kata hubung penanda sebab-akibat seperti karena, sebab, oleh karena itu, dan sehingga.",
+      "contohKalimat": "Ia rutin berlatih desain karena bercita-cita menjadi ilustrator."
+    },
+    {
+      "istilah": "Peta Cita-Cita",
+      "arti": "Rencana terstruktur berisi tujuan masa depan, langkah belajar, serta target waktu.",
+      "contohKalimat": "Siswa kelas IX membuat peta cita-cita sebelum mendaftar ke jenjang berikutnya."
+    }
+  ],
+  "pemantik": [
+    "Setelah lulus SMP nanti, apakah kamu condong memilih SMA, SMK, atau MA? Apa alasan terkuatmu?",
+    "Bagaimana cara meyakinkan orang tua tentang pilihan jurusanmu dengan santun tanpa berdebat emosional?",
+    "Mengapa pendapat tanpa bukti sering sulit diterima dalam diskusi?"
+  ],
+  "pengertian": {
+    "definisi": "Teks argumentasi adalah teks yang berisi gagasan, pendapat, atau sikap penulis mengenai suatu persoalan yang dilengkapi alasan logis, fakta, data, atau contoh nyata untuk meyakinkan pembaca secara rasional dan santun.",
+    "contoh": [
+      "Diskusi keluarga saat siswa kelas IX menyampaikan alasan memilih jurusan RPL di SMK atau peminatan IPA di SMA.",
+      "Artikel opini majalah dinding sekolah tentang pentingnya literasi digital bagi remaja.",
+      "Debat persahabatan antarkelas mengenai pembatasan penggunaan gawai di jam pelajaran."
+    ],
+    "penerapan": "Keterampilan berargumentasi logis melatih kita berpikir kritis, menghargai perbedaan sudut pandang, serta mengambil keputusan masa depan secara matang.",
+    "kaitanKonsep": "Menyusun argumen memadukan kemampuan membaca fakta dari teks laporan (Bab 5) dan pola sebab-akibat dari teks eksplanasi (Bab 4)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Struktur Teks Argumentasi"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tiga Bagian Utama Teks Argumentasi",
+      "kolom": [
+        "Bagian",
+        "Isi Pokok",
+        "Fungsi"
+      ],
+      "baris": [
+        [
+          "Pendahuluan (Tesis)",
+          "Latar belakang masalah dan pernyataan pendapat utama",
+          "Menjelaskan posisi penulis sejak awal"
+        ],
+        [
+          "Badan Argumen",
+          "Rangkaian alasan logis disertai data, fakta, atau contoh",
+          "Membuktikan bahwa pendapat penulis masuk akal"
+        ],
+        [
+          "Simpulan (Penegasan Ulang)",
+          "Ringkasan poin utama dan ajakan/rekomendasi",
+          "Menguatkan kembali keyakinan pembaca"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Membedakan Fakta dan Opini"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Fakta bersifat pasti, dapat diukur, dan bisa dicek kebenarannya (contoh: “SMK menyediakan program Praktik Kerja Lapangan sebagai bagian kurikulum”). Opini bersifat subjektif dan sering ditandai kata sebaiknya, menurut saya, lebih menarik, atau paling cocok (contoh: “Jurusan tata boga lebih menyenangkan dibanding akuntansi”)."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Menyusun Peta Cita-Cita dengan Prinsip SMART"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Spesifik (jelas tujuannya, misalnya ingin masuk SMK jurusan Teknik Komputer).",
+        "Terukur (ada target nilai rapor atau keterampilan yang ingin dicapai).",
+        "Dapat dicapai (realistis sesuai minat, bakat, dan kondisi keluarga).",
+        "Relevan (langkah harian mendukung cita-cita jangka panjang).",
+        "Berbatas waktu (memiliki jadwal persiapan bulanan menjelang kelulusan SMP)."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Etika Berargumentasi Santun",
+      "isi": "Dalam diskusi, seranglah gagasannya dengan data—bukan menyerang pribadi lawan bicara. Gunakan frasa santun seperti \"Saya menghargai pendapat tersebut, namun berdasarkan data...\""
+    }
+  ],
+  "hafalkan": [
+    "Teks argumentasi bertujuan meyakinkan pembaca dengan alasan logis dan bukti nyata.",
+    "Struktur teks argumentasi: pendahuluan (tesis), badan argumen (alasan + bukti), dan simpulan (penegasan ulang).",
+    "Fakta dapat dibuktikan kebenarannya; opini adalah pendapat pribadi yang bisa berbeda antarorang.",
+    "Konjungsi khas argumentasi: karena, sebab, oleh karena itu, sehingga, namun, dan meskipun demikian.",
+    "Argumen yang kuat menghindari sesat pikir dan tidak menyerang pribadi lawan bicara.",
+    "Peta cita-cita membantu siswa kelas IX merencanakan pilihan SMA/SMK/MA secara matang."
+  ],
+  "tahukahKamu": "Banyak siswa sukses karena menggabungkan minat pribadi, bakat yang diasah, informasi peluang kerja, serta restu dan diskusi terbuka bersama orang tua sejak kelas IX.",
+  "rangkuman": [
+    "Teks argumentasi menyampaikan pendapat (tesis) yang diperkuat alasan logis dan bukti pendukung.",
+    "Membedakan fakta dan opini adalah kunci agar kita tidak mudah terkecoh oleh informasi sepihak.",
+    "Bahasa argumentasi memanfaatkan konjungsi kausalitas dan pertentangan secara santun.",
+    "Peta cita-cita yang spesifik, terukur, dan realistis memudahkan transisi dari SMP menuju jenjang SMA/SMK/MA."
+  ],
+  "gambar": [
+    {
+      "id": "bindo-bab-6-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "alt": "Ilustrasi dan skema konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Bahasa Indonesia grade 9 topic Menyusun Argumen Logis dan Peta Cita-Cita, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 6 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Bahasa Indonesia",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 6 Bahasa Indonesia kita belajar menyusun argumen logis dan merencanakan masa depan. Sebentar lagi kamu lulus dari kelas sembilan dan memilih langkah baru ke SMA, SMK, atau MA. Mari berlatih membedakan fakta dan opini agar pendapatmu kuat, santun, dan meyakinkan!",
+  "pilgan": [
+    {
+      "id": "bindo-bab-6-sub-1-pg-01",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Ciri utama yang membedakan teks argumentasi dengan teks cerita fiksi adalah ....",
+      "pilihan": {
+        "A": "keberadaan pendapat yang didukung alasan logis dan bukti nyata",
+        "B": "penggunaan tokoh hewan yang dapat berbicara",
+        "C": "adanya alur misteri tanpa penyelesaian",
+        "D": "penulisan dalam bentuk bait dan rima terikat"
+      },
+      "kunci": "A",
+      "pembahasan": "Teks argumentasi dibangun di atas tesis, alasan logis, serta fakta/bukti pendukung.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-02",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Pernyataan pendapat utama penulis pada paragraf pembuka teks argumentasi disebut ....",
+      "pilihan": {
+        "A": "dialog",
+        "B": "tesis",
+        "C": "orientasi",
+        "D": "epilog"
+      },
+      "kunci": "B",
+      "pembahasan": "Tesis menyatakan posisi atau gagasan pokok penulis yang akan dibuktikan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-03",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Manakah pernyataan berikut yang merupakan FAKTA?",
+      "pilihan": {
+        "A": "Belajar malam hari adalah cara belajar paling nyaman untuk semua pelajar.",
+        "B": "Profesi desainer grafis lebih keren daripada perawat.",
+        "C": "Masa pendidikan jenjang SMP di Indonesia umumnya ditempuh selama tiga tahun.",
+        "D": "Semua siswa kelas IX sebaiknya memilih sekolah yang dekat dengan mal."
+      },
+      "kunci": "C",
+      "pembahasan": "Lama studi SMP tiga tahun merupakan ketentuan nyata yang dapat diverifikasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-04",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Kata hubung (konjungsi) kausalitas yang biasa dipakai dalam paragraf argumentasi adalah ....",
+      "pilihan": {
+        "A": "dan, serta, atau",
+        "B": "lalu, kemudian, setelah itu",
+        "C": "seperti, bagaikan, laksana",
+        "D": "karena, sebab, oleh karena itu"
+      },
+      "kunci": "D",
+      "pembahasan": "Konjungsi kausalitas menghubungkan alasan (sebab) dengan simpulan (akibat).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-05",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Perhatikan kalimat: \"Menurut saya, program magang di SMK sangat bermanfaat untuk melatih kemandirian siswa.\" Kalimat tersebut tergolong ....",
+      "pilihan": {
+        "A": "opini",
+        "B": "fakta statistik",
+        "C": "kalimat perintah",
+        "D": "kalimat tanya"
+      },
+      "kunci": "A",
+      "pembahasan": "Frasa \"menurut saya\" dan penilaian \"sangat bermanfaat\" menandakan opini.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-06",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Agar sebuah opini lebih meyakinkan saat berdiskusi dengan orang tua tentang pilihan sekolah, hal yang perlu ditambahkan adalah ....",
+      "pilihan": {
+        "A": "suara yang semakin keras dan emosi tinggi",
+        "B": "informasi akurat tentang kurikulum, biaya, dan prospek jurusan",
+        "C": "ancaman tidak mau berangkat sekolah",
+        "D": "alasan ikut-ikutan teman dekat semata"
+      },
+      "kunci": "B",
+      "pembahasan": "Data konkret membuat orang tua melihat kesiapan dan keseriusan rencana belajar anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-07",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Bagian penutup teks argumentasi berfungsi untuk ....",
+      "pilihan": {
+        "A": "memperkenalkan tokoh baru yang tidak relevan",
+        "B": "membuat pembaca bingung dengan topik berbeda",
+        "C": "menegaskan ulang tesis serta merangkum pokok argumen",
+        "D": "menghapus seluruh bukti yang telah dipaparkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Simpulan merangkum argumen utama dan menegaskan kembali pendapat penulis.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-08",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Contoh tanggapan sanggahan yang paling santun dalam diskusi kelas adalah ....",
+      "pilihan": {
+        "A": "Pendapatmu tidak masuk akal dan asal bicara saja!",
+        "B": "Kamu tidak pantas berbicara di depan kelas hari ini.",
+        "C": "Tutup saja bukumu karena jawabanku pasti benar.",
+        "D": "Saya menghargai pandangan tersebut, namun berdasarkan survei sekolah hasilnya berbeda."
+      },
+      "kunci": "D",
+      "pembahasan": "Tanggapan santun menghormati pembicara dan fokus pada perbedaan data/alasan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-09",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (sedang).",
+      "soal": "Berikut ini yang BUKAN merupakan bukti pendukung yang valid dalam teks argumentasi adalah ....",
+      "pilihan": {
+        "A": "rumor tanpa sumber jelas dari komentar anonim",
+        "B": "data resmi dari Badan Pusat Statistik",
+        "C": "hasil wawancara dengan guru bimbingan konseling",
+        "D": "fakta pengalaman praktik lapangan terverifikasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Rumor anonim tidak dapat dipertanggungjawabkan kebenarannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-10",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (sedang).",
+      "soal": "Pernyataan: \"Membaca buku 20 menit setiap hari meningkatkan perbendaharaan kosakata; oleh karena itu, pojok baca kelas perlu diaktifkan kembali.\" Konjungsi \"oleh karena itu\" menyatakan hubungan ....",
+      "pilihan": {
+        "A": "pertentangan",
+        "B": "sebab-akibat / penyimpulan",
+        "C": "pilihan",
+        "D": "urutan tempat"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Oleh karena itu\" menarik simpulan logis dari pernyataan sebelumnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-11",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (sedang).",
+      "soal": "Menyanggah pendapat orang lain dengan cara mengejek penampilan atau latar belakangnya merupakan contoh ....",
+      "pilihan": {
+        "A": "argumen deduktif kuat",
+        "B": "verifikasi data ilmiah",
+        "C": "kesalahan berpikir (menyerang pribadi)",
+        "D": "metode wawancara terstruktur"
+      },
+      "kunci": "C",
+      "pembahasan": "Menyerang pribadi (ad hominem) bukan argumen logis dan melanggar etika diskusi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-12",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (sedang).",
+      "soal": "Dalam menyusun peta cita-cita, huruf \"M\" (Measurable / Terukur) pada prinsip SMART berarti ....",
+      "pilihan": {
+        "A": "tujuan harus dirahasiakan dari guru",
+        "B": "tujuan boleh berubah setiap jam",
+        "C": "tujuan tidak memerlukan jadwal belajar",
+        "D": "keberhasilan dapat dinilai dengan indikator jelas seperti target nilai atau karya"
+      },
+      "kunci": "D",
+      "pembahasan": "Indikator terukur memudahkan evaluasi kemajuan belajar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-13",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Faktor yang paling bijak dipertimbangkan saat memilih antara SMA, SMK, atau MA adalah ....",
+      "pilihan": {
+        "A": "minat, bakat, rencana karier/kuliah, serta diskusi dengan orang tua dan guru BK",
+        "B": "warna seragam olahraga yang paling mencolok",
+        "C": "jumlah pengikut media sosial sekolah tersebut",
+        "D": "jarak sekolah dari tempat bermain gim daring"
+      },
+      "kunci": "A",
+      "pembahasan": "Pemilihan jenjang lanjutan harus berbasis potensi diri dan tujuan jangka panjang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-14",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Kalimat yang mengandung konjungsi pertentangan adalah ....",
+      "pilihan": {
+        "A": "Ia belajar giat sehingga meraih peringkat tiga besar.",
+        "B": "Meskipun biaya kursus terbatas, ia tetap tekun berlatih lewat modul gratis perpustakaan.",
+        "C": "Rina mendaftar ekstrakurikuler KIR karena menyukai penelitian IPA.",
+        "D": "Kami menyusun jadwal piket dan daftar tugas kelompok."
+      },
+      "kunci": "B",
+      "pembahasan": "Kata \"meskipun\" menunjukkan hubungan pertentangan atau konsesif.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-15",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (sedang).",
+      "soal": "Perhatikan kutipan: \"Di era digital, penguasaan literasi keuangan penting sejak SMP. Survei menunjukkan banyak remaja mudah tergoda promo belanja daring. Jika dilatih menabung sejak dini, mereka lebih bijak mengelola uang saku.\" Gagasan utama paragraf tersebut adalah ....",
+      "pilihan": {
+        "A": "promo belanja daring selalu merugikan toko fisik",
+        "B": "semua remaja dilarang memiliki rekening bank",
+        "C": "pentingnya penguasaan literasi keuangan sejak bangku SMP",
+        "D": "uang saku pelajar harus dinaikkan setiap bulan"
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat pertama menjadi kalimat utama (deduktif) yang dijelaskan oleh dua kalimat berikutnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-16",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Salah satu manfaat menulis teks argumentasi bagi pelajar kelas IX adalah ....",
+      "pilihan": {
+        "A": "membiasakan memaksakan kehendak kepada teman",
+        "B": "menghindari semua kegiatan membaca buku",
+        "C": "mempercepat penyebaran berita gosip",
+        "D": "melatih pola pikir kritis, terstruktur, dan berbasis bukti"
+      },
+      "kunci": "D",
+      "pembahasan": "Menulis argumentasi menuntut analisis masalah, pemilihan bukti, dan penyusunan penalaran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-17",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (sedang).",
+      "soal": "Manakah kalimat berikut yang merupakan rekomendasi/ajakan logis pada simpulan teks argumentasi?",
+      "pilihan": {
+        "A": "Oleh sebab itu, sekolah dan orang tua perlu mendampingi siswa kelas IX mengenali minatnya sejak semester genap.",
+        "B": "Kemarin hari Senin cuaca di Kecamatan Porong cukup cerah.",
+        "C": "Gedung aula sekolah memiliki empat belas jendela kaca.",
+        "D": "Buku paket Bahasa Indonesia terdiri atas enam bab."
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat A berisi saran konkret yang merujuk pada penegasan ulang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-18",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Apabila sebuah paragraf hanya berisi klaim \"Pasti berhasil!\" tanpa data atau alasan pendukung, paragraf tersebut tergolong ....",
+      "pilihan": {
+        "A": "argumen yang sangat kuat",
+        "B": "argumen lemah karena tidak disertai bukti",
+        "C": "laporan observasi lengkap",
+        "D": "kutipan jurnal ilmiah"
+      },
+      "kunci": "B",
+      "pembahasan": "Klaim kosong tanpa penalaran dan bukti tidak cukup meyakinkan pembaca kritis.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-19",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (mudah).",
+      "soal": "Siapakah narasumber di sekolah yang paling tepat diajak berkonsultasi mengenai pemetaan minat dan pemilihan jurusan selepas SMP?",
+      "pilihan": {
+        "A": "petugas keamanan gerbang",
+        "B": "pedagang alat tulis luar sekolah",
+        "C": "guru Bimbingan dan Konseling (BK) serta wali kelas",
+        "D": "pengunjung tamu yang baru datang"
+      },
+      "kunci": "C",
+      "pembahasan": "Guru BK dan wali kelas memahami rekam belajar serta pemetaan minat bakat siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-6-sub-1-pg-20",
+      "indikator": "Menguasai konsep Menyusun Argumen Logis dan Peta Cita-Cita (sedang).",
+      "soal": "Kalimat tesis yang jelas dan terarah untuk topik \"Pengelolaan Waktu Belajar\" adalah ....",
+      "pilihan": {
+        "A": "Waktu itu ada pagi, siang, sore, dan malam.",
+        "B": "Jam dinding di kelas sembilan berwarna putih.",
+        "C": "Banyak siswa suka menonton film saat hari libur.",
+        "D": "Membuat jadwal belajar harian yang seimbang terbukti membantu siswa lebih siap menghadapi asesmen akhir."
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat D menyatakan sikap/pendapat yang tegas dan dapat dibuktikan dengan alasan logis.",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-bab-6-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian teks argumentasi dan tujuan utamanya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Teks argumentasi adalah teks yang memuat pendapat atau sikap penulis disertai alasan logis, fakta, dan bukti nyata. Tujuannya untuk meyakinkan pembaca secara rasional dan santun.",
+      "pedoman": "Pengertian (5), tujuan (5)."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan tiga bagian struktur teks argumentasi secara berurutan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Pendahuluan (tesis), 2) Badan argumen (alasan dan bukti pendukung), 3) Simpulan (penegasan ulang).",
+      "pedoman": "Tiga bagian berurutan tepat (10)."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan fakta dan opini serta tuliskan masing-masing satu contoh kalimat!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Fakta adalah kenyataan yang dapat dibuktikan (contoh: Indonesia merdeka pada 17 Agustus 1945). Opini adalah pendapat pribadi yang masih dapat diperdebatkan (contoh: Menurut saya, belajar kelompok lebih efektif daripada belajar sendiri).",
+      "pedoman": "Perbedaan (4), dua contoh akurat (6)."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 contoh konjungsi kausalitas yang lazim digunakan dalam teks argumentasi!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena, sebab, oleh karena itu, sehingga (juga benar: akibatnya, maka dari itu).",
+      "pedoman": "Setiap konjungsi tepat bernilai 2,5 poin."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan kepanjangan atau arti 5 unsur prinsip SMART dalam menyusun peta cita-cita!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Spesifik (jelas), Measurable (terukur), Achievable (dapat dicapai), Relevant (sesuai tujuan), dan Time-bound (berbatas waktu).",
+      "pedoman": "Setiap unsur benar bernilai 2 poin."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 2 contoh bukti pendukung yang dapat dipercaya dalam teks argumentasi!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Data statistik dari lembaga resmi, hasil pengamatan/survei, pendapat ahli/guru, atau kutipan buku tepercaya.",
+      "pedoman": "Minimal 2 contoh valid (10)."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa dalam berdiskusi kita tidak boleh menyerang pribadi lawan bicara?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena menyerang pribadi tidak membuktikan kebenaran gagasan (termasuk sesat pikir), merusak suasana diskusi, dan melanggar etika kesantunan.",
+      "pedoman": "Alasan logis dan etis jelas (10)."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": false,
+      "soal": "Susunlah satu kalimat sanggahan yang santun terhadap pendapat: \"Siswa SMP tidak perlu membuat jadwal belajar karena membosankan.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: \"Saya memahami kekhawatiran bahwa jadwal yang terlalu kaku terasa membosankan, namun jadwal yang fleksibel justru memberi waktu istirahat teratur tanpa menumpuk tugas.\"",
+      "pedoman": "Santun (5), ada alasan logis (5)."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": false,
+      "soal": "Tulislah satu paragraf argumentasi (4–5 kalimat) tentang alasan pilihanmu melanjutkan ke SMA, SMK, atau MA selepas lulus SMP!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Penilaian berdasarkan adanya tesis pilihan sekolah, minimal 2 alasan logis/fakta pendukung, konjungsi yang tepat, dan bahasa baku.",
+      "pedoman": "Tesis (3), alasan logis (4), kebahasaan baku (3)."
+    },
+    {
+      "id": "bindo-bab-6-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Menyusun Argumen Logis dan Peta Cita-Cita.",
+      "tipeTulisKembali": false,
+      "soal": "Sebutkan 3 langkah konkret yang akan kamu lakukan dalam 3 bulan ke depan untuk mewujudkan cita-citamu!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: rutin belajar latihan soal 30 menit per hari, berkonsultasi dengan guru BK/orang tua tentang sekolah tujuan, dan mencari informasi resmi syarat pendaftaran.",
+      "pedoman": "Tiga langkah spesifik dan realistis (10)."
+    }
+  ]
+}

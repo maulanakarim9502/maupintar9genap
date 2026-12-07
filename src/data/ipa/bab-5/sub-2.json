@@ -1,0 +1,581 @@
+{
+  "key": "ipa/bab-5/sub-2",
+  "mapelId": "ipa",
+  "mapel": "Ilmu Pengetahuan Alam (IPA)",
+  "babNo": 5,
+  "babJudul": "Reaksi-Reaksi Kimia dan Dinamikanya",
+  "subBabNo": 2,
+  "subBabJudul": "Asam, Basa, Indikator, dan Faktor Laju Reaksi",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemahaman IPA Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu membedakan sifat asam-basa menggunakan indikator serta menganalisis faktor-faktor yang memengaruhi laju reaksi kimia."
+  ],
+  "atp": [
+    "Membedakan sifat larutan asam, basa, dan netral berdasarkan skala pH serta perubahan warna lakmus.",
+    "Menjelaskan contoh indikator alami dan reaksi netralisasi dalam kehidupan sehari-hari.",
+    "Menganalisis pengaruh suhu, luas permukaan, konsentrasi, dan katalis terhadap laju reaksi."
+  ],
+  "petaBab": [
+    {
+      "subBab": "5.2 Asam, Basa, Indikator, dan Faktor Laju Reaksi",
+      "cp": "Elemen Pemahaman IPA Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu membedakan sifat asam-basa menggunakan indikator serta menganalisis faktor-faktor yang memengaruhi laju reaksi kimia.",
+      "tujuan": "Membedakan sifat larutan asam, basa, dan netral berdasarkan skala pH serta perubahan warna lakmus."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Asam",
+      "arti": "Zat yang melepaskan ion H⁺ dalam air, memiliki pH < 7, dan memerahkan lakmus biru.",
+      "contohKalimat": "Air perasan jeruk nipis dan cuka dapur bersifat asam."
+    },
+    {
+      "istilah": "Basa",
+      "arti": "Zat yang melepaskan ion OH⁻ dalam air, memiliki pH > 7, terasa licin, dan membirukan lakmus merah.",
+      "contohKalimat": "Air sabun dan obat maag (antasida) bersifat basa."
+    },
+    {
+      "istilah": "Skala pH",
+      "arti": "Ukuran derajat keasaman larutan dari 0 hingga 14 dengan titik netral pH = 7.",
+      "contohKalimat": "Air murni memiliki nilai pH tepat 7."
+    },
+    {
+      "istilah": "Indikator",
+      "arti": "Zat yang mengalami perubahan warna berbeda saat dicelupkan ke larutan asam atau basa.",
+      "contohKalimat": "Ekstrak kunyit dan kubis ungu dapat menjadi indikator alami."
+    },
+    {
+      "istilah": "Netralisasi",
+      "arti": "Reaksi antara asam dan basa yang menghasilkan garam dan air.",
+      "contohKalimat": "Antasida menetralkan kelebihan asam lambung di perut."
+    },
+    {
+      "istilah": "Katalis",
+      "arti": "Zat yang mempercepat laju reaksi kimia tanpa ikut habis bereaksi.",
+      "contohKalimat": "Enzim amilase di air liur bekerja sebagai biokatalis."
+    }
+  ],
+  "pemantik": [
+    "Mengapa dokter memberikan obat maag yang bersifat basa saat asam lambung naik?",
+    "Mengapa gula pasir halus lebih cepat larut dalam teh panas dibanding gula batu dalam air dingin?",
+    "Bagaimana cara mengetahui sifat asam atau basa suatu larutan di laboratorium tanpa mencicipinya?"
+  ],
+  "pengertian": {
+    "definisi": "Asam dan basa adalah dua golongan senyawa kimia penting yang dibedakan oleh nilai pH serta kemampuannya melepaskan ion H⁺ (asam) atau OH⁻ (basa). Sementara itu, laju reaksi menyatakan seberapa cepat reaktan berubah menjadi produk per satuan waktu.",
+    "contoh": [
+      "Asam di rumah: cuka (asam asetat), jeruk (asam sitrat), aki kendaraan (asam sulfat).",
+      "Basa di rumah: sabun mandi, detergen, soda kue, dan obat maag (magnesium hidroksida).",
+      "Laju reaksi: memotong kentang lebih kecil agar cepat matang saat dimasak, menyimpan ikan bandeng di kulkas agar tidak cepat membusuk."
+    ],
+    "penerapan": "Petani tambak di Sidoarjo rutin memeriksa pH air tambak (ideal sekitar 7,5–8,5) agar ikan bandeng dan udang tumbuh sehat, serta memberi kapur pertanian jika air terlalu asam.",
+    "kaitanKonsep": "Melanjutkan pengenalan ciri dan jenis reaksi kimia pada Sub Bab 5.1."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Perbandingan Sifat Asam, Netral, dan Basa"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ciri Larutan Asam, Netral, dan Basa",
+      "kolom": [
+        "Ciri",
+        "Asam",
+        "Netral",
+        "Basa"
+      ],
+      "baris": [
+        [
+          "Nilai pH",
+          "< 7 (0 – 6,9)",
+          "= 7",
+          "> 7 (7,1 – 14)"
+        ],
+        [
+          "Lakmus Merah",
+          "Tetap merah",
+          "Tetap merah",
+          "Berubah biru"
+        ],
+        [
+          "Lakmus Biru",
+          "Berubah merah",
+          "Tetap biru",
+          "Tetap biru"
+        ],
+        [
+          "Sifat / Rasa*",
+          "Masam, korosif",
+          "Tawar (air murni)",
+          "Pahit, licin, kaustik"
+        ],
+        [
+          "Contoh",
+          "Cuka, jeruk, HCl",
+          "Air murni, larutan garam",
+          "Sabun, soda kue, NaOH"
+        ]
+      ]
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "*Peringatan keselamatan: bahan kimia di laboratorium TIDAK BOLEH dicicipi atau disentuh langsung dengan tangan kosong. Selalu gunakan kertas lakmus, indikator universal, atau pH meter."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Empat Faktor yang Mempercepat Laju Reaksi"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Suhu: menaikkan suhu memperbesar energi kinetik partikel sehingga tumbukan lebih sering dan cepat.",
+        "Luas permukaan bidang sentuh: serbuk/potongan kecil memiliki luas permukaan lebih besar daripada bongkahan sehingga reaksi lebih cepat.",
+        "Konsentrasi: larutan yang lebih pekat mengandung lebih banyak partikel per satuan volume sehingga peluang tumbukan meningkat.",
+        "Katalis: menurunkan energi aktivasi reaksi sehingga proses berlangsung lebih cepat tanpa katalis habis terpakai."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Indikator Alami dari Dapur",
+      "isi": "Ekstrak kunyit berwarna kuning cerah dalam larutan asam dan berubah menjadi merah kecokelatan (jingga tua) dalam larutan basa. Ekstrak kubis ungu berubah merah muda di asam dan hijau-kebiruan di basa."
+    }
+  ],
+  "hafalkan": [
+    "Asam: pH < 7, melepaskan ion H⁺, memerahkan lakmus biru.",
+    "Basa: pH > 7, melepaskan ion OH⁻, membirukan lakmus merah.",
+    "Netral: pH = 7, tidak mengubah warna kertas lakmus merah maupun biru.",
+    "Reaksi netralisasi: Asam + Basa → Garam + Air.",
+    "Ekstrak kunyit berwarna kuning di asam dan merah kecokelatan di basa.",
+    "Empat faktor laju reaksi: suhu, luas permukaan, konsentrasi, dan katalis."
+  ],
+  "tahukahKamu": "Menyimpan makanan di lemari es (kulkas) memperlambat reaksi pembusukan oleh bakteri karena suhu rendah menurunkan laju reaksi kimia!",
+  "rangkuman": [
+    "Larutan dibedakan menjadi asam (pH < 7), netral (pH = 7), dan basa (pH > 7) menggunakan indikator yang aman.",
+    "Reaksi netralisasi antara asam dan basa menghasilkan garam dan air, bermanfaat pada obat maag maupun pengapuran tanah/tambak.",
+    "Laju reaksi dipengaruhi oleh suhu, luas permukaan bidang sentuh, konsentrasi zat, dan keberadaan katalis.",
+    "Pemahaman laju reaksi membantu kita memasak lebih efisien dan mengawetkan bahan makanan lebih lama."
+  ],
+  "gambar": [
+    {
+      "id": "ipa-bab-5-sub-2-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "alt": "Ilustrasi dan skema konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Ilmu Pengetahuan Alam (IPA) grade 9 topic Asam, Basa, Indikator, dan Faktor Laju Reaksi, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 5 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Ilmu Pengetahuan Alam (IPA)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di sub bab ini kita belajar asam, basa, indikator pH, dan empat faktor laju reaksi. Ingat cara mudah menghafal lakmus: aSAM meMERAHkan, baSA memBIRUkan! Ayo pelajari juga mengapa suhu dan ukuran partikel sangat memengaruhi cepat lambatnya suatu reaksi kimia.",
+  "pilgan": [
+    {
+      "id": "ipa-bab-5-sub-2-pg-01",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Sebuah larutan mengubah kertas lakmus biru menjadi merah dan memiliki pH = 3. Larutan tersebut bersifat ....",
+      "pilihan": {
+        "A": "asam",
+        "B": "basa",
+        "C": "netral",
+        "D": "garam murni"
+      },
+      "kunci": "A",
+      "pembahasan": "pH < 7 dan memerahkan lakmus biru adalah ciri khas larutan asam.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-02",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Larutan air sabun dicelupkan ke kertas lakmus merah. Perubahan warna yang terjadi adalah ....",
+      "pilihan": {
+        "A": "tetap merah",
+        "B": "berubah menjadi biru",
+        "C": "berubah menjadi hitam",
+        "D": "kertas menjadi bening"
+      },
+      "kunci": "B",
+      "pembahasan": "Air sabun bersifat basa sehingga membirukan kertas lakmus merah.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-03",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Rentang nilai pH untuk larutan yang bersifat basa adalah ....",
+      "pilihan": {
+        "A": "pH < 7",
+        "B": "pH = 7",
+        "C": "pH > 7 hingga 14",
+        "D": "pH = 0"
+      },
+      "kunci": "C",
+      "pembahasan": "Skala pH basa berada di atas 7 sampai 14.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-04",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Produk yang dihasilkan dari reaksi netralisasi antara asam dan basa adalah ....",
+      "pilihan": {
+        "A": "api dan asap",
+        "B": "oksigen dan karbon",
+        "C": "minyak dan gas metana",
+        "D": "garam dan air"
+      },
+      "kunci": "D",
+      "pembahasan": "Persamaan umum netralisasi: Asam + Basa → Garam + Air.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-05",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (sedang).",
+      "soal": "Mengapa petani tambak di pesisir menaburkan kapur (bersifat basa) ketika air tambak terlalu asam setelah hujan deras?",
+      "pilihan": {
+        "A": "Untuk menetralkan keasaman air tambak agar pH kembali ideal",
+        "B": "Untuk membuat air tambak semakin asam",
+        "C": "Untuk membekukan air tambak menjadi es",
+        "D": "Untuk menghilangkan seluruh oksigen dalam air"
+      },
+      "kunci": "A",
+      "pembahasan": "Kapur bersifat basa sehingga menetralkan kelebihan asam di air tambak.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-06",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Bahan dapur berikut yang dapat digunakan sebagai indikator alami asam-basa adalah ....",
+      "pilihan": {
+        "A": "garam dapur dan pasir",
+        "B": "ekstrak kunyit dan kubis ungu",
+        "C": "minyak goreng dan air keran",
+        "D": "tepung terigu dan gula putih"
+      },
+      "kunci": "B",
+      "pembahasan": "Kunyit dan kubis ungu mengandung pigmen alami yang berubah warna sesuai pH.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-07",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (sedang).",
+      "soal": "Dalam pengujian laboratorium, ekstrak kunyit yang diteteskan ke larutan air kapur (basa) akan berubah warna menjadi ....",
+      "pilihan": {
+        "A": "biru muda",
+        "B": "bening tak berwarna",
+        "C": "merah kecokelatan / jingga tua",
+        "D": "putih susu"
+      },
+      "kunci": "C",
+      "pembahasan": "Kurkumin pada kunyit berwarna kuning di asam/netral dan merah kecokelatan di basa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-08",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Cara paling aman untuk mengetahui apakah suatu cairan tak dikenal di laboratorium bersifat asam atau basa adalah ....",
+      "pilihan": {
+        "A": "mencicipinya sedikit di ujung lidah",
+        "B": "menghirup uapnya sedalam mungkin",
+        "C": "menggosokkannya ke punggung tangan",
+        "D": "mengujinya dengan kertas lakmus atau pH meter"
+      },
+      "kunci": "D",
+      "pembahasan": "Bahan kimia korosif/kaustik berbahaya jika dicicipi atau disentuh; selalu gunakan indikator.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-09",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Zat yang mempercepat laju reaksi kimia tanpa ikut habis bereaksi disebut ....",
+      "pilihan": {
+        "A": "katalis",
+        "B": "reaktan",
+        "C": "pelarut",
+        "D": "endapan"
+      },
+      "kunci": "A",
+      "pembahasan": "Katalis menurunkan energi aktivasi reaksi dan dapat diperoleh kembali di akhir reaksi.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-10",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Satu gram tablet vitamin C dalam bentuk serbuk lebih cepat bereaksi dalam air dibanding satu gram tablet utuh. Faktor laju reaksi yang berpengaruh adalah ....",
+      "pilihan": {
+        "A": "suhu air",
+        "B": "luas permukaan bidang sentuh",
+        "C": "warna gelas",
+        "D": "tekanan udara luar"
+      },
+      "kunci": "B",
+      "pembahasan": "Serbuk memiliki luas permukaan sentuh lebih besar sehingga tumbukan partikel lebih sering.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-11",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Menyimpan potongan ikan bandeng segar di dalam kulkas bertujuan untuk ....",
+      "pilihan": {
+        "A": "menambah konsentrasi garam secara otomatis",
+        "B": "memperbesar luas permukaan ikan",
+        "C": "memperlambat laju reaksi pembusukan dengan menurunkan suhu",
+        "D": "mengubah sifat ikan menjadi asam kuat"
+      },
+      "kunci": "C",
+      "pembahasan": "Suhu rendah menurunkan energi kinetik partikel dan memperlambat aktivitas mikroba pembusuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-12",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (sedang).",
+      "soal": "Pita magnesium dimasukkan ke dalam dua gelas: Gelas X berisi HCl 0,5 M dan Gelas Y berisi HCl 2 M pada suhu sama. Reaksi yang lebih cepat terjadi pada ....",
+      "pilihan": {
+        "A": "Gelas X karena lebih encer",
+        "B": "keduanya sama cepat",
+        "C": "tidak ada reaksi di kedua gelas",
+        "D": "Gelas Y karena konsentrasi HCl lebih tinggi"
+      },
+      "kunci": "D",
+      "pembahasan": "Konsentrasi lebih tinggi (2 M > 0,5 M) berarti partikel pereaksi lebih rapat dan tumbukan lebih sering.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-13",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (sedang).",
+      "soal": "Contoh asam yang berperan membantu pencernaan dan membunuh kuman di lambung manusia adalah ....",
+      "pilihan": {
+        "A": "asam klorida (HCl)",
+        "B": "natrium hidroksida (NaOH)",
+        "C": "amonia (NH₃)",
+        "D": "kalium hidroksida (KOH)"
+      },
+      "kunci": "A",
+      "pembahasan": "Lambung secara alami menghasilkan asam klorida (HCl).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-14",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Jika kertas lakmus merah tetap merah dan lakmus biru tetap biru saat dicelupkan ke larutan Z, maka larutan Z bersifat ....",
+      "pilihan": {
+        "A": "asam kuat",
+        "B": "netral (pH sekitar 7)",
+        "C": "basa kuat",
+        "D": "korosif tinggi"
+      },
+      "kunci": "B",
+      "pembahasan": "Larutan netral tidak mengubah warna kedua jenis kertas lakmus.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-15",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Contoh obat yang memanfaatkan prinsip netralisasi untuk meredakan sakit maag adalah ....",
+      "pilihan": {
+        "A": "vitamin C dosis tinggi",
+        "B": "cuka apel murni",
+        "C": "antasida (mengandung magnesium hidroksida)",
+        "D": "sirup perasa jeruk asam"
+      },
+      "kunci": "C",
+      "pembahasan": "Antasida bersifat basa lemah yang menetralkan kelebihan HCl di lambung.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-16",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Manakah pasangan larutan yang KEDUANYA bersifat asam?",
+      "pilihan": {
+        "A": "Air sabun dan soda kue",
+        "B": "Air kapur dan obat maag",
+        "C": "Detergen dan pasta gigi",
+        "D": "Cuka dapur dan air perasan lemon"
+      },
+      "kunci": "D",
+      "pembahasan": "Cuka mengandung asam asetat dan lemon mengandung asam sitrat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-17",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (sedang).",
+      "soal": "Enzim amilase dalam air liur yang membantu mempercepat pemecahan amilum menjadi gula sederhana berperan sebagai ....",
+      "pilihan": {
+        "A": "biokatalis",
+        "B": "indikator pH",
+        "C": "asam kuat",
+        "D": "pendingin suhu"
+      },
+      "kunci": "A",
+      "pembahasan": "Enzim adalah katalis biologis (biokatalis) dalam tubuh makhluk hidup.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-18",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Dua gelas berisi air dengan volume sama: Gelas A bersuhu 80 °C dan Gelas B bersuhu 20 °C. Jika masing-masing diberi 1 sendok gula pasir, maka ....",
+      "pilihan": {
+        "A": "gula di Gelas B lebih cepat larut",
+        "B": "gula di Gelas A lebih cepat larut karena energi kinetik partikel lebih tinggi",
+        "C": "gula tidak dapat larut di Gelas A",
+        "D": "suhu tidak berpengaruh pada pelarutan"
+      },
+      "kunci": "B",
+      "pembahasan": "Suhu tinggi mempercepat gerak molekul air dan mempercepat tumbukan dengan partikel gula.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-19",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (sedang).",
+      "soal": "Larutan P memiliki pH 2 dan larutan Q memiliki pH 5. Pernyataan yang benar adalah ....",
+      "pilihan": {
+        "A": "larutan Q lebih asam daripada P",
+        "B": "keduanya bersifat basa",
+        "C": "larutan P lebih asam daripada Q",
+        "D": "larutan P bersifat netral"
+      },
+      "kunci": "C",
+      "pembahasan": "Semakin kecil nilai pH (mendekati 0), semakin kuat sifat keasamannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipa-bab-5-sub-2-pg-20",
+      "indikator": "Menguasai konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi (mudah).",
+      "soal": "Sifat \"korosif\" pada asam kuat seperti air aki (asam sulfat) artinya dapat ....",
+      "pilihan": {
+        "A": "melembutkan kulit tangan",
+        "B": "menghilangkan rasa haus",
+        "C": "membuat besi tidak pernah berkarat",
+        "D": "merusak jaringan kulit dan mengikis logam"
+      },
+      "kunci": "D",
+      "pembahasan": "Zat korosif berbahaya bagi jaringan hidup dan mampu merusak logam.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipa-bab-5-sub-2-ur-01",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 perbedaan sifat larutan asam dan basa!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Asam: pH < 7, melepaskan ion H⁺, memerahkan lakmus biru (rasa masam). Basa: pH > 7, melepaskan ion OH⁻, membirukan lakmus merah (terasa licin).",
+      "pedoman": "Tiga perbedaan akurat (10)."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-02",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan masing-masing 2 contoh larutan asam, basa, dan netral di sekitar rumah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Asam: cuka, jeruk nipis. Basa: air sabun, obat maag/soda kue. Netral: air murni, larutan garam dapur.",
+      "pedoman": "Enam contoh tepat (10)."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-03",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali persamaan umum reaksi netralisasi dan berikan 1 contoh penerapannya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Asam + Basa → Garam + Air. Contoh: minum antasida (basa) untuk menetralkan kelebihan asam lambung, atau pengapuran tanah/tambak yang asam.",
+      "pedoman": "Persamaan (5), contoh (5)."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-04",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 faktor yang memengaruhi laju reaksi kimia!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Suhu, 2) Luas permukaan bidang sentuh, 3) Konsentrasi zat pereaksi, 4) Katalis.",
+      "pedoman": "Setiap faktor benar bernilai 2,5 poin."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-05",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian katalis beserta satu contohnya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Katalis adalah zat yang mempercepat laju reaksi tanpa ikut habis bereaksi. Contoh: enzim amilase pada air liur.",
+      "pedoman": "Pengertian (6), contoh (4)."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-06",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": true,
+      "soal": "Bagaimana perubahan warna ekstrak kunyit saat diteteskan ke larutan asam dan basa?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Di larutan asam berwarna kuning cerah; di larutan basa berubah menjadi merah kecokelatan (jingga tua).",
+      "pedoman": "Masing-masing 5 poin."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-07",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": false,
+      "soal": "Sebuah larutan diuji: lakmus merah berubah biru, lakmus biru tetap biru, dan pH meter menunjukkan angka 11. Simpulkan sifat larutan tersebut!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Larutan tersebut bersifat basa (cukup kuat) karena pH > 7 dan membirukan kertas lakmus merah.",
+      "pedoman": "Simpulan benar (5), alasan tepat (5)."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-08",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan mengapa ibu memotong daging atau kentang menjadi ukuran kecil sebelum dimasak ditinjau dari teori laju reaksi!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Potongan kecil memiliki luas permukaan bidang sentuh lebih besar sehingga transfer panas dan reaksi pematangan berlangsung lebih cepat.",
+      "pedoman": "Kaitan luas permukaan & laju reaksi jelas (10)."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-09",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa kita dilarang mencicipi bahan kimia tak dikenal di laboratorium untuk mengetahui sifat asam atau basanya?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena asam kuat bersifat korosif dan basa kuat bersifat kaustik/beracun yang dapat melukai mulut, tenggorokan, bahkan membahayakan nyawa.",
+      "pedoman": "Alasan keselamatan ilmiah tepat (10)."
+    },
+    {
+      "id": "ipa-bab-5-sub-2-ur-10",
+      "indikator": "Menjelaskan konsep Asam, Basa, Indikator, dan Faktor Laju Reaksi.",
+      "tipeTulisKembali": false,
+      "soal": "Urutkan larutan berikut dari yang paling asam ke yang paling basa: air murni (pH 7), cuka (pH 3), air sabun (pH 10), sari tomat (pH 4,5), soda api (pH 13)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Cuka (pH 3) → sari tomat (pH 4,5) → air murni (pH 7) → air sabun (pH 10) → soda api (pH 13).",
+      "pedoman": "Urutan tepat seluruhnya (10)."
+    }
+  ]
+}

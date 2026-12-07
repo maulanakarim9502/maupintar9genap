@@ -5,7 +5,6 @@ import {
   BookOpen,
   FileText,
   KeyRound,
-  Lock,
   Printer,
   ShieldCheck,
   Unlock,
@@ -159,8 +158,6 @@ export function BabDetailPage({
           </div>
           <div className="flex items-center gap-2 overflow-x-auto pb-1">
             {bab.subBab.map((s) => {
-              const k = `${mapel.id}/${bab.id}/${s.id}`;
-              const ready = isSubBabAvailable(k);
               const active = s.id === activeSubId;
               return (
                 <button
@@ -173,14 +170,11 @@ export function BabDetailPage({
                   className={`px-3 py-2 text-xs font-bold border-[3px] whitespace-nowrap shrink-0 flex items-center gap-1.5 cursor-pointer min-h-[42px] ${
                     active
                       ? 'bg-emerald-700 text-white border-emerald-950'
-                      : ready
-                        ? 'bg-slate-100 dark:bg-slate-800 border-slate-700 dark:border-slate-500 text-slate-900 dark:text-white hover:bg-emerald-50 dark:hover:bg-slate-700'
-                        : 'bg-slate-200/70 dark:bg-slate-900 border-slate-400 dark:border-slate-700 text-slate-500'
+                      : 'bg-slate-100 dark:bg-slate-800 border-slate-700 dark:border-slate-500 text-slate-900 dark:text-white hover:bg-emerald-50 dark:hover:bg-slate-700'
                   }`}
                 >
                   <span className="font-code">{s.no}.</span>
                   <span className="max-w-[200px] truncate">{s.judul}</span>
-                  {!ready && <Lock className="w-3 h-3" />}
                 </button>
               );
             })}
@@ -231,14 +225,12 @@ export function BabDetailPage({
         </div>
       ) : !content ? (
         <div className="block-panel p-8 text-center space-y-3">
-          <Lock className="w-10 h-10 mx-auto text-slate-400" />
+          <BookOpen className="w-10 h-10 mx-auto text-slate-400" />
           <h2 className="font-pixel text-base text-slate-900 dark:text-white">
-            Sub Bab Belum Dimuat
+            Gagal Memuat Sub Bab
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-300 max-w-lg mx-auto">
-            Sub bab ini sudah terpetakan pada <span className="font-code">kurikulum.json</span>{' '}
-            sesuai CP resmi. Penulisan materi lengkap, 20 soal PG, dan 10 soal uraian dapat
-            dilanjutkan pada tahap berikutnya (ketik <strong>LANJUT</strong> di AI Studio).
+            Data sub bab tidak ditemukan. Silakan kembali ke daftar mata pelajaran dan pilih ulang sub bab yang ingin dipelajari.
           </p>
         </div>
       ) : (

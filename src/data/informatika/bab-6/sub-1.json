@@ -1,0 +1,569 @@
+{
+  "key": "informatika/bab-6/sub-1",
+  "mapelId": "informatika",
+  "mapel": "Informatika",
+  "babNo": 6,
+  "babJudul": "Algoritma dan Pemrograman",
+  "subBabNo": 1,
+  "subBabJudul": "Modularisasi Program, Percabangan, dan Perulangan",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Algoritma dan Pemrograman Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu mengembangkan program modular sederhana (menggunakan fungsi/prosedur, percabangan, dan perulangan) serta menguji kebenarannya."
+  ],
+  "atp": [
+    "Menjelaskan manfaat modularisasi program (dekomposisi masalah menjadi fungsi/subprogram).",
+    "Membaca dan menyusun alur logika percabangan (if–else) dan perulangan (for/while) dalam pseudokode atau diagram alir.",
+    "Menelusuri hasil keluaran (tracing) dan menemukan kesalahan logika (debugging) pada program sederhana."
+  ],
+  "petaBab": [
+    {
+      "subBab": "6.1 Modularisasi Program, Percabangan, dan Perulangan",
+      "cp": "Elemen Algoritma dan Pemrograman Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu mengembangkan program modular sederhana (menggunakan fungsi/prosedur, percabangan, dan perulangan) serta menguji kebenarannya.",
+      "tujuan": "Menjelaskan manfaat modularisasi program (dekomposisi masalah menjadi fungsi/subprogram)."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Algoritma",
+      "arti": "Urutan langkah logis, jelas, dan terbatas untuk menyelesaikan suatu masalah.",
+      "contohKalimat": "Algoritma menghitung rata-rata nilai rapor ditulis sebelum pengkodean."
+    },
+    {
+      "istilah": "Modularisasi",
+      "arti": "Teknik memecah program besar menjadi bagian kecil (fungsi/prosedur) yang dapat dipakai ulang.",
+      "contohKalimat": "Modularisasi membuat kode lebih rapi dan mudah diperbaiki."
+    },
+    {
+      "istilah": "Variabel",
+      "arti": "Wadah bernama di memori komputer untuk menyimpan nilai data yang dapat berubah.",
+      "contohKalimat": "Variabel skor bertambah 10 setiap kali jawaban benar."
+    },
+    {
+      "istilah": "Percabangan",
+      "arti": "Struktur kontrol yang memilih aksi berbeda berdasarkan kondisi benar (true) atau salah (false).",
+      "contohKalimat": "Jika nilai ≥ 75 maka tampilkan Lulus, selain itu Remedial."
+    },
+    {
+      "istilah": "Perulangan (Loop)",
+      "arti": "Struktur kontrol untuk menjalankan perintah yang sama secara berulang sesuai syarat.",
+      "contohKalimat": "Perulangan mencetak nomor absen 1 sampai 32 secara otomatis."
+    },
+    {
+      "istilah": "Debugging",
+      "arti": "Proses mencari dan memperbaiki kesalahan (bug) pada algoritma atau kode program.",
+      "contohKalimat": "Siswa melakukan debugging saat hasil perkalian tidak sesuai."
+    }
+  ],
+  "pemantik": [
+    "Bayangkan kamu harus mencetak kartu ujian untuk 300 siswa: lebih cepat menulis perintah 300 kali atau memakai satu perulangan?",
+    "Mengapa tim pembuat aplikasi membagi pekerjaan menjadi modul login, modul kuis, dan modul cetak nilai?",
+    "Apa yang terjadi jika syarat berhenti pada perulangan while tidak pernah terpenuhi?"
+  ],
+  "pengertian": {
+    "definisi": "Modularisasi program adalah memecah suatu permasalahan pemrograman yang kompleks menjadi subprogram (fungsi/prosedur) yang lebih kecil, mandiri, dan dapat digunakan kembali. Bersama tiga struktur dasar—runtunan (sequence), percabangan (selection), dan perulangan (iteration)—modularisasi menghasilkan program yang bersih, efisien, dan mudah diuji.",
+    "contoh": [
+      "Fungsi hitungLuasPersegiPanjang(p, l) yang dipanggil berulang untuk menghitung luas beberapa ruang kelas.",
+      "Percabangan di mesin parkir otomatis: jika durasi ≤ 1 jam tarif Rp2.000, selain itu ditambah Rp1.000 per jam.",
+      "Perulangan pada gim blok: menggerakkan karakter maju 5 langkah untuk menaruh 5 balok berurutan."
+    ],
+    "penerapan": "Diterapkan pada bahasa visual (Scratch/Blockly) maupun bahasa teks (Python/JavaScript) untuk membuat kalkulator nilai, kuis interaktif, dan simulasi sains.",
+    "kaitanKonsep": "Berpijak pada empat pilar berpikir komputasional (dekomposisi, pengenalan pola, abstraksi, algoritma) dari kelas VII–VIII."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Tiga Struktur Dasar Algoritma"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Struktur Kontrol Pemrograman",
+      "kolom": [
+        "Struktur",
+        "Makna",
+        "Contoh Pseudokode"
+      ],
+      "baris": [
+        [
+          "Runtunan (Sequence)",
+          "Dijalankan baris demi baris secara berurutan",
+          "baca alas; baca tinggi; luas = 0.5 * alas * tinggi"
+        ],
+        [
+          "Percabangan (If–Else)",
+          "Memilih jalur eksekusi sesuai syarat logika",
+          "JIKA nilai >= 75 MAKA \"Tuntas\" LAINNYA \"Belajar Lagi\""
+        ],
+        [
+          "Perulangan (For / While)",
+          "Mengulang blok perintah sampai kondisi selesai",
+          "ULANGI i = 1 sampai 5: tampilkan i"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Fungsi (Function) dan Parameter"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Fungsi adalah blok kode bernama yang menerima masukan (parameter), memprosesnya, dan dapat mengembalikan hasil (return). Manfaat modularisasi meliputi: (1) kode tidak ditulis berulang-ulang (reusable), (2) lebih mudah dibaca dan dikerjakan secara tim, serta (3) proses debugging jauh lebih cepat karena kesalahan terlokalisasi di satu modul."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Simbol Dasar Flowchart (Diagram Alir)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Oval (Terminator): menandai Mulai (Start) dan Selesai (End).",
+        "Jajargenjang (Input/Output): membaca data masukan atau menampilkan hasil.",
+        "Persegi Panjang (Process): operasi perhitungan atau pengubahan nilai variabel.",
+        "Belah Ketupat (Decision): percabangan syarat Ya/Tidak (True/False)."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Waspada Infinite Loop!",
+      "isi": "Perulangan tanpa henti (infinite loop) terjadi bila kondisi berhenti tidak pernah tercapai—misalnya variabel penghitung lupa dinaikkan (i = i + 1). Hal ini dapat membuat program macet."
+    }
+  ],
+  "hafalkan": [
+    "Tiga struktur dasar algoritma: runtunan (sequence), percabangan (selection), dan perulangan (iteration).",
+    "Modularisasi memecah program besar menjadi fungsi/prosedur kecil agar rapi, reusable, dan mudah di-debug.",
+    "Simbol flowchart: oval (mulai/selesai), jajargenjang (input/output), persegi panjang (proses), belah ketupat (keputusan).",
+    "Operator logika: AND (benar jika keduanya benar), OR (benar jika minimal satu benar), NOT (membalik nilai).",
+    "Perulangan FOR cocok saat jumlah ulangan sudah pasti; WHILE cocok saat bergantung kondisi tertentu.",
+    "Debugging adalah proses melacak dan memperbaiki kesalahan sintaks maupun kesalahan logika."
+  ],
+  "tahukahKamu": "Istilah \"bug\" komputer populer pada tahun 1947 ketika tim insinyur Grace Hopper menemukan seekor ngengat sungguhan yang tersangkut di relai komputer Harvard Mark II!",
+  "rangkuman": [
+    "Algoritma yang baik tersusun jelas, terbatas, dan dapat ditulis dalam bahasa alami, pseudokode, atau flowchart.",
+    "Modularisasi dengan fungsi dan parameter membuat program besar lebih ringkas, kolaboratif, dan mudah dirawat.",
+    "Percabangan menangani pengambilan keputusan, sedangkan perulangan mengotomatiskan tugas berulang.",
+    "Tracing (menelusuri nilai variabel) membantu memastikan tidak ada bug logika maupun infinite loop."
+  ],
+  "gambar": [
+    {
+      "id": "informatika-bab-6-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "alt": "Ilustrasi dan skema konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Informatika grade 9 topic Modularisasi Program, Percabangan, dan Perulangan, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Informatika untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 6 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Informatika",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 6 Informatika kita mempelajari modularisasi program, percabangan, dan perulangan. Dengan memecah program besar menjadi fungsi-fungsi kecil, kode jadi lebih rapi dan gampang diperbaiki. Yuk latih logikamu menelusuri pseudokode dan simbol flowchart!",
+  "pilgan": [
+    {
+      "id": "informatika-bab-6-sub-1-pg-01",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Teknik memecah program besar menjadi bagian-bagian kecil berupa fungsi atau prosedur yang dapat dipakai ulang disebut ....",
+      "pilihan": {
+        "A": "modularisasi",
+        "B": "duplikasi",
+        "C": "enkripsi",
+        "D": "kompresi"
+      },
+      "kunci": "A",
+      "pembahasan": "Modularisasi (berbasis dekomposisi) membagi program menjadi modul/subprogram terkelola.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-02",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Simbol diagram alir (flowchart) yang digunakan untuk menyatakan percabangan keputusan (Ya/Tidak) adalah ....",
+      "pilihan": {
+        "A": "oval",
+        "B": "belah ketupat",
+        "C": "lingkaran penuh",
+        "D": "trapesium"
+      },
+      "kunci": "B",
+      "pembahasan": "Belah ketupat (decision) dipakai untuk memeriksa kondisi logika bercabang.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-03",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Perhatikan pseudokode: nilai = 82. JIKA nilai >= 80 MAKA cetak \"A\" LAINNYA cetak \"B\". Keluaran program tersebut adalah ....",
+      "pilihan": {
+        "A": "B",
+        "B": "82",
+        "C": "A",
+        "D": "tidak ada keluaran"
+      },
+      "kunci": "C",
+      "pembahasan": "Karena 82 >= 80 bernilai benar (true), program mencetak \"A\".",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-04",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Manakah yang termasuk manfaat utama penggunaan fungsi (subprogram) dalam pemrograman?",
+      "pilihan": {
+        "A": "Membuat ukuran kode menjadi sepuluh kali lebih panjang",
+        "B": "Mengharuskan penulisan ulang rumus yang sama di tiap baris",
+        "C": "Menyulitkan kerja sama tim pengembang",
+        "D": "Mempermudah pembacaan, pemakaian ulang (reusable), dan debugging"
+      },
+      "kunci": "D",
+      "pembahasan": "Fungsi mencegah pengulangan kode dan memudahkan pencarian kesalahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-05",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Simbol flowchart berbentuk jajargenjang berfungsi untuk ....",
+      "pilihan": {
+        "A": "membaca masukan (input) atau menampilkan keluaran (output)",
+        "B": "menandai awal dan akhir program",
+        "C": "menyimpan gambar animasi",
+        "D": "menghapus seluruh variabel"
+      },
+      "kunci": "A",
+      "pembahasan": "Jajargenjang mewakili proses input (baca) dan output (tampilkan).",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-06",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (sedang).",
+      "soal": "Perhatikan potongan perulangan: total = 0; ULANGI i = 1 sampai 4: total = total + i. Nilai akhir variabel total adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "10",
+        "C": "14",
+        "D": "4"
+      },
+      "kunci": "B",
+      "pembahasan": "0 + 1 + 2 + 3 + 4 = 10.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-07",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Kondisi perulangan yang tidak pernah berhenti karena syarat keluarnya tidak pernah tercapai disebut ....",
+      "pilihan": {
+        "A": "syntax highlight",
+        "B": "return value",
+        "C": "infinite loop",
+        "D": "binary tree"
+      },
+      "kunci": "C",
+      "pembahasan": "Infinite loop terjadi bila kondisi loop selalu bernilai true.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-08",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Operator logika (True AND False) menghasilkan nilai ....",
+      "pilihan": {
+        "A": "True",
+        "B": "10",
+        "C": "Null",
+        "D": "False"
+      },
+      "kunci": "D",
+      "pembahasan": "Operator AND hanya bernilai True jika kedua operannya bernilai True.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-09",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Jika ekspresi gerbang logika disusun menjadi (False OR True), keluaran kebenaran yang diperoleh adalah ....",
+      "pilihan": {
+        "A": "True",
+        "B": "False",
+        "C": "0",
+        "D": "Error"
+      },
+      "kunci": "A",
+      "pembahasan": "Operator OR bernilai True jika minimal salah satu operannya True.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-10",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Wadah bernama di memori komputer yang digunakan untuk menyimpan nilai sementara yang dapat berubah selama program berjalan disebut ....",
+      "pilihan": {
+        "A": "komentar",
+        "B": "variabel",
+        "C": "monitor",
+        "D": "ikon"
+      },
+      "kunci": "B",
+      "pembahasan": "Variabel menyimpan data dan dapat diperbarui nilainya saat eksekusi.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-11",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Perhatikan pseudokode: x = 5; x = x * 2 + 3; cetak x. Hasil yang tercetak adalah ....",
+      "pilihan": {
+        "A": "10",
+        "B": "11",
+        "C": "13",
+        "D": "25"
+      },
+      "kunci": "C",
+      "pembahasan": "Perkalian dikerjakan lebih dulu: 5 × 2 = 10, lalu 10 + 3 = 13.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-12",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Proses menelusuri kode langkah demi langkah untuk menemukan dan memperbaiki kesalahan disebut ....",
+      "pilihan": {
+        "A": "uploading",
+        "B": "rendering",
+        "C": "streaming",
+        "D": "debugging"
+      },
+      "kunci": "D",
+      "pembahasan": "Debugging bertujuan menemukan dan memperbaiki bug (kesalahan sintaks/logika).",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-13",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (sedang).",
+      "soal": "Struktur perulangan yang paling tepat jika kita sudah tahu pasti harus mencetak kata \"Semangat!\" tepat 10 kali adalah ....",
+      "pilihan": {
+        "A": "for loop (perulangan terhitung)",
+        "B": "if tunggal tanpa else",
+        "C": "variabel konstanta",
+        "D": "komentar satu baris"
+      },
+      "kunci": "A",
+      "pembahasan": "For loop dirancang untuk jumlah iterasi yang sudah diketahui pasti.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-14",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Diberikan fungsi: fungsi kelilingPersegi(s) -> kembalikan 4 * s. Jika dipanggil kelilingPersegi(7), nilai yang dikembalikan adalah ....",
+      "pilihan": {
+        "A": "11",
+        "B": "28",
+        "C": "49",
+        "D": "14"
+      },
+      "kunci": "B",
+      "pembahasan": "4 × 7 = 28.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-15",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (sedang).",
+      "soal": "Variabel s yang dituliskan di dalam tanda kurung pada definisi fungsi kelilingPersegi(s) disebut ....",
+      "pilihan": {
+        "A": "flowchart",
+        "B": "infinite loop",
+        "C": "parameter",
+        "D": "compiler"
+      },
+      "kunci": "C",
+      "pembahasan": "Parameter menerima nilai masukan saat fungsi dipanggil.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-16",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Perhatikan logika diskon toko: JIKA totalBelanja >= 100000 MAKA diskon = 10000 LAINNYA diskon = 0. Jika Budi belanja Rp85.000, berapa diskon Budi?",
+      "pilihan": {
+        "A": "Rp10.000",
+        "B": "Rp8.500",
+        "C": "Rp5.000",
+        "D": "Rp0"
+      },
+      "kunci": "D",
+      "pembahasan": "85000 >= 100000 bernilai False, sehingga masuk ke cabang LAINNYA (diskon = 0).",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-17",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Tiga struktur kontrol dasar dalam setiap algoritma pemrograman adalah ....",
+      "pilihan": {
+        "A": "runtunan, percabangan, dan perulangan",
+        "B": "mengetik, mencetak, dan menghapus",
+        "C": "browser, server, dan kabel",
+        "D": "audio, video, dan gambar"
+      },
+      "kunci": "A",
+      "pembahasan": "Teorema pemrograman terstruktur menegaskan tiga dasar: sequence, selection, dan iteration.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-18",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (mudah).",
+      "soal": "Simbol persegi panjang pada diagram alir (flowchart) digunakan untuk menggambarkan ....",
+      "pilihan": {
+        "A": "mulai/selesai",
+        "B": "proses perhitungan atau pengubahan nilai",
+        "C": "input dari papan ketik",
+        "D": "arah aliran data"
+      },
+      "kunci": "B",
+      "pembahasan": "Persegi panjang menyatakan langkah pemrosesan/operasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-19",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (sedang).",
+      "soal": "Pernyataan logika NOT (5 > 9) bernilai ....",
+      "pilihan": {
+        "A": "False karena 5 lebih kecil dari 9",
+        "B": "Error karena tidak ada huruf",
+        "C": "True karena (5 > 9) bernilai False lalu dibalik NOT",
+        "D": "5"
+      },
+      "kunci": "C",
+      "pembahasan": "5 > 9 bernilai False; NOT(False) menghasilkan True.",
+      "level": "sedang"
+    },
+    {
+      "id": "informatika-bab-6-sub-1-pg-20",
+      "indikator": "Menguasai konsep Modularisasi Program, Percabangan, dan Perulangan (sedang).",
+      "soal": "Kesalahan menuliskan rumus luas segitiga menjadi \"alas * tinggi\" (lupa dikali 0,5) padahal program tetap bisa berjalan tanpa pesan error termasuk jenis ....",
+      "pilihan": {
+        "A": "kesalahan perangkat keras",
+        "B": "kesalahan jaringan internet",
+        "C": "kesalahan warna layar",
+        "D": "kesalahan logika (logic error)"
+      },
+      "kunci": "D",
+      "pembahasan": "Program berjalan lancar namun menghasilkan output salah adalah ciri logic error.",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "informatika-bab-6-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian algoritma dan tiga struktur kontrol dasarnya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Algoritma adalah urutan langkah logis, jelas, dan terbatas untuk menyelesaikan masalah. Tiga struktur dasarnya: runtunan (sequence), percabangan (selection), dan perulangan (iteration).",
+      "pedoman": "Pengertian (4), 3 struktur (6)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 manfaat modularisasi program (menggunakan fungsi/prosedur)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Kode dapat dipakai ulang (tidak berulang-ulang), 2) Lebih rapi dan mudah dibaca/dikerjakan tim, 3) Lebih cepat saat melakukan debugging.",
+      "pedoman": "Tiga manfaat tepat (10)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali fungsi dari 4 simbol flowchart: oval, jajargenjang, persegi panjang, dan belah ketupat!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Oval: mulai/selesai; jajargenjang: input/output; persegi panjang: proses/hitung; belah ketupat: keputusan (percabangan Ya/Tidak).",
+      "pedoman": "Masing-masing bernilai 2,5 poin."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan operator logika AND, OR, dan NOT!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "AND bernilai True hanya jika semua syarat True. OR bernilai True jika minimal satu syarat True. NOT membalik nilai kebenaran (True↔False).",
+      "pedoman": "Ketiganya tepat (10)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian variabel, parameter, dan debugging!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Variabel: wadah penyimpan data di memori. Parameter: masukan yang diterima sebuah fungsi. Debugging: proses mencari dan memperbaiki kesalahan program.",
+      "pedoman": "Ketiganya akurat (10)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan apa yang dimaksud infinite loop dan cara mencegahnya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Infinite loop adalah perulangan tanpa henti karena kondisi berhenti tidak pernah terpenuhi. Pencegahannya adalah memastikan variabel kontrol berubah menuju syarat berhenti.",
+      "pedoman": "Pengertian (5), pencegahan (5)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": false,
+      "soal": "Telusuri (trace) nilai akhir variabel jumlah dari pseudokode berikut: jumlah = 2; ULANGI k = 1 sampai 3: jumlah = jumlah + (k * 2).",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "k=1 → 2 + 2 = 4; k=2 → 4 + 4 = 8; k=3 → 8 + 6 = 14. Nilai akhir jumlah = 14.",
+      "pedoman": "Langkah tracing benar (5), hasil 14 tepat (5)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": false,
+      "soal": "Tuliskan pseudokode percabangan untuk menentukan apakah sebuah bilangan bulat n bernilai GENAP atau GANJIL!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "BACA n. JIKA (n mod 2 == 0) MAKA CETAK \"GENAP\" LAINNYA CETAK \"GANJIL\".",
+      "pedoman": "Kondisi modulo 2 tepat (6), alur jelas (4)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": false,
+      "soal": "Buatlah definisi fungsi sederhana dalam pseudokode bernama luasSegitiga(alas, tinggi) yang mengembalikan luas segitiga!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "FUNGSI luasSegitiga(alas, tinggi): luas = 0.5 * alas * tinggi; KEMBALIKAN luas.",
+      "pedoman": "Nama & parameter (4), rumus & return tepat (6)."
+    },
+    {
+      "id": "informatika-bab-6-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Modularisasi Program, Percabangan, dan Perulangan.",
+      "tipeTulisKembali": false,
+      "soal": "Sebuah program menghitung rata-rata 3 nilai dengan rumus: rata = a + b + c / 3. Temukan bug logikanya dan tuliskan perbaikannya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bug: tanda kurung hilang sehingga hanya c yang dibagi 3 (prioritas pembagian lebih tinggi dari penjumlahan). Perbaikan: rata = (a + b + c) / 3.",
+      "pedoman": "Identifikasi bug (5), perbaikan tepat (5)."
+    }
+  ]
+}

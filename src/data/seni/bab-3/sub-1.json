@@ -1,0 +1,563 @@
+{
+  "key": "seni/bab-3/sub-1",
+  "mapelId": "seni",
+  "mapel": "Seni dan Budaya (Seni Rupa)",
+  "babNo": 3,
+  "babJudul": "Berkarya Tiga Dimensi dan Pameran Karya",
+  "subBabNo": 1,
+  "subBabJudul": "Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": false,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Fase D Seni Rupa (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu mengapresiasi, mengkurasi, merencanakan pameran sederhana, serta merefleksikan karya seni rupa dua dan tiga dimensi."
+  ],
+  "atp": [
+    "Membedakan karya seni rupa dua dimensi (2D) dan tiga dimensi (3D) beserta unsur dan prinsipnya.",
+    "Menjelaskan tahapan perencanaan pameran seni rupa kelas, peran panitia, dan fungsi kurasi.",
+    "Menyusun ulasan apresiasi dan refleksi karya secara santun dan konstruktif."
+  ],
+  "petaBab": [
+    {
+      "subBab": "3.1 Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa",
+      "cp": "Fase D Seni Rupa (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu mengapresiasi, mengkurasi, merencanakan pameran sederhana, serta merefleksikan karya seni rupa dua dan tiga dimensi.",
+      "tujuan": "Membedakan karya seni rupa dua dimensi (2D) dan tiga dimensi (3D) beserta unsur dan prinsipnya."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Seni Rupa 3D",
+      "arti": "Karya seni yang memiliki ukuran panjang, lebar, tinggi (volume) serta dapat dilihat dari berbagai arah.",
+      "contohKalimat": "Patung tanah liat, keramik, dan instalasi daur ulang termasuk karya 3D."
+    },
+    {
+      "istilah": "Apresiasi Seni",
+      "arti": "Kegiatan mengamati, menghayati, memahami, dan menghargai nilai keindahan serta pesan sebuah karya seni.",
+      "contohKalimat": "Pengunjung menulis kesan apresiasi di buku tamu pameran."
+    },
+    {
+      "istilah": "Kurasi",
+      "arti": "Proses menyeleksi, mengelompokkan, dan menata karya sesuai tema pameran agar alur cerita terasa kuat.",
+      "contohKalimat": "Tim kurasi menyusun karya bertema lingkungan di ruang utama."
+    },
+    {
+      "istilah": "Label Karya",
+      "arti": "Kartu informasi kecil di dekat karya berisi nama perupa, judul, tahun, media, dan ukuran.",
+      "contohKalimat": "Label karya membantu pengunjung memahami bahan pembuat patung."
+    },
+    {
+      "istilah": "Katalog Pameran",
+      "arti": "Buku/brosur ringkas berisi pengantar tema, daftar karya, foto, dan profil singkat seniman.",
+      "contohKalimat": "OSIS membuat katalog pameran versi cetak dan digital."
+    },
+    {
+      "istilah": "Refleksi",
+      "arti": "Evaluasi diri tentang kelebihan, kendala, serta pelajaran berharga setelah berkarya atau berpameran.",
+      "contohKalimat": "Siswa menulis refleksi tentang proses pembuatan kerajinan bambu."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu mengunjungi pameran lukisan, kerajinan batik, atau bazar karya di sekolah?",
+    "Mengapa penataan pencahayaan dan jarak antar-karya sangat memengaruhi kenyamanan pengunjung pameran?",
+    "Bagaimana cara memberi masukan pada karya teman agar ia makin semangat berkarya, bukan berkecil hati?"
+  ],
+  "pengertian": {
+    "definisi": "Pameran seni rupa adalah kegiatan penyajian karya seni rupa (2D maupun 3D) di ruang tertentu untuk dikomunikasikan kepada masyarakat/penonton sehingga terjadi dialog, apresiasi, edukasi, dan refleksi bersama.",
+    "contoh": [
+      "Pameran kelas IX menampilkan lukisan, poster, dan karya 3D dari barang bekas/tanah liat di aula sekolah.",
+      "Pameran tematik \"Wajah Pesisir Sidoarjo\" yang memamerkan motif batik, miniatur perahu, dan fotografi tambak.",
+      "Pameran virtual sederhana menggunakan galeri foto daring agar orang tua di rumah tetap dapat mengapresiasi karya siswa."
+    ],
+    "penerapan": "Mengelola pameran melatih kerja sama tim, kepemimpinan, komunikasi visual, estetika ruang, dan kepercayaan diri pelajar.",
+    "kaitanKonsep": "Menghubungkan proses berkarya 3D dengan keterampilan presentasi, penulisan laporan (B. Indonesia), dan upcycling (B. Inggris)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Tahapan Perencanaan Pameran Seni Rupa Sekolah"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Menentukan tujuan dan tema pameran (misalnya \"Kreativitas Hijau Remaja Porong\").",
+        "Membentuk kepanitiaan (ketua, sekretaris, bendahara, seksi kurasi/display, publikasi, dokumentasi, konsumsi, keamanan).",
+        "Menyusun jadwal kerja, anggaran sederhana, dan memilih ruang pamer (aula/selasar kelas).",
+        "Mengumpulkan, menyeleksi (kurasi), dan melengkapi setiap karya dengan label karya.",
+        "Menata ruang pamer (display): panel untuk karya 2D, meja/pedestal untuk karya 3D, alur sirkulasi pengunjung, serta pencahayaan.",
+        "Pelaksanaan pembukaan, pemanduan pengunjung, buku tamu, penutupan, dan evaluasi/refleksi."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Empat Tahap Kritik / Apresiasi Seni Rupa (Feldman)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Langkah Mengulas Karya Seni Secara Objektif",
+      "kolom": [
+        "Tahap",
+        "Fokus Pertanyaan"
+      ],
+      "baris": [
+        [
+          "1. Deskripsi",
+          "Apa saja objek, warna, bentuk, bahan, dan ukuran yang terlihat langsung?"
+        ],
+        [
+          "2. Analisis Formal",
+          "Bagaimana penataan komposisi, keseimbangan, kontras, irama, dan proporsinya?"
+        ],
+        [
+          "3. Interpretasi",
+          "Pesan, perasaan, atau cerita apa yang ingin disampaikan seniman?"
+        ],
+        [
+          "4. Evaluasi / Penilaian",
+          "Seberapa berhasil karya tersebut secara teknis dan kreatif? Apa saran positifnya?"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Fungsi Pameran di Sekolah",
+      "isi": "Pameran seni memiliki 4 fungsi utama: edukasi (mendidik kepekaan rasa), apresiasi (menghargai karya), rekreasi (hiburan bermutu), dan prestasi (wadah unjuk bakat serta evaluasi belajar)."
+    }
+  ],
+  "hafalkan": [
+    "Karya seni rupa 3D memiliki panjang, lebar, tinggi (volume) dan dapat dinikmati dari berbagai sisi.",
+    "Empat fungsi pameran seni: edukasi, apresiasi, rekreasi, dan prestasi.",
+    "Kurasi adalah proses menyeleksi, mengelompokkan, dan menata karya sesuai tema pameran.",
+    "Isi minimal label karya: nama perupa, judul karya, tahun pembuatan, media/bahan, dan ukuran.",
+    "Meja/alas tinggi untuk memajang karya 3D (patung/keramik) disebut pedestal.",
+    "Empat tahap apresiasi/kritik seni: deskripsi, analisis formal, interpretasi, dan evaluasi."
+  ],
+  "tahukahKamu": "Tinggi ideal penempatan pusat karya 2D (lukisan/poster) pada dinding pameran umumnya sejajar tinggi rata-rata pandangan mata pengunjung (sekitar 145–155 cm dari lantai)!",
+  "rangkuman": [
+    "Pameran seni rupa mempertemukan karya seniman (siswa) dengan penonton melalui penataan ruang yang terencana.",
+    "Kurasi, label karya, katalog, pencahayaan, dan alur pengunjung menentukan keberhasilan pameran.",
+    "Apresiasi seni dilakukan bertahap: deskripsi, analisis formal, interpretasi, dan evaluasi yang santun.",
+    "Refleksi pascapameran membantu panitia dan perupa memperbaiki kualitas karya maupun kerja sama berikutnya."
+  ],
+  "gambar": [
+    {
+      "id": "seni-bab-3-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "alt": "Ilustrasi dan skema konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Seni dan Budaya (Seni Rupa) grade 9 topic Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 3 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Seni dan Budaya (Seni Rupa)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 3 Seni Rupa ini kita belajar apresiasi, kurasi, dan cara merencanakan pameran karya di sekolah. Karya yang bagus akan makin bersinar jika ditata rapi dengan pencahayaan tepat dan label karya yang jelas. Yuk pelajari juga empat langkah mengulas karya seni secara objektif dan santun!",
+  "pilgan": [
+    {
+      "id": "seni-bab-3-sub-1-pg-01",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Ciri utama karya seni rupa tiga dimensi (3D) dibandingkan karya dua dimensi (2D) adalah ....",
+      "pilihan": {
+        "A": "memiliki volume (panjang, lebar, tinggi) dan dapat dilihat dari berbagai arah",
+        "B": "hanya bisa digambar di atas kertas tipis",
+        "C": "tidak memiliki tekstur maupun warna",
+        "D": "hanya dapat dilihat dari satu sisi depan"
+      },
+      "kunci": "A",
+      "pembahasan": "Karya 3D menempati ruang karena memiliki dimensi panjang, lebar, dan tinggi/volume.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-02",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Proses menyeleksi, mengelompokkan, dan mengatur alur penempatan karya sesuai tema pameran disebut ....",
+      "pilihan": {
+        "A": "dekorasi liar",
+        "B": "kurasi",
+        "C": "improvisasi",
+        "D": "lelang cepat"
+      },
+      "kunci": "B",
+      "pembahasan": "Kurasi menjaga kesatuan tema dan kualitas artistik pameran.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-03",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Informasi yang wajib tercantum pada label karya (caption) di samping sebuah patung pameran adalah ....",
+      "pilihan": {
+        "A": "nomor telepon rumah dan PIN ATM",
+        "B": "harga sewa gedung aula",
+        "C": "nama pembuat, judul karya, tahun, media/bahan, dan ukuran",
+        "D": "daftar nilai matematika pembuatnya"
+      },
+      "kunci": "C",
+      "pembahasan": "Label karya memberi identitas lengkap karya kepada pengunjung.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-04",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (sedang).",
+      "soal": "Alas atau kotak penyangga yang digunakan untuk memajang karya seni rupa 3D seperti patung dan keramik disebut ....",
+      "pilihan": {
+        "A": "kanvas",
+        "B": "palet",
+        "C": "sketsel kain",
+        "D": "pedestal"
+      },
+      "kunci": "D",
+      "pembahasan": "Pedestal menempatkan karya 3D pada ketinggian nyaman dan aman dari tersenggol.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-05",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Manakah yang termasuk contoh karya seni rupa tiga dimensi (3D)?",
+      "pilihan": {
+        "A": "Patung tanah liat, vas keramik, dan miniatur perahu",
+        "B": "Poster digital dan lukisan cat air",
+        "C": "Karikatur koran dan komik strip",
+        "D": "Stiker kertas dan foto datar"
+      },
+      "kunci": "A",
+      "pembahasan": "Patung, vas, dan miniatur memiliki ruang dan volume nyata.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-06",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Seksi kepanitiaan pameran sekolah yang bertugas membuat poster pengumuman, undangan, dan promosi media sosial adalah seksi ....",
+      "pilihan": {
+        "A": "keamanan",
+        "B": "publikasi dan humas",
+        "C": "konsumsi",
+        "D": "kebersihan"
+      },
+      "kunci": "B",
+      "pembahasan": "Seksi publikasi menginformasikan jadwal dan tema pameran agar ramai pengunjung.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-07",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Empat fungsi utama pameran seni rupa di lingkungan sekolah meliputi edukasi, apresiasi, rekreasi, dan ....",
+      "pilihan": {
+        "A": "monopoli",
+        "B": "polusi",
+        "C": "prestasi",
+        "D": "isolasi"
+      },
+      "kunci": "C",
+      "pembahasan": "Pameran menjadi sarana belajar, penghargaan, hiburan sehat, sekaligus unjuk prestasi siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-08",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (sedang).",
+      "soal": "Dalam tahap apresiasi/kritik seni Feldman, menuliskan warna, bentuk, dan bahan yang terlihat langsung pada karya termasuk tahap ....",
+      "pilihan": {
+        "A": "evaluasi",
+        "B": "interpretasi",
+        "C": "negosiasi",
+        "D": "deskripsi"
+      },
+      "kunci": "D",
+      "pembahasan": "Deskripsi memaparkan fakta visual yang tampak tanpa menafsirkan dulu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-09",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (sedang).",
+      "soal": "Menafsirkan pesan moral atau perasaan sedih/gembira yang ingin disampaikan perupa merupakan tahap ....",
+      "pilihan": {
+        "A": "interpretasi",
+        "B": "deskripsi",
+        "C": "pendaftaran",
+        "D": "inventarisasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Interpretasi menggali makna dan gagasan di balik unsur visual karya.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-10",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Ketinggian ideal penempatan bagian tengah lukisan pada panel pameran adalah ....",
+      "pilihan": {
+        "A": "tepat menyentuh lantai keramik",
+        "B": "sejajar tinggi rata-rata pandangan mata (eye level)",
+        "C": "menempel tepat di plafon setinggi 4 meter",
+        "D": "disembunyikan di balik tirai"
+      },
+      "kunci": "B",
+      "pembahasan": "Posisi eye level membuat pengunjung nyaman mengamati detail karya tanpa menunduk atau mendongak berlebihan.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-11",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Pameran yang diikuti oleh banyak siswa dalam satu kelas atau satu sekolah disebut pameran ....",
+      "pilihan": {
+        "A": "tunggal",
+        "B": "pribadi",
+        "C": "kelompok / bersama",
+        "D": "tertutup"
+      },
+      "kunci": "C",
+      "pembahasan": "Pameran bersama menampilkan karya dari lebih dari satu perupa.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-12",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Kegunaan menyediakan buku tamu / buku kesan-pesan di pintu keluar pameran adalah ....",
+      "pilihan": {
+        "A": "menghitung berat badan pengunjung",
+        "B": "menggantikan seluruh label karya",
+        "C": "menyimpan uang kas sekolah",
+        "D": "mencatat jumlah pengunjung serta menghimpun tanggapan apresiasi untuk evaluasi"
+      },
+      "kunci": "D",
+      "pembahasan": "Kesan-pesan pengunjung menjadi umpan balik berharga bagi perupa dan panitia.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-13",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Contoh kalimat kritik/masukan yang paling SANTUN dan konstruktif untuk karya teman adalah ....",
+      "pilihan": {
+        "A": "Perpaduan warnamu sudah cerah dan menarik; bagian sambungan kardus bisa lebih dirapikan lagi agar makin kokoh.",
+        "B": "Karyamu berantakan sekali dan tidak layak dipajang.",
+        "C": "Warnanya aneh, lebih baik dibuang saja ke tempat sampah.",
+        "D": "Kamu tidak berbakat membuat patung sama sekali."
+      },
+      "kunci": "A",
+      "pembahasan": "Kritik konstruktif mengapresiasi kelebihan terlebih dahulu lalu memberi saran perbaikan spesifik.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-14",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Brosur atau buku kecil yang memuat kata pengantar tema, daftar karya, dan profil singkat seniman pameran disebut ....",
+      "pilihan": {
+        "A": "kwitansi",
+        "B": "katalog pameran",
+        "C": "daftar absen harian",
+        "D": "piagam lomba lari"
+      },
+      "kunci": "B",
+      "pembahasan": "Katalog menjadi panduan pengunjung sekaligus arsip dokumentasi pameran.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-15",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Pengaturan alur jalan pengunjung (pintu masuk dan keluar terpisah dengan arah jelas) penting agar ....",
+      "pilihan": {
+        "A": "pengunjung tersesat di dalam ruangan",
+        "B": "karya seni lebih mudah tersenggol",
+        "C": "sirkulasi lancar, tidak berdesakan, dan semua karya sempat diamati",
+        "D": "tidak ada pengunjung yang masuk"
+      },
+      "kunci": "C",
+      "pembahasan": "Alur sirkulasi terarah menjaga keamanan karya dan kenyamanan apresiasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-16",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (sedang).",
+      "soal": "Papan pemisah berdiri yang digunakan untuk menggantung karya 2D (lukisan/foto) di ruang aula disebut ....",
+      "pilihan": {
+        "A": "pedestal",
+        "B": "kuas datar",
+        "C": "meja rias",
+        "D": "panel / sketsel pamer"
+      },
+      "kunci": "D",
+      "pembahasan": "Panel/sketsel menambah bidang gantung karya 2D dan membantu membentuk jalur pameran.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-17",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Tahap evaluasi yang dilakukan panitia setelah pameran selesai bertujuan untuk ....",
+      "pilihan": {
+        "A": "menilai keberhasilan acara, mencatat kendala, dan menyusun perbaikan untuk pameran berikutnya",
+        "B": "mencari siapa yang harus disalahkan dan dimarahi",
+        "C": "membuang semua foto dokumentasi",
+        "D": "melarang pameran diadakan tahun depan"
+      },
+      "kunci": "A",
+      "pembahasan": "Refleksi/evaluasi menjadi pembelajaran organisasi dan artistik bagi siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-18",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (sedang).",
+      "soal": "Kelebihan menyelenggarakan pameran virtual (galeri daring) sebagai pelengkap pameran fisik adalah ....",
+      "pilihan": {
+        "A": "karya 3D bisa diraba langsung teksturnya",
+        "B": "dapat diakses orang tua atau masyarakat luas dari jarak jauh kapan saja",
+        "C": "tidak memerlukan foto karya sama sekali",
+        "D": "menggantikan semua kebutuhan belajar berkarya"
+      },
+      "kunci": "B",
+      "pembahasan": "Pameran virtual memperluas jangkauan penonton lintas waktu dan lokasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-19",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Prinsip \"keseimbangan\" (balance) dalam seni rupa tampak ketika ....",
+      "pilihan": {
+        "A": "semua objek menumpuk di satu sudut kecil hingga kosong di sisi lain",
+        "B": "karya tidak memiliki bentuk apa pun",
+        "C": "susunan unsur visual terasa stabil dan nyaman dipandang",
+        "D": "hanya memakai satu titik hitam kecil tanpa konsep"
+      },
+      "kunci": "C",
+      "pembahasan": "Keseimbangan (simetris maupun asimetris) menciptakan rasa harmonis pada komposisi.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-bab-3-sub-1-pg-20",
+      "indikator": "Menguasai konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa (mudah).",
+      "soal": "Aturan dasar etika pengunjung saat berada di ruang pameran seni rupa adalah ....",
+      "pilihan": {
+        "A": "menyentuh dan menggeser patung sesuka hati",
+        "B": "makan dan minum sambil bersandar pada panel lukisan",
+        "C": "berlari-lari di dekat pedestal keramik",
+        "D": "menjaga jarak aman, tidak menyentuh karya tanpa izin, dan menjaga ketenangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Etika pengunjung melindungi keutuhan karya seni yang sering kali rapuh.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-bab-3-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian pameran seni rupa dan 4 fungsi utamanya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pameran seni rupa adalah penyajian karya seni kepada penonton untuk diapresiasi. Empat fungsinya: edukasi, apresiasi, rekreasi, dan prestasi.",
+      "pedoman": "Pengertian (4), 4 fungsi (6)."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan karya seni rupa 2D dan 3D beserta masing-masing 2 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "2D memiliki panjang dan lebar (contoh: lukisan, poster). 3D memiliki panjang, lebar, tinggi/volume (contoh: patung, keramik, miniatur).",
+      "pedoman": "Perbedaan (4), 4 contoh (6)."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 5 unsur informasi yang harus ada pada label karya pameran!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Nama pembuat (seniman), judul karya, tahun pembuatan, media/bahan, dan ukuran karya.",
+      "pedoman": "Setiap unsur tepat bernilai 2 poin."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 tahap apresiasi/kritik seni rupa menurut Feldman secara berurutan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Deskripsi, 2) Analisis formal, 3) Interpretasi, 4) Evaluasi/penilaian.",
+      "pedoman": "Urutan dan istilah tepat (10)."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan antara pameran tunggal dan pameran bersama (kelompok)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pameran tunggal hanya menampilkan karya satu seniman. Pameran bersama menampilkan karya dari beberapa seniman/siswa dalam satu acara.",
+      "pedoman": "Masing-masing 5 poin."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 contoh perlengkapan penting untuk menata ruang pamer (display) di sekolah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Panel/sketsel, pedestal/meja pamer, lampu pencahayaan, label karya, buku tamu, dan katalog/poster petunjuk arah.",
+      "pedoman": "Minimal 4 tepat (10)."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan tugas utama tim kurasi dalam persiapan pameran seni rupa kelas IX!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Menyeleksi karya yang layak pamer, mengelompokkannya sesuai subtema/media, serta merancang tata letak agar pesan pameran tersampaikan dengan harmonis.",
+      "pedoman": "Tugas jelas dan akurat (10)."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": false,
+      "soal": "Sebutkan 3 aturan etika yang wajib dipatuhi pengunjung saat menghadiri pameran seni!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Tidak menyentuh karya tanpa izin, tidak membawa makanan/minuman ke dekat karya, tidak berlari/berisik, serta mematuhi jalur alur pameran.",
+      "pedoman": "Tiga aturan tepat (10)."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": false,
+      "soal": "Tentukan 1 usulan tema pameran kelas IX yang mengangkat kearifan lokal Sidoarjo atau lingkungan, lalu jelaskan 3 jenis karya yang bisa dipajang!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh tema: \"Harmoni Pesisir dan Kreativitas Hijau Sidoarjo\". Karya: motif batik Jetis di kain/kertas (2D), miniatur perahu tambak dari stik kayu bekas (3D), dan poster ajakan jaga mangrove (2D).",
+      "pedoman": "Tema kreatif (4), 3 karya relevan (6)."
+    },
+    {
+      "id": "seni-bab-3-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Apresiasi, Kurasi, dan Refleksi Pameran Seni Rupa.",
+      "tipeTulisKembali": false,
+      "soal": "Tuliskan satu contoh ulasan apresiasi santun (3–4 kalimat) untuk karya vas bunga daur ulang buatan temanmu!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: \"Vas bunga dari botol kaca bekas ini terlihat rapi dan ceria berkat paduan tali rami dan cat biru laut. Motif gelombangnya mengingatkan saya pada keindahan pesisir. Akan lebih menarik lagi jika bagian bibir botol diberi lapisan pengaman tipis agar lebih halus saat disentuh.\"",
+      "pedoman": "Memuat pujian faktual, makna, dan saran santun (10)."
+    }
+  ]
+}

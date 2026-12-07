@@ -1,0 +1,569 @@
+{
+  "key": "ips/bab-4/sub-1",
+  "mapelId": "ips",
+  "mapel": "Ilmu Pengetahuan Sosial (IPS)",
+  "babNo": 4,
+  "babJudul": "Kerja Sama Dunia dan Tujuan Pembangunan Berkelanjutan",
+  "subBabNo": 1,
+  "subBabJudul": "Kerja Sama Bilateral, Regional, Multilateral, dan SDGs",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Pemahaman Konsep IPS Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menganalisis bentuk kerja sama internasional, peran Indonesia di ASEAN dan PBB, serta Tujuan Pembangunan Berkelanjutan (SDGs)."
+  ],
+  "atp": [
+    "Membedakan kerja sama bilateral, regional, dan multilateral beserta contoh organisasinya.",
+    "Menjelaskan peran aktif Indonesia dalam ASEAN, G20, dan PBB sesuai politik luar negeri bebas aktif.",
+    "Mengaitkan 17 Tujuan Pembangunan Berkelanjutan (SDGs) dengan aksi nyata di tingkat lokal."
+  ],
+  "petaBab": [
+    {
+      "subBab": "4.1 Kerja Sama Bilateral, Regional, Multilateral, dan SDGs",
+      "cp": "Elemen Pemahaman Konsep IPS Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menganalisis bentuk kerja sama internasional, peran Indonesia di ASEAN dan PBB, serta Tujuan Pembangunan Berkelanjutan (SDGs).",
+      "tujuan": "Membedakan kerja sama bilateral, regional, dan multilateral beserta contoh organisasinya."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Bilateral",
+      "arti": "Kerja sama yang melibatkan tepat dua negara untuk kepentingan bersama.",
+      "contohKalimat": "Indonesia dan Jepang menjalin kerja sama bilateral di bidang infrastruktur dan pendidikan."
+    },
+    {
+      "istilah": "Regional",
+      "arti": "Kerja sama antarnegara yang berada dalam satu kawasan geografis tertentu.",
+      "contohKalimat": "ASEAN merupakan organisasi kerja sama regional di kawasan Asia Tenggara."
+    },
+    {
+      "istilah": "Multilateral",
+      "arti": "Kerja sama yang diikuti banyak negara dari berbagai kawasan dunia.",
+      "contohKalimat": "Perserikatan Bangsa-Bangsa (PBB) adalah wadah kerja sama multilateral terbesar."
+    },
+    {
+      "istilah": "Bebas Aktif",
+      "arti": "Prinsip politik luar negeri Indonesia: tidak memihak blok kekuatan dan aktif menjaga perdamaian dunia.",
+      "contohKalimat": "Pengiriman pasukan perdamaian Garuda mencerminkan politik bebas aktif."
+    },
+    {
+      "istilah": "SDGs",
+      "arti": "Sustainable Development Goals — 17 Tujuan Pembangunan Berkelanjutan global hingga tahun 2030.",
+      "contohKalimat": "Pengurangan sampah plastik mendukung target SDGs tentang konsumsi bertanggung jawab."
+    },
+    {
+      "istilah": "Ekspor-Impor",
+      "arti": "Kegiatan menjual barang ke luar negeri (ekspor) dan membeli barang dari luar negeri (impor).",
+      "contohKalimat": "Produk udang olahan Sidoarjo berpotensi masuk pasar ekspor regional."
+    }
+  ],
+  "pemantik": [
+    "Mengapa tidak ada satu pun negara di dunia yang mampu memenuhi seluruh kebutuhannya seorang diri?",
+    "Pernahkah kamu melihat barang di rumahmu yang komponennya berasal dari beberapa negara berbeda?",
+    "Menurutmu, bagaimana aksi kecil siswa SMP di Porong bisa ikut mendukung tujuan pembangunan dunia (SDGs)?"
+  ],
+  "pengertian": {
+    "definisi": "Kerja sama internasional adalah hubungan saling menguntungkan antarnegara di bidang ekonomi, pendidikan, sosial budaya, lingkungan, maupun perdamaian. Tujuannya memenuhi kebutuhan nasional yang tidak dapat dipenuhi sendiri serta menyelesaikan tantangan global bersama.",
+    "contoh": [
+      "Bilateral: kemitraan dagang, beasiswa, dan alih teknologi antara Indonesia dan Korea Selatan.",
+      "Regional: pembentukan ASEAN (1967) yang mempermudah perdagangan dan pertukaran budaya di Asia Tenggara.",
+      "Multilateral: keanggotaan Indonesia di PBB, WTO, UNESCO, WHO, serta forum ekonomi G20."
+    ],
+    "penerapan": "Produk perikanan dan kerajinan dari Jawa Timur dapat menjangkau pasar dunia berkat perjanjian dagang internasional, sementara masyarakat memperoleh manfaat teknologi, vaksin kesehatan, dan program beasiswa.",
+    "kaitanKonsep": "Materi ini melengkapi Tema 3 (Ekonomi Digital) dengan memperluas sudut pandang siswa dari ekonomi nasional menuju jejaring ekonomi dan pembangunan global."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Tiga Bentuk Kerja Sama Internasional"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Kerja Sama Bilateral, Regional, dan Multilateral",
+      "kolom": [
+        "Bentuk",
+        "Jumlah / Cakupan Negara",
+        "Contoh Nyata"
+      ],
+      "baris": [
+        [
+          "Bilateral",
+          "2 negara",
+          "Indonesia–Jepang (IJEPA), Indonesia–Australia (IA-CEPA)"
+        ],
+        [
+          "Regional",
+          "Beberapa negara dalam satu kawasan",
+          "ASEAN (Asia Tenggara), Uni Eropa, APEC (Asia-Pasifik)"
+        ],
+        [
+          "Multilateral",
+          "Banyak negara lintas kawasan",
+          "PBB (UN), WHO, UNESCO, UNICEF, WTO, G20, OKI"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Peran Indonesia di Panggung Dunia"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Berlandaskan Pembukaan UUD NRI Tahun 1945 alinea keempat, Indonesia menganut politik luar negeri bebas aktif. Indonesia menjadi salah satu dari lima negara pendiri ASEAN melalui Deklarasi Bangkok pada 8 Agustus 1967 (bersama Malaysia, Singapura, Thailand, dan Filipina). Indonesia juga aktif mengirim Kontingen Garuda dalam misi pemeliharaan perdamaian PBB serta sukses memegang Presidensi G20 tahun 2022."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Tujuan Pembangunan Berkelanjutan (SDGs / TPB 2030)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Pilar Sosial: tanpa kemiskinan (SDG 1), tanpa kelaparan (SDG 2), kesehatan baik (SDG 3), pendidikan berkualitas (SDG 4), kesetaraan gender (SDG 5).",
+        "Pilar Ekonomi: energi bersih (SDG 7), pekerjaan layak & pertumbuhan ekonomi (SDG 8), inovasi & infrastruktur (SDG 9), berkurangnya kesenjangan (SDG 10).",
+        "Pilar Lingkungan: air bersih & sanitasi (SDG 6), kota berkelanjutan (SDG 11), konsumsi bertanggung jawab (SDG 12), penanganan perubahan iklim (SDG 13), ekosistem laut (SDG 14), ekosistem daratan (SDG 15).",
+        "Pilar Hukum & Tata Kelola: perdamaian dan keadilan (SDG 16) serta kemitraan mencapai tujuan (SDG 17)."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Aksi Lokal untuk SDGs",
+      "isi": "Membawa botol minum isi ulang, mematikan lampu kelas saat pulang, memilah sampah organik-anorganik, dan belajar tekun sudah merupakan kontribusi nyata pelajar terhadap SDG 4, SDG 7, SDG 12, dan SDG 13."
+    }
+  ],
+  "hafalkan": [
+    "Faktor pendorong kerja sama antarnegara: perbedaan sumber daya alam, iklim, penguasaan iptek, dan kepentingan perdamaian.",
+    "Bilateral = 2 negara; Regional = satu kawasan (misal ASEAN); Multilateral = banyak negara lintas kawasan (misal PBB).",
+    "ASEAN didirikan pada 8 Agustus 1967 melalui Deklarasi Bangkok oleh 5 negara (Indonesia, Malaysia, Singapura, Thailand, Filipina).",
+    "Politik luar negeri Indonesia bersifat bebas aktif: tidak memihak blok kekuatan dan aktif menciptakan perdamaian dunia.",
+    "SDGs terdiri atas 17 Tujuan Pembangunan Berkelanjutan dengan target pencapaian global tahun 2030.",
+    "Empat pilar SDGs: sosial, ekonomi, lingkungan, serta hukum dan tata kelola."
+  ],
+  "tahukahKamu": "Sekretariat ASEAN berkantor pusat di Jakarta, Indonesia. Selain itu, tokoh perwakilan Indonesia yang menandatangani Deklarasi Bangkok 1967 adalah Menteri Luar Negeri Adam Malik.",
+  "rangkuman": [
+    "Perbedaan sumber daya alam, teknologi, dan kebutuhan mendorong negara-negara menjalin kerja sama internasional.",
+    "Bentuk kerja sama dibedakan menjadi bilateral (2 negara), regional (sekawasan), dan multilateral (lintas kawasan).",
+    "Indonesia berperan aktif melalui politik bebas aktif, pendirian ASEAN, misi perdamaian PBB, dan forum G20.",
+    "SDGs memuat 17 tujuan global hingga 2030 yang pelaksanaannya dimulai dari kebiasaan baik di tingkat lokal dan sekolah."
+  ],
+  "gambar": [
+    {
+      "id": "ips-bab-4-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "alt": "Ilustrasi dan skema konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Ilmu Pengetahuan Sosial (IPS) grade 9 topic Kerja Sama Bilateral, Regional, Multilateral, dan SDGs, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Sosial untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 4 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Ilmu Pengetahuan Sosial (IPS)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 4 IPS ini kita membahas kerja sama dunia dan Tujuan Pembangunan Berkelanjutan atau SDGs. Indonesia tidak berdiri sendiri, melainkan aktif bersahabat di ASEAN, G20, dan PBB dengan prinsip bebas aktif. Yuk pelajari perbedaan bilateral, regional, dan multilateral serta peran kita dalam menjaga bumi!",
+  "pilgan": [
+    {
+      "id": "ips-bab-4-sub-1-pg-01",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Faktor utama yang mendorong suatu negara menjalin kerja sama ekonomi dengan negara lain adalah ....",
+      "pilihan": {
+        "A": "perbedaan ketersediaan sumber daya alam dan penguasaan teknologi",
+        "B": "persamaan warna bendera nasional",
+        "C": "keinginan menutup seluruh pelabuhan dagang",
+        "D": "tidak adanya penduduk di negara maju"
+      },
+      "kunci": "A",
+      "pembahasan": "Setiap negara memiliki keunggulan dan keterbatasan sumber daya sehingga saling membutuhkan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-02",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Perjanjian perdagangan dan pertukaran pelajar yang hanya melibatkan Indonesia dan Jepang termasuk kerja sama ....",
+      "pilihan": {
+        "A": "multilateral",
+        "B": "bilateral",
+        "C": "unilateral",
+        "D": "global mutlak"
+      },
+      "kunci": "B",
+      "pembahasan": "Kerja sama bilateral melibatkan tepat dua negara.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-03",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Organisasi kerja sama regional di kawasan Asia Tenggara yang berdiri pada 8 Agustus 1967 adalah ....",
+      "pilihan": {
+        "A": "Uni Eropa",
+        "B": "NATO",
+        "C": "ASEAN",
+        "D": "OPEC"
+      },
+      "kunci": "C",
+      "pembahasan": "ASEAN (Association of Southeast Asian Nations) dibentuk melalui Deklarasi Bangkok pada 8 Agustus 1967.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-04",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sedang).",
+      "soal": "Tokoh wakil Indonesia yang menandatangani Deklarasi Bangkok 1967 adalah ....",
+      "pilihan": {
+        "A": "Mohammad Hatta",
+        "B": "Sutan Sjahrir",
+        "C": "Ahmad Subardjo",
+        "D": "Adam Malik"
+      },
+      "kunci": "D",
+      "pembahasan": "Adam Malik menandatangani Deklarasi Bangkok sebagai Menteri Luar Negeri RI saat itu.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-05",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Makna kata \"bebas\" dalam politik luar negeri bebas aktif Indonesia adalah ....",
+      "pilihan": {
+        "A": "tidak terikat atau memihak pada salah satu blok kekuatan dunia",
+        "B": "bebas melanggar perjanjian hukum internasional",
+        "C": "bebas mencampuri urusan rumah tangga negara lain",
+        "D": "tidak perlu bergabung dalam organisasi apa pun"
+      },
+      "kunci": "A",
+      "pembahasan": "Bebas berarti mandiri menentukan sikap tanpa didikte blok kekuatan tertentu.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-06",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Contoh organisasi kerja sama multilateral di bawah naungan PBB yang fokus pada bidang kesehatan dunia adalah ....",
+      "pilihan": {
+        "A": "UNESCO",
+        "B": "WHO",
+        "C": "FAO",
+        "D": "ILO"
+      },
+      "kunci": "B",
+      "pembahasan": "WHO (World Health Organization) menangani isu kesehatan masyarakat global.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-07",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Lima negara pendiri ASEAN adalah Indonesia, Malaysia, Singapura, Thailand, dan ....",
+      "pilihan": {
+        "A": "Vietnam",
+        "B": "Laos",
+        "C": "Filipina",
+        "D": "Kamboja"
+      },
+      "kunci": "C",
+      "pembahasan": "Filipina termasuk lima pendiri awal ASEAN pada tahun 1967.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-08",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Jumlah Tujuan Pembangunan Berkelanjutan (SDGs) yang disepakati negara-negara anggota PBB hingga tahun 2030 adalah ....",
+      "pilihan": {
+        "A": "8 tujuan",
+        "B": "10 tujuan",
+        "C": "12 tujuan",
+        "D": "17 tujuan"
+      },
+      "kunci": "D",
+      "pembahasan": "SDGs mencakup 17 tujuan global yang saling berkaitan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-09",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Lembaga PBB yang bergerak di bidang pendidikan, ilmu pengetahuan, dan kebudayaan adalah ....",
+      "pilihan": {
+        "A": "UNESCO",
+        "B": "IMF",
+        "C": "WTO",
+        "D": "UNHCR"
+      },
+      "kunci": "A",
+      "pembahasan": "UNESCO mengoordinasikan kerja sama internasional dalam pendidikan, sains, dan budaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-10",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Pengiriman pasukan Kontingen Garuda oleh Indonesia ke wilayah konflik merupakan wujud nyata peran Indonesia di ....",
+      "pilihan": {
+        "A": "turnamen olahraga regional",
+        "B": "misi pemeliharaan perdamaian PBB",
+        "C": "aliansi militer penyerangan",
+        "D": "lelang sumber daya tambang"
+      },
+      "kunci": "B",
+      "pembahasan": "Kontingen Garuda bertugas menjaga perdamaian di bawah mandat PBB.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-11",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sedang).",
+      "soal": "Kegiatan membawa botol minum isi ulang ke sekolah untuk mengurangi sampah plastik sekali pakai mendukung pencapaian SDGs pada pilar ....",
+      "pilihan": {
+        "A": "militer",
+        "B": "moneter",
+        "C": "lingkungan (konsumsi dan produksi bertanggung jawab)",
+        "D": "diplomasi perang"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengurangan sampah plastik mendukung SDG 12 (konsumsi bertanggung jawab) dan SDG 13/14.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-12",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Kantor Sekretariat ASEAN terletak di kota ....",
+      "pilihan": {
+        "A": "Bangkok",
+        "B": "Manila",
+        "C": "Kuala Lumpur",
+        "D": "Jakarta"
+      },
+      "kunci": "D",
+      "pembahasan": "Sekretariat ASEAN berkedudukan di Jakarta, Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-13",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sedang).",
+      "soal": "Manfaat langsung kerja sama perdagangan regional bagi pelaku UMKM perikanan di Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "terbukanya peluang pasar ekspor produk olahan ke negara tetangga",
+        "B": "penutupan seluruh pasar tradisional di kabupaten",
+        "C": "larangan menjual bandeng di dalam negeri",
+        "D": "dihapusnya standar kebersihan pangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Integrasi pasar membuka akses ekspor lebih luas asalkan produk memenuhi standar mutu.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-14",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sedang).",
+      "soal": "Landasan konstitusional politik luar negeri Indonesia untuk ikut melaksanakan ketertiban dunia terdapat pada ....",
+      "pilihan": {
+        "A": "Pembukaan UUD 1945 alinea pertama",
+        "B": "Pembukaan UUD 1945 alinea keempat",
+        "C": "Aturan Tambahan Pasal I",
+        "D": "Penjelasan umum peraturan daerah"
+      },
+      "kunci": "B",
+      "pembahasan": "Alinea keempat memuat tujuan negara ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-15",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sedang).",
+      "soal": "Forum kerja sama ekonomi multilateral yang beranggotakan 19 negara utama plus Uni Eropa dan Uni Afrika, di mana Indonesia menjadi tuan rumah KTT 2022 di Bali, adalah ....",
+      "pilihan": {
+        "A": "SEATO",
+        "B": "ANZUS",
+        "C": "G20",
+        "D": "NAFTA"
+      },
+      "kunci": "C",
+      "pembahasan": "Indonesia memegang Presidensi G20 pada tahun 2022 dengan tema Recover Together, Recover Stronger.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-16",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sedang).",
+      "soal": "Manakah pasangan tujuan SDGs dan contoh aksinya yang paling tepat?",
+      "pilihan": {
+        "A": "SDG 4 (Pendidikan Berkualitas) — membuang buku pelajaran ke sungai",
+        "B": "SDG 13 (Penanganan Perubahan Iklim) — membakar sampah plastik setiap sore",
+        "C": "SDG 6 (Air Bersih) — mengalirkan limbah oli ke sumur warga",
+        "D": "SDG 7 (Energi Bersih) — menghemat listrik dan memanfaatkan panel surya"
+      },
+      "kunci": "D",
+      "pembahasan": "Penghematan listrik dan penggunaan energi terbarukan sejalan dengan SDG 7.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-17",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Perbedaan utama kerja sama regional dan multilateral terletak pada ....",
+      "pilihan": {
+        "A": "cakupan wilayah geografis anggotanya",
+        "B": "kewajiban menggunakan satu bahasa daerah",
+        "C": "ada tidaknya gedung kantor pusat",
+        "D": "jumlah penduduk masing-masing negara"
+      },
+      "kunci": "A",
+      "pembahasan": "Regional terbatas pada satu kawasan geografis, sedangkan multilateral lintas kawasan/global.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-18",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (mudah).",
+      "soal": "Kegiatan mendatangkan mesin pabrik atau gandum dari negara lain untuk memenuhi kebutuhan dalam negeri disebut ....",
+      "pilihan": {
+        "A": "ekspor",
+        "B": "impor",
+        "C": "barter lokal",
+        "D": "inflasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Impor adalah pemasukan barang/jasa dari luar negeri ke dalam negeri.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-19",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sedang).",
+      "soal": "Faktor penghambat kerja sama internasional antara dua negara dapat berupa ....",
+      "pilihan": {
+        "A": "saling membutuhkan hasil pertanian",
+        "B": "kesamaan tujuan pelestarian laut",
+        "C": "konflik keamanan, perang, atau perbedaan kepentingan politik yang tajam",
+        "D": "kemudahan akses transportasi udara"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketidakstabilan keamanan dan konflik politik menghambat perdagangan maupun diplomasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-bab-4-sub-1-pg-20",
+      "indikator": "Menguasai konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs (sulit).",
+      "soal": "Mengapa pembangunan berkelanjutan menekankan keseimbangan antara ekonomi, sosial, dan lingkungan?",
+      "pilihan": {
+        "A": "Agar seluruh hutan segera diubah menjadi pabrik beton",
+        "B": "Agar hanya negara kaya yang menikmati hasil alam",
+        "C": "Agar teknologi modern dilarang digunakan di desa",
+        "D": "Agar pemenuhan kebutuhan generasi kini tidak mengorbankan hak hidup generasi mendatang"
+      },
+      "kunci": "D",
+      "pembahasan": "Prinsip utama pembangunan berkelanjutan adalah keadilan antargenerasi.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ips-bab-4-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian kerja sama bilateral, regional, dan multilateral beserta masing-masing 1 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bilateral: 2 negara (contoh: Indonesia–Jepang). Regional: negara dalam satu kawasan (contoh: ASEAN). Multilateral: banyak negara lintas kawasan (contoh: PBB/WHO/WTO).",
+      "pedoman": "Ketiga definisi & contoh tepat (10)."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 faktor pendorong terjadinya kerja sama antarnegara!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Perbedaan sumber daya alam, perbedaan iklim/kondisi geografis, perbedaan penguasaan ilmu pengetahuan dan teknologi, serta kepentingan menjaga perdamaian dunia.",
+      "pedoman": "Minimal 3 faktor tepat (10)."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali tanggal pendirian ASEAN, nama deklarasinya, dan 5 negara pendirinya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Tanggal 8 Agustus 1967, melalui Deklarasi Bangkok, oleh Indonesia, Malaysia, Singapura, Thailand, dan Filipina.",
+      "pedoman": "Tanggal & deklarasi (4), 5 negara (6)."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan makna politik luar negeri \"bebas aktif\" yang dianut Indonesia!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bebas berarti tidak memihak pada salah satu blok kekuatan dunia. Aktif berarti berperan serta secara nyata dalam menjaga perdamaian, keadilan, dan kerja sama internasional.",
+      "pedoman": "Bebas (5), aktif (5)."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 pilar utama dalam Tujuan Pembangunan Berkelanjutan (SDGs)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pilar sosial, pilar ekonomi, pilar lingkungan, serta pilar hukum dan tata kelola.",
+      "pedoman": "Setiap pilar benar bernilai 2,5 poin."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 3 lembaga di bawah naungan PBB beserta bidang tugasnya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: WHO (kesehatan), UNESCO (pendidikan, sains, budaya), UNICEF (perlindungan anak), FAO (pangan dan pertanian).",
+      "pedoman": "Tiga lembaga dan bidang tepat (10)."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan 2 peran nyata Indonesia di organisasi ASEAN atau PBB!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: menjadi salah satu pendiri ASEAN dan tuan rumah Sekretariat ASEAN; mengirim Kontingen Garuda dalam misi perdamaian PBB; memediasi penyelesaian konflik kawasan secara damai.",
+      "pedoman": "Dua peran konkret dan benar (10)."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": false,
+      "soal": "Bagaimana hubungan antara kegiatan ekspor UMKM lokal dengan kesejahteraan masyarakat daerah?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Ekspor memperluas pasar penjualan, meningkatkan pendapatan perajin/nelayan, membuka lapangan kerja baru, dan mendorong peningkatan kualitas produk daerah.",
+      "pedoman": "Penjelasan runtut sebab-akibat (10)."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": false,
+      "soal": "Sebutkan 4 contoh aksi sederhana pelajar SMP yang mendukung tercapainya target SDGs 2030!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Membawa botol minum isi ulang (SDG 12), mematikan lampu/kipas saat kelas kosong (SDG 7/13), giat belajar dan saling membantu teman (SDG 4), menanam pohon/memilah sampah (SDG 15).",
+      "pedoman": "Setiap aksi relevan bernilai 2,5 poin."
+    },
+    {
+      "id": "ips-bab-4-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Kerja Sama Bilateral, Regional, Multilateral, dan SDGs.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa suatu negara yang kaya sumber daya alam tetap memerlukan kerja sama internasional?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena tidak semua jenis barang, teknologi pengolahan, modal, maupun tenaga ahli tersedia di dalam negeri, serta untuk memasarkan hasil produksinya dan menjaga stabilitas keamanan.",
+      "pedoman": "Alasan logis dan komprehensif (10)."
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "key": "pai/bab-7/sub-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 7,
+  "babJudul": "Meraih Ketenangan Jiwa dengan Meyakini Qada dan Qadar",
+  "subBabNo": 1,
+  "subBabJudul": "Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Akidah Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mendalami enam rukun iman termasuk iman kepada qada dan qadar."
+  ],
+  "atp": [
+    "Membedakan pengertian qada dan qadar sebagai rukun iman keenam.",
+    "Membedakan takdir mubram dan takdir mu’allaq disertai contoh nyata.",
+    "Menjelaskan hubungan ikhtiar, doa, dan tawakal dalam kehidupan pelajar kelas IX."
+  ],
+  "petaBab": [
+    {
+      "subBab": "7.1 Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq",
+      "cp": "Elemen Akidah Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mendalami enam rukun iman termasuk iman kepada qada dan qadar.",
+      "tujuan": "Membedakan pengertian qada dan qadar sebagai rukun iman keenam."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Qada",
+      "arti": "Ketetapan Allah Swt. terhadap segala sesuatu sejak zaman azali (sebelum alam diciptakan).",
+      "contohKalimat": "Iman kepada qada adalah bagian dari rukun iman keenam."
+    },
+    {
+      "istilah": "Qadar",
+      "arti": "Perwujudan atau ukuran nyata dari ketetapan Allah Swt. yang terjadi pada makhluk.",
+      "contohKalimat": "Lahirnya seorang bayi pada waktu tertentu adalah wujud qadar."
+    },
+    {
+      "istilah": "Takdir Mubram",
+      "arti": "Takdir Allah Swt. yang bersifat pasti dan tidak dapat diubah oleh usaha manusia.",
+      "contohKalimat": "Jenis kelamin saat lahir dan datangnya ajal termasuk takdir mubram."
+    },
+    {
+      "istilah": "Takdir Mu’allaq",
+      "arti": "Takdir yang masih bergantung pada ikhtiar (usaha) dan doa manusia atas izin Allah Swt.",
+      "contohKalimat": "Kepandaian dan nilai ujian yang baik termasuk takdir mu’allaq."
+    },
+    {
+      "istilah": "Ikhtiar",
+      "arti": "Usaha sungguh-sungguh untuk mencapai tujuan yang baik.",
+      "contohKalimat": "Belajar rutin sebelum Asesmen Akhir Jenjang adalah bentuk ikhtiar."
+    },
+    {
+      "istilah": "Tawakal",
+      "arti": "Berserah diri kepada Allah Swt. setelah berusaha maksimal dan berdoa.",
+      "contohKalimat": "Setelah menjawab soal ujian dengan jujur, siswa bertawakal atas hasilnya."
+    }
+  ],
+  "pemantik": [
+    "Mengapa kita tetap wajib belajar giat menjelang ujian kelas IX meskipun segala sesuatu berada dalam ketetapan Allah Swt.?",
+    "Pernahkah rencanamu gagal padahal sudah berusaha keras? Bagaimana sikap tenang yang diajarkan Islam?",
+    "Apa perbedaan antara hal yang bisa kita usahakan dan hal yang mutlak di luar kendali kita?"
+  ],
+  "pengertian": {
+    "definisi": "Iman kepada qada dan qadar (rukun iman ke-6) adalah meyakini sepenuh hati bahwa Allah Swt. telah menetapkan segala sesuatu sejak zaman azali (qada) dan mewujudkannya sesuai ukuran serta kehendak-Nya (qadar), sambil tetap mewajibkan manusia berikhtiar, berdoa, dan bertawakal.",
+    "contoh": [
+      "Di rumah: menjaga pola makan sehat dan berobat saat sakit sebagai ikhtiar menjaga kesehatan.",
+      "Di sekolah: menghafal materi, menulis ulang uraian, dan berdoa sebelum ujian sebagai usaha meraih prestasi (takdir mu’allaq).",
+      "Di Sidoarjo/Porong: petani tambak merawat kualitas air dan pakan bandeng secara tekun (ikhtiar), lalu bersyukur dan bertawakal saat musim panen tiba."
+    ],
+    "penerapan": "Keyakinan pada takdir melahirkan jiwa yang optimis, gigih berusaha, rendah hati saat berhasil (tidak sombong), dan sabar saat menghadapi ujian hidup (tidak putus asa).",
+    "kaitanKonsep": "Beriman pada qada dan qadar melengkapi lima rukun iman sebelumnya dan berhubungan langsung dengan akhlak sabar, syukur, serta kerja keras."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Perbedaan Qada dan Qadar"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Qada adalah ketetapan atau rencana Allah Swt. sejak zaman azali sebelum makhluk diciptakan, sedangkan qadar adalah pelaksanaan nyata dari ketetapan tersebut sesuai kadar dan waktu yang dikehendaki-Nya. Dalam percakapan sehari-hari, gabungan qada dan qadar sering disebut takdir."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Takdir Mubram dan Takdir Mu’allaq",
+      "kolom": [
+        "Aspek",
+        "Takdir Mubram",
+        "Takdir Mu’allaq"
+      ],
+      "baris": [
+        [
+          "Sifat",
+          "Mutlak, pasti, tidak berubah oleh usaha manusia.",
+          "Tergantung pada ikhtiar dan doa atas izin Allah Swt."
+        ],
+        [
+          "Peran Manusia",
+          "Menerima dengan ikhlas, sabar, dan rida.",
+          "Wajib berusaha maksimal dan berdoa sungguh-sungguh."
+        ],
+        [
+          "Contoh",
+          "Ajal/kematian, hari kiamat, orang tua kandung, matahari terbit dari timur.",
+          "Kepandaian, kesehatan, prestasi belajar, kesejahteraan usaha."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Rumus Emas: Ikhtiar + Doa + Tawakal"
+    },
+    {
+      "tipe": "daftar",
+      "urut": true,
+      "item": [
+        "Ikhtiar: berusaha sungguh-sungguh dengan cara halal dan terencana (QS. ar-Ra’d/13: 11 mengingatkan bahwa Allah tidak mengubah nasib suatu kaum kecuali mereka mengubah dirinya sendiri).",
+        "Doa: memohon pertolongan, petunjuk, dan keberkahan kepada Allah Swt.",
+        "Tawakal: menyerahkan hasil akhir dengan hati tenang; jika berhasil bersyukur, jika belum berhasil bersabar dan introspeksi."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Hikmah Beriman kepada Qada dan Qadar"
+    },
+    {
+      "tipe": "daftar",
+      "item": [
+        "Hati menjadi lebih tenang, tidak cemas berlebihan, dan tidak mudah putus asa.",
+        "Terhindar dari sifat sombong (takabur) ketika meraih juara atau nilai tinggi.",
+        "Tumbuh etos kerja, disiplin, dan sikap optimis dalam menyongsong masa depan."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Iman kepada qada dan qadar adalah rukun iman yang keenam.",
+    "Qada adalah ketetapan Allah Swt. sejak zaman azali; qadar adalah perwujudan nyata ketetapan tersebut sesuai ukuran-Nya.",
+    "Takdir mubram adalah takdir pasti yang tidak dapat diubah manusia (contoh: ajal, kiamat, orang tua kandung).",
+    "Takdir mu’allaq adalah takdir yang berkaitan dengan ikhtiar dan doa manusia (contoh: kepandaian, prestasi, kesehatan, rezeki).",
+    "QS. ar-Ra’d/13: 11: Allah tidak mengubah keadaan suatu kaum sebelum mereka berusaha mengubah keadaan diri mereka sendiri.",
+    "Tiga tahapan sikap mukmin: Ikhtiar (usaha maksimal) → Doa → Tawakal (berserah diri).",
+    "Sikap saat hasil baik adalah syukur (tidak sombong); saat belum sesuai harapan adalah sabar dan evaluasi diri."
+  ],
+  "tahukahKamu": "Istilah tawakal sering disalahartikan sebagai diam tanpa usaha. Padahal, Rasulullah saw. berpesan kepada pemilik unta: \"Ikatlah untamu terlebih dahulu, baru kemudian bertawakallah!\" (HR. Tirmidzi).",
+  "rangkuman": [
+    "Qada (ketetapan azali) dan qadar (perwujudan nyata) wajib diyakini sebagai rukun iman ke-6.",
+    "Takdir terbagi menjadi takdir mubram (mutlak) dan mu’allaq (terkait ikhtiar dan doa).",
+    "Ikhtiar, doa, dan tawakal menumbuhkan ketenangan jiwa, rasa syukur, dan ketangguhan mental."
+  ],
+  "gambar": [
+    {
+      "id": "pai-bab-7-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema hubungan qada, qadar, takdir mubram, takdir mu’allaq, serta alur ikhtiar–doa–tawakal.",
+      "alt": "Skema hubungan qada, qadar, takdir mubram, takdir mu’allaq, serta alur ikhtiar–doa–tawakal.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Agama Islam dan Budi Pekerti grade 9 topic Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 7 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Agama Islam dan Budi Pekerti",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Di Bab 7 ini kita belajar tentang qada dan qadar, rukun iman yang keenam! Dengan memadukan ikhtiar, doa, dan tawakal, hati kita akan lebih tenang menghadapi ujian kelas 9.",
+  "pilgan": [
+    {
+      "id": "pai-bab-7-sub-1-pg-01",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (mudah).",
+      "soal": "Iman kepada qada dan qadar merupakan rukun iman yang ke-....",
+      "pilihan": {
+        "A": "empat",
+        "B": "enam",
+        "C": "lima",
+        "D": "tiga"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutan rukun iman keenam adalah iman kepada qada dan qadar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-02",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (mudah).",
+      "soal": "Ketetapan Allah Swt. sejak zaman azali sebelum makhluk diciptakan disebut ....",
+      "pilihan": {
+        "A": "qada",
+        "B": "ikhtiar",
+        "C": "syukur",
+        "D": "israf"
+      },
+      "kunci": "A",
+      "pembahasan": "Qada adalah ketetapan Allah sejak zaman azali.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-03",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (mudah).",
+      "soal": "Perwujudan nyata dari ketetapan Allah Swt. pada makhluk sesuai kadar dan waktunya disebut ....",
+      "pilihan": {
+        "A": "syirik",
+        "B": "riya",
+        "C": "qadar",
+        "D": "fasad"
+      },
+      "kunci": "C",
+      "pembahasan": "Qadar adalah pelaksanaan/ukuran nyata dari qada Allah Swt.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-04",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (mudah).",
+      "soal": "Takdir Allah Swt. yang bersifat pasti dan tidak dapat diubah oleh usaha manusia disebut ....",
+      "pilihan": {
+        "A": "takdir mu’allaq",
+        "B": "ikhtiar",
+        "C": "tawakal",
+        "D": "takdir mubram"
+      },
+      "kunci": "D",
+      "pembahasan": "Takdir mubram bersifat mutlak seperti ajal dan kiamat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-05",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (mudah).",
+      "soal": "Usaha sungguh-sungguh yang dilakukan manusia untuk mencapai tujuan baik disebut ....",
+      "pilihan": {
+        "A": "ikhtiar",
+        "B": "pasrah",
+        "C": "lalai",
+        "D": "takabur"
+      },
+      "kunci": "A",
+      "pembahasan": "Ikhtiar berarti berupaya keras secara terencana dan halal.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-06",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Contoh berikut yang termasuk takdir mubram adalah ....",
+      "pilihan": {
+        "A": "nilai rapor yang tinggi",
+        "B": "datangnya ajal (kematian) seseorang",
+        "C": "kemampuan berbicara bahasa Inggris",
+        "D": "juara lomba futsal kecamatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Ajal adalah ketetapan mutlak Allah yang tidak dapat diubah manusia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-07",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Contoh berikut yang termasuk takdir mu’allaq adalah ....",
+      "pilihan": {
+        "A": "hari terjadinya kiamat",
+        "B": "matahari terbit dari timur",
+        "C": "kepandaian karena rajin belajar",
+        "D": "siapa orang tua kandung kita"
+      },
+      "kunci": "C",
+      "pembahasan": "Kepandaian dicapai melalui ikhtiar belajar dan doa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-08",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Urutan sikap seorang pelajar muslim menjelang Asesmen Akhir Jenjang yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "tawakal dulu tanpa belajar",
+        "B": "berdoa saja lalu tidur sepanjang hari",
+        "C": "menyontek lalu bersyukur",
+        "D": "ikhtiar belajar maksimal, berdoa, lalu bertawakal"
+      },
+      "kunci": "D",
+      "pembahasan": "Tawakal yang benar selalu didahului ikhtiar maksimal dan doa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-09",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Ayat Al-Qur’an yang menegaskan Allah tidak mengubah nasib suatu kaum kecuali mereka mengubah dirinya sendiri adalah ....",
+      "pilihan": {
+        "A": "QS. ar-Ra’d/13: 11",
+        "B": "QS. al-Ikhlas/112: 2",
+        "C": "QS. an-Nas/114: 1",
+        "D": "QS. al-Kautsar/108: 1"
+      },
+      "kunci": "A",
+      "pembahasan": "QS. ar-Ra’d/13: 11 menjadi dorongan kuat untuk berikhtiar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-10",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Arti sikap tawakal yang benar dalam ajaran Islam adalah ....",
+      "pilihan": {
+        "A": "diam menunggu keajaiban datang sendiri",
+        "B": "berserah diri kepada Allah setelah berusaha sungguh-sungguh dan berdoa",
+        "C": "menolak minum obat saat sakit parah",
+        "D": "menyalahkan orang lain saat mengalami kegagalan"
+      },
+      "kunci": "B",
+      "pembahasan": "Tawakal bukan pasrah malas, melainkan menyerahkan hasil pasca ikhtiar dan doa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-11",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Sikap seorang mukmin ketika ikhtiarnya membuahkan nilai 95 pada ujian Matematika adalah ....",
+      "pilihan": {
+        "A": "sombong dan meremehkan teman",
+        "B": "menganggap itu murni kehebatan sendiri",
+        "C": "bersyukur kepada Allah dan tetap rendah hati",
+        "D": "berhenti belajar pada bab berikutnya"
+      },
+      "kunci": "C",
+      "pembahasan": "Beriman kepada takdir mencegah rasa sombong saat berhasil.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-12",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Sikap tepat ketika sudah belajar keras tetapi nilai belum mencapai target adalah ....",
+      "pilihan": {
+        "A": "putus asa dan membuang buku",
+        "B": "marah kepada guru pengampu",
+        "C": "berhenti mengikuti ujian susulan",
+        "D": "sabar, mengevaluasi cara belajar, dan mencoba lagi"
+      },
+      "kunci": "D",
+      "pembahasan": "Kegagalan disikapi dengan sabar, introspeksi, dan perbaikan ikhtiar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-13",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Pesan hadis Nabi \"Ikatlah untamu terlebih dahulu, baru bertawakallah\" mengajarkan ....",
+      "pilihan": {
+        "A": "ikhtiar nyata wajib dilakukan sebelum berserah diri",
+        "B": "unta tidak boleh dipelihara di padang pasir",
+        "C": "doa tidak diperlukan jika tali sudah kuat",
+        "D": "manusia boleh mengabaikan keselamatan harta"
+      },
+      "kunci": "A",
+      "pembahasan": "Hadis riwayat Tirmidzi itu menegaskan keseimbangan ikhtiar dan tawakal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-14",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sedang).",
+      "soal": "Salah satu hikmah terbesar meyakini qada dan qadar bagi kesehatan mental pelajar adalah ....",
+      "pilihan": {
+        "A": "mudah panik saat melihat soal sulit",
+        "B": "hati lebih tenang dan optimis menghadapi tantangan",
+        "C": "malas mengerjakan tugas harian",
+        "D": "iri terhadap prestasi sahabat"
+      },
+      "kunci": "B",
+      "pembahasan": "Keyakinan pada takdir memberi ketenangan jiwa dan optimisme.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-15",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sulit).",
+      "soal": "Petani tambak di Sidoarjo membersihkan kolam, memilih benih bandeng unggul, dan memantau kadar air setiap pagi. Sikap tersebut menunjukkan ....",
+      "pilihan": {
+        "A": "pengingkaran terhadap qada dan qadar",
+        "B": "sikap malas karena mengandalkan cuaca",
+        "C": "penerapan ikhtiar nyata dalam menjemput takdir mu’allaq",
+        "D": "sikap israf terhadap pakan ikan"
+      },
+      "kunci": "C",
+      "pembahasan": "Merawat tambak secara ilmiah adalah ikhtiar terpuji dalam takdir mu’allaq.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-16",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sulit).",
+      "soal": "Rina berkata, \"Buat apa aku belajar, toh nilaiku sudah ditentukan takdir.\" Kekeliruan utama pernyataan Rina adalah ....",
+      "pilihan": {
+        "A": "ia lupa membawa alat tulis ke sekolah",
+        "B": "ia terlalu banyak berdoa sebelum tidur",
+        "C": "ia menyamakan ujian sekolah dengan lomba lari",
+        "D": "ia mengira prestasi adalah takdir mubram, padahal termasuk takdir mu’allaq yang butuh ikhtiar"
+      },
+      "kunci": "D",
+      "pembahasan": "Prestasi belajar bergantung pada usaha dan doa (takdir mu’allaq).",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-17",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sulit).",
+      "soal": "Bandingkan dua peristiwa: (X) siswa sembuh setelah minum obat dan istirahat, (Y) gunung berapi berada di jalur tektonik dan waktu lahir seseorang. Klasifikasi yang tepat adalah ....",
+      "pilihan": {
+        "A": "(X) takdir mu’allaq, (Y) takdir mubram",
+        "B": "(X) takdir mubram, (Y) takdir mu’allaq",
+        "C": "keduanya takdir mubram",
+        "D": "keduanya bukan takdir"
+      },
+      "kunci": "A",
+      "pembahasan": "Usaha berobat adalah mu’allaq; waktu lahir tidak bisa diubah (mubram).",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-18",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sulit).",
+      "soal": "Mengapa orang yang beriman pada qada dan qadar terhindar dari sifat takabur (sombong)?",
+      "pilihan": {
+        "A": "Karena ia tidak pernah meraih prestasi apa pun",
+        "B": "Karena ia sadar keberhasilan adalah karunia Allah Swt. yang menyertai usahanya",
+        "C": "Karena Islam melarang siswa mendapat nilai tinggi",
+        "D": "Karena semua nilai ujian selalu sama rata"
+      },
+      "kunci": "B",
+      "pembahasan": "Kesadaran bahwa hasil akhir adalah izin Allah menumbuhkan kerendahan hati.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-19",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sulit).",
+      "soal": "Ketika menghadapi teman yang sedih karena kalah lomba pidato tingkat SMP, nasihat terbaik sesuai Bab 7 adalah ....",
+      "pilihan": {
+        "A": "menyuruhnya berhenti ikut lomba selamanya",
+        "B": "menertawakannya agar tidak tegang",
+        "C": "menguatkannya agar sabar, bersyukur atas pengalaman, mengevaluasi latihan, dan tetap optimis",
+        "D": "menuduh juri berlaku curang tanpa bukti"
+      },
+      "kunci": "C",
+      "pembahasan": "Empati, sabar, dan dorongan evaluasi diri mencerminkan keimanan pada takdir.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-7-sub-1-pg-20",
+      "indikator": "Menguasai konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq (sulit).",
+      "soal": "Gabungan sikap ideal seorang muslim dalam menghadapi suka dan duka menurut ajaran qada dan qadar adalah ....",
+      "pilihan": {
+        "A": "takabur saat senang, putus asa saat sedih",
+        "B": "lalai saat senang, marah saat sedih",
+        "C": "diam saat senang, menyalahkan takdir saat sedih",
+        "D": "syukur saat mendapat nikmat, sabar saat mendapat ujian"
+      },
+      "kunci": "D",
+      "pembahasan": "Syukur dan sabar adalah dua sayap ketenangan jiwa seorang mukmin.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-bab-7-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian qada dan qadar dengan kata-katamu sendiri!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Qada adalah ketetapan Allah Swt. sejak zaman azali sebelum makhluk diciptakan. Qadar adalah perwujudan atau ukuran nyata dari ketetapan Allah yang terjadi pada makhluk.",
+      "pedoman": "Qada = 5; qadar = 5."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali perbedaan takdir mubram dan takdir mu’allaq beserta masing-masing 2 contoh!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Mubram: pasti, tidak berubah oleh usaha manusia (ajal, orang tua kandung/kiamat). Mu’allaq: terkait ikhtiar & doa (kepandaian, kesehatan/prestasi/rezeki).",
+      "pedoman": "Mubram+contoh = 6; mu’allaq+contoh = 6."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian ikhtiar, doa, dan tawakal!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Ikhtiar: usaha sungguh-sungguh secara halal. Doa: memohon pertolongan kepada Allah Swt. Tawakal: berserah diri atas hasil akhir setelah ikhtiar dan doa.",
+      "pedoman": "Masing-masing 3 poin."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pokok kandungan QS. ar-Ra’d/13: 11!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Allah Swt. tidak akan mengubah keadaan (nasib) suatu kaum sebelum kaum tersebut berusaha mengubah keadaan diri mereka sendiri.",
+      "pedoman": "Inti ayat lengkap = 9 poin."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 hikmah beriman kepada qada dan qadar bagi pelajar!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "1) Hati tenang dan tidak mudah putus asa; 2) Terhindar dari sifat sombong saat berhasil; 3) Tumbuh semangat kerja keras, disiplin, dan optimis.",
+      "pedoman": "3 hikmah × 3 poin = 9."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pesan hadis Rasulullah saw. tentang \"mengikat unta\"!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Rasulullah saw. berpesan agar mengikat unta terlebih dahulu (berikhtiar menjaga), baru kemudian bertawakal kepada Allah Swt. (HR. Tirmidzi).",
+      "pedoman": "Inti pesan lengkap = 9 poin."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa sikap \"malas belajar karena nilai sudah ditakdirkan\" keliru dalam Islam? Jelaskan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena nilai dan kepandaian termasuk takdir mu’allaq yang berkaitan dengan usaha (ikhtiar) dan doa, dan manusia tidak mengetahui isi catatan takdirnya sehingga wajib berusaha maksimal.",
+      "pedoman": "Alasan logis & akidah tepat = 10 poin."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": false,
+      "soal": "Bagaimana sikap yang seharusnya dilakukan siswa saat: (a) meraih juara 1, dan (b) belum lolos seleksi lomba?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "(a) Bersyukur kepada Allah, rendah hati, tidak sombong, dan terus belajar. (b) Bersabar, menerima dengan ikhlas, mengevaluasi kekurangan, dan giat berlatih lagi.",
+      "pedoman": "Masing-masing 5 poin."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": false,
+      "soal": "Berikan 2 contoh nyata penerapan ikhtiar dan tawakal di lingkungan masyarakat Sidoarjo/Porong!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: petani tambak merawat air dan pakan bandeng secara tekun lalu bertawakal saat panen; pengrajin UMKM Tanggulangin menjaga mutu jahitan dan pemasaran lalu menyerahkan hasil rezeki kepada Allah.",
+      "pedoman": "2 contoh jelas × 5 poin = 10."
+    },
+    {
+      "id": "pai-bab-7-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Pengertian Qada, Qadar, Takdir Mubram dan Mu’allaq.",
+      "tipeTulisKembali": false,
+      "soal": "Susunlah 3 rencana ikhtiar belajarmu selama 1 bulan menjelang Asesmen Akhir Jenjang!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Contoh: (1) jadwal menghafal 1 sub bab per hari, (2) menulis ulang 10 soal uraian tiap akhir pekan, (3) berlatih 20 PG dengan jujur serta berdoa setiap selesai salat.",
+      "pedoman": "3 rencana konkret × 4 poin = 12."
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "key": "bjawa/bab-4/sub-1",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa (Jawa Timur)",
+  "babNo": 4,
+  "babJudul": "Wulangan 4: Teks Pidhato (Sesorah) lan Pranatacara",
+  "subBabNo": 1,
+  "subBabJudul": "Struktur Sesorah lan Unggah-Ungguh Basa Krama",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": false,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase D: Peserta didik mampu memahami struktur teks pidhato (sesorah), kaidah unggah-ungguh basa (ngoko–krama), serta menyusun dan menyampaikan sesorah sederhana secara santun."
+  ],
+  "atp": [
+    "Mengidentifikasi 6 bagian struktur teks sesorah (salam pambuka, purwaka, surasa, dudutan, pangarep-arep, wasana basa).",
+    "Membedakan empat ragam unggah-ungguh basa Jawa (ngoko lugu, ngoko alus, krama lugu, krama alus).",
+    "Membedakan empat metode penyampaian pidhato (impromptu, memoriter, naskah, ekstemporan)."
+  ],
+  "petaBab": [
+    {
+      "subBab": "4.1 Struktur Sesorah lan Unggah-Ungguh Basa Krama",
+      "cp": "CP Mulok Bahasa Jawa Jatim Fase D: Peserta didik mampu memahami struktur teks pidhato (sesorah), kaidah unggah-ungguh basa (ngoko–krama), serta menyusun dan menyampaikan sesorah sederhana secara santun.",
+      "tujuan": "Mengidentifikasi 6 bagian struktur teks sesorah (salam pambuka, purwaka, surasa, dudutan, pangarep-arep, wasana basa)."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Sesorah (Pidhato)",
+      "arti": "Medharake gagasan utawa panemu ana ing sangarepe wong akeh kanthi basa kang runtut lan sopan.",
+      "contohKalimat": "Wakil kelas IX ngaturake sesorah perpisahan sekolah."
+    },
+    {
+      "istilah": "Pranatacara",
+      "arti": "Wong kang nduweni jejibahan nata lan nglantarake lakune sawijining adicara (MC).",
+      "contohKalimat": "Pranatacara mbuka adicara kanthi basa krama alus."
+    },
+    {
+      "istilah": "Purwaka Basa",
+      "arti": "Perangan pambuka sesorah kang isine pakurmatan (sapaan) lan puji syukur marang Gusti.",
+      "contohKalimat": "Purwaka basa diwiwiti kanthi ngaturake panuwun marang tamu."
+    },
+    {
+      "istilah": "Surasa Basa",
+      "arti": "Perangan isi utawa wose (inti) sesorah kang diandharake marang pamireng.",
+      "contohKalimat": "Surasa basa ngemot pamit lan nyuwun pangestu kelas IX."
+    },
+    {
+      "istilah": "Wasana Basa",
+      "arti": "Perangan panutup sesorah kang isine nyuwun pangapura lan salam panutup.",
+      "contohKalimat": "Ing wasana basa, pamicara nyuwun pangapura menawa ana kaluputan."
+    },
+    {
+      "istilah": "Krama Alus",
+      "arti": "Ragam basa Jawa paling sopan (tembung krama + krama inggil) kanggo wong kang luwih tuwa/diajeni.",
+      "contohKalimat": "Sesorah resmi ing ngarepe guru becike nganggo krama alus."
+    }
+  ],
+  "pemantik": [
+    "Nalika melu adicara perpisahan kelas IX utawa rapat karang taruna, basa apa kang digunakake pranatacara?",
+    "Apa bedane ngomong marang kanca sakelas karo matur marang Bapak/Ibu Kepala Sekolah?",
+    "Geneya pamicara sesorah perlu nggatekake intonasi, polatan (ekspresi), lan sikep awak?"
+  ],
+  "pengertian": {
+    "definisi": "Sesorah (pidhato/tanggap wacana) yaiku kagiyatan micara ana ing sangarepe wong akeh kanggo ngandharake gagasan, informasi, utawa pangajak kanthi tujuwan tartamtu. Ing budaya Jawa, sesorah nggatekake struktur baku, unggah-ungguh basa (utamane krama alus), sarta sikep kang trapsila (sopan).",
+    "contoh": [
+      "Sesorah wakil siswa kelas IX ing adicara purnawiyata (perpisahan sekolah) ing Porong.",
+      "Sesorah ketua OSIS nalika mengeti Dina Pendidikan Nasional utawa HUT RI.",
+      "Pranatacara (MC) ing adicara halalbihalal sekolah utawa mantenan ing kampung."
+    ],
+    "penerapan": "Nguwasani sesorah lan basa krama nglatih kapercayan dhiri, tata krama marang wong tuwa/guru, lan nguri-uri budaya Jawa Timur.",
+    "kaitanKonsep": "Gathuk karo katrampilan micara ing Bahasa Indonesia Bab 6 lan drama Jawa ing Wulangan 5."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Cengkorongan (Struktur) Teks Sesorah"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Urutan Struktur Baku Sesorah",
+      "kolom": [
+        "Urutan",
+        "Perangan",
+        "Isi Pokok / Tuladha Cekak"
+      ],
+      "baris": [
+        [
+          "1",
+          "Salam Pambuka",
+          "Assalamu’alaikum wr. wb. / Sugeng enjang / Nuwun."
+        ],
+        [
+          "2",
+          "Purwaka Basa",
+          "Atur pakurmatan (Bapak Kepala Sekolah, Ibu Guru...) lan puji syukur marang Gusti."
+        ],
+        [
+          "3",
+          "Surasa Basa (Isi)",
+          "Wose/inti pidhato (upamane ngaturake panuwun, pamit, utawa ajakan jaga lingkungan)."
+        ],
+        [
+          "4",
+          "Dudutan (Simpulan)",
+          "Ringkesan cekak saka isi kang wis diandharake."
+        ],
+        [
+          "5",
+          "Pangarep-arep",
+          "Pandonga utawa panyuwunan supaya ana paedah kanggo pamireng."
+        ],
+        [
+          "6",
+          "Wasana Basa & Salam Panutup",
+          "Atur panuwun, nyuwun pangapura kaluputan basa, banjur salam panutup."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Patang Metode Maca Sesorah"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Impromptu (dadakan): tanpa persiapan lan tanpa naskah, langsung micara.",
+        "Memoriter (apalan): naskah ditulis dhisik banjur diapalake kabeh.",
+        "Manuskrip (naskah): maca teks resmi wiwit awal nganti pungkasan (lumrah ing pidhato kenegaraan).",
+        "Ekstemporan (cathetan cilik): nyiapake cengkorongan/poin-poin penting banjur dikembangake kanthi luwes."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Unggah-Ungguh Basa Jawa"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Tembung ngoko kanggo kanca akrab (mangan, turu, lunga, teka, omah). Tembung krama alus/inggil kanggo ngajeni wong tuwa utawa guru (dhahar, sare, tindak, rawuh, dalem). Elinga: krama inggil ORA oleh kanggo awake dhewe (upamane: \"Bapak sampun dhahar, kula sampun nedha\")."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "4 Perkara Penting Nalika Sesorah (4W)",
+      "isi": "Wicara (pocapan/vokal cetha), Wirama (intonasi/banter-lirih), Wiraga (sikep awak lan patrap sopan), lan Wirasa (penghayatan/polatan jumbuh karo swasana)."
+    }
+  ],
+  "hafalkan": [
+    "Struktur sesorah: salam pambuka → purwaka basa → surasa basa → dudutan → pangarep-arep → wasana basa → salam panutup.",
+    "Purwaka = pambuka (pakurmatan & syukur); Surasa = isi; Wasana = panutup (nyuwun pangapura).",
+    "4 metode sesorah: impromptu (dadakan), memoriter (apalan), manuskrip (maca naskah), ekstemporan (cathetan poin).",
+    "Pranatacara = MC (panata adicara); pamedhar sabda = wong kang sesorah.",
+    "Tuladha ngoko → krama madya → krama inggil: mangan → nedha → dhahar; turu → tilem → sare; lunga → kesah → tindak; teka → dhateng → rawuh.",
+    "Krama inggil dienggo ngajeni wong liya, dudu kanggo awake dhewe."
+  ],
+  "tahukahKamu": "Ing tradisi Jawa, ukara \"Nuwun, kula nuwun\" lan \"Cekap semanten atur kula, mbok bilih wonten klenta-klentuning atur nyuwun agunging samodra pangaksami\" mujudake simbol andhap asor (rendah hati).",
+  "rangkuman": [
+    "Sesorah disusun kanthi urutan runtut wiwit salam pambuka, purwaka, surasa, dudutan, pangarep-arep, nganti wasana basa.",
+    "Metode ekstemporan (nggawa cathetan cilik) paling luwes kanggo siswa amarga ora kaku kaya maca teks lan ora gampang lali kaya apalan.",
+    "Sesorah resmi marang guru lan tamu nggunakake ragam basa krama alus kanthi trep.",
+    "Supaya sesorah narik kawigaten, pamicara kudu nguwasani wicara, wirama, wiraga, lan wirasa."
+  ],
+  "gambar": [
+    {
+      "id": "bjawa-bab-4-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "alt": "Ilustrasi dan skema konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Muatan Lokal Bahasa Jawa (Jawa Timur) grade 9 topic Struktur Sesorah lan Unggah-Ungguh Basa Krama, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pedoman Muatan Lokal Bahasa Jawa SMP/MTs Provinsi Jawa Timur (Kirtya Basa Kelas IX)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2023,
+      "halaman": "Bab 4 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Muatan Lokal Bahasa Jawa (Jawa Timur)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Sugeng rawuh sobat MauPintar! Ing Wulangan 4 Basa Jawa iki kita sinau teks pidhato utawa sesorah lan unggah-ungguh basa krama. Ayo diapalake urutan perangan sesorah wiwit purwaka, surasa, nganti wasana basa. Nguri-uri basa Jawa kanthi sopan santun iku tandha bocah pinter lan nduweni budi pekerti luhur!",
+  "pilgan": [
+    {
+      "id": "bjawa-bab-4-sub-1-pg-01",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Perangan teks sesorah kang isine ngaturake puji syukur marang Gusti Kang Maha Kuwasa lan atur pakurmatan marang tamu diarani ....",
+      "pilihan": {
+        "A": "purwaka basa",
+        "B": "surasa basa",
+        "C": "wasana basa",
+        "D": "dudutan"
+      },
+      "kunci": "A",
+      "pembahasan": "Purwaka basa minangka pambuka kang ngemot pakurmatan lan rasa syukur.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-02",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Inti utawa wose gagasan kang diandharake sajrone sesorah mapan ana ing perangan ....",
+      "pilihan": {
+        "A": "salam pambuka",
+        "B": "surasa basa",
+        "C": "wasana basa",
+        "D": "salam panutup"
+      },
+      "kunci": "B",
+      "pembahasan": "Surasa basa tegese isi utama pidhato.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-03",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "\"Cekap semanten atur kula, menawi wonten lepat nyuwun agunging pangaksami.\" Ukara kasebut kalebu perangan ....",
+      "pilihan": {
+        "A": "purwaka basa",
+        "B": "salam pambuka",
+        "C": "wasana basa",
+        "D": "pangarep-arep"
+      },
+      "kunci": "C",
+      "pembahasan": "Panuwun pangapura lan panutup minangka ciri khas wasana basa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-04",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Wong kang nduweni tugas nata lan nglantarake urut-urutane sawijining adicara (MC) ing basa Jawa diarani ....",
+      "pilihan": {
+        "A": "dhalang",
+        "B": "sinden",
+        "C": "niyaga",
+        "D": "pranatacara"
+      },
+      "kunci": "D",
+      "pembahasan": "Pranatacara uga asring diarani panata adicara utawa pembawa acara.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-05",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (sedang).",
+      "soal": "Metode sesorah kanthi cara nyiapake cathetan cilik arupa pokok-pokok pikiran banjur dikembangake dhewe nalika micara diarani ....",
+      "pilihan": {
+        "A": "ekstemporan",
+        "B": "impromptu",
+        "C": "memoriter",
+        "D": "manuskrip"
+      },
+      "kunci": "A",
+      "pembahasan": "Ekstemporan nggunakake garis gedhe (outline) supaya luwes lan tetep runtut.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-06",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Metode sesorah kang ditindakake kanthi dadakan tanpa persiapan lan tanpa teks diarani ....",
+      "pilihan": {
+        "A": "manuskrip",
+        "B": "impromptu",
+        "C": "memoriter",
+        "D": "ekstemporan"
+      },
+      "kunci": "B",
+      "pembahasan": "Impromptu yaiku pidhato dadakan amarga kahanan tartamtu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-07",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "\"Mugi-mugi adhik-adhik kelas VII lan VIII tansah sregep sinau lan saged nglajengaken prestasi sekolah.\" Ukara iki kalebu perangan ....",
+      "pilihan": {
+        "A": "salam pambuka",
+        "B": "purwaka",
+        "C": "pangarep-arep",
+        "D": "identitas tamu"
+      },
+      "kunci": "C",
+      "pembahasan": "Pangarep-arep ngemot pandonga utawa panyuwunan marang pamireng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-08",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Nalika matur marang Bapak/Ibu Guru sajrone adicara purnawiyata sekolah, ragam basa kang paling trep yaiku ....",
+      "pilihan": {
+        "A": "ngoko lugu",
+        "B": "basa prokem",
+        "C": "ngoko kasar",
+        "D": "krama alus"
+      },
+      "kunci": "D",
+      "pembahasan": "Krama alus nuduhake rasa kurmat lan tata krama marang wong kang luwih tuwa/diajeni.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-09",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (sedang).",
+      "soal": "Ukara krama alus kang BENER miturut unggah-ungguh basa Jawa yaiku ....",
+      "pilihan": {
+        "A": "Bapak sampun dhahar, dene kula sampun nedha.",
+        "B": "Kula sampun dhahar, dene Bapak sampun nedha.",
+        "C": "Kula sampun sare ing kamar wingking.",
+        "D": "Bapak sampun mangan sega pecel."
+      },
+      "kunci": "A",
+      "pembahasan": "Krama inggil (dhahar, sare) kanggo wong tuwa/diajeni, dudu kanggo awake dhewe (nedha, tilem).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-10",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Tembung krama inggile tembung ngoko \"lunga\" lan \"teka\" yaiku ....",
+      "pilihan": {
+        "A": "tilem lan tangi",
+        "B": "tindak lan rawuh",
+        "C": "mlampah lan mantuk",
+        "D": "maos lan nyerat"
+      },
+      "kunci": "B",
+      "pembahasan": "lunga → tindak; teka → rawuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-11",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (sedang).",
+      "soal": "Sajrone babagan 4W nalika sesorah, sing dimaksud \"wirama\" yaiku ....",
+      "pilihan": {
+        "A": "klambi kang dienggo pamicara",
+        "B": "dhuwure panggung acara",
+        "C": "intonasi, banter-lirihe, lan cepet-aloning swara",
+        "D": "cacahe kursi tamu"
+      },
+      "kunci": "C",
+      "pembahasan": "Wirama ngatur lagu ukara supaya ora monoton lan kepenak dirungokake.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-12",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (sedang).",
+      "soal": "Sikep awak, obahe tangan, lan patrap sopan (trapsila) nalika madeg sesorah diarani ....",
+      "pilihan": {
+        "A": "wicara",
+        "B": "wirama",
+        "C": "wirasa",
+        "D": "wiraga"
+      },
+      "kunci": "D",
+      "pembahasan": "Wiraga (raga = awak) nyakup gestur lan sikap awak pamicara.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-13",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "\"Bapak Kepala Sekolah ingkang kinurmatan, Bapak saha Ibu Guru ingkang kula bektosi...\" Tembung \"kinurmatan\" tegese ....",
+      "pilihan": {
+        "A": "kang banget dikurmati",
+        "B": "kang lagi lunga",
+        "C": "kang durung rawuh",
+        "D": "kang isih enom"
+      },
+      "kunci": "A",
+      "pembahasan": "Kinurmatan (seselan -in- + kurmat + -an) tegese yang dihormati.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-14",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Tembung \"kula nyuwun agunging samodra pangaksami\" ngemu teges ....",
+      "pilihan": {
+        "A": "aku njaluk hadiah akeh",
+        "B": "aku nyuwun pangapura kang gedhe banget",
+        "C": "aku arep lunga menyang segara",
+        "D": "aku pamit mulih dhisik"
+      },
+      "kunci": "B",
+      "pembahasan": "Samodra pangaksami minangka pralambang pangapura kang jembar kaya segara.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-15",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (sedang).",
+      "soal": "Kelemahane metode sesorah MEMORITER (apalan) yaiku ....",
+      "pilihan": {
+        "A": "ora perlu nulis naskah",
+        "B": "tansah nggawa buku kandel",
+        "C": "yen lali siji ukara bisa mandheg lan bingung",
+        "D": "swara dadi luwih banter"
+      },
+      "kunci": "C",
+      "pembahasan": "Ngandhalake apalan mentah rawan mandheg yen pamicara grogi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-16",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Tembung ngoko \"omah\" yen didadekake krama inggil (kanggo daleme simbah/guru) yaiku ....",
+      "pilihan": {
+        "A": "griya kula",
+        "B": "latar",
+        "C": "pawon",
+        "D": "dalem"
+      },
+      "kunci": "D",
+      "pembahasan": "Omah → griya (krama madya) → dalem (krama inggil).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-17",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Perangan \"dudutan\" sajrone teks sesorah tegese ....",
+      "pilihan": {
+        "A": "simpulan utawa ringkesan isi sesorah",
+        "B": "daftar panganan tamu",
+        "C": "salam pambuka pisan",
+        "D": "lagu daerah panutup"
+      },
+      "kunci": "A",
+      "pembahasan": "Dudutan ngringkes wose pidhato sadurunge panutup.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-18",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (mudah).",
+      "soal": "Kagiyatan pungkasan sadurunge mungkasi sesorah yaiku ngaturake ....",
+      "pilihan": {
+        "A": "atur pakurmatan maneh",
+        "B": "salam panutup",
+        "C": "jeneng lengkap wong tuwa",
+        "D": "daftar hadir kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutan pungkasan sesorah ditutup kanthi salam panutup.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-19",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (sedang).",
+      "soal": "Krama aluse ukara: \"Ibu tuku gula ing pasar\" yaiku ....",
+      "pilihan": {
+        "A": "Ibu tumbas gendhis wonten peken.",
+        "B": "Ibu tuku gendhis ing pasar.",
+        "C": "Ibu mundhut gendhis wonten ing peken.",
+        "D": "Ibu nyuwun gula ing toko."
+      },
+      "kunci": "C",
+      "pembahasan": "tuku (krama inggil) → mundhut; gula → gendhis; pasar → peken.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-pg-20",
+      "indikator": "Menguasai konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama (sedang).",
+      "soal": "Wong kang lagi ngaturake sesorah/pidhato ing adicara resmi uga diarani ....",
+      "pilihan": {
+        "A": "pandonga",
+        "B": "pamireng",
+        "C": "panitia",
+        "D": "pamedhar sabda"
+      },
+      "kunci": "D",
+      "pembahasan": "Pamedhar sabda tegese wong kang ngandharake sabda/pidhato.",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-bab-4-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 6 urutan perangan (struktur) teks sesorah kanthi runtut!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Salam pambuka, 2) Purwaka basa, 3) Surasa basa, 4) Dudutan, 5) Pangarep-arep, 6) Wasana basa lan salam panutup.",
+      "pedoman": "Enam urutan runtut lan bener (10)."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": true,
+      "soal": "Jlentrehna tegese purwaka basa, surasa basa, lan wasana basa!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Purwaka basa: pambuka (pakurmatan & puji syukur). Surasa basa: isi utama sesorah. Wasana basa: panutup (nyuwun pangapura & panuwun).",
+      "pedoman": "Katelune trep (10)."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutna lan terangna 4 metode maca sesorah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Impromptu (dadakan), memoriter (apalan), manuskrip (maca teks), lan ekstemporan (cathetan cilik/outline).",
+      "pedoman": "Saben metode bener 2,5 poin."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali tegese 4W nalika sesorah (wicara, wirama, wiraga, wirasa)!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Wicara (pocapan cetha), wirama (intonasi/tempo), wiraga (sikep awak/gestur), wirasa (penghayatan/ekspresi).",
+      "pedoman": "Saben unsur bener 2,5 poin."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutna krama madya lan krama inggile tembung ngoko iki: mangan, turu, lunga, teka!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "mangan → nedha → dhahar; turu → tilem → sare; lunga → kesah → tindak; teka → dhateng → rawuh.",
+      "pedoman": "Saben baris bener 2,5 poin."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": true,
+      "soal": "Apa bedane pranatacara karo pamedhar sabda?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pranatacara yaiku panata adicara (MC) kang nglantarake urutane acara. Pamedhar sabda yaiku wong kang ngaturake pidhato/sesorah.",
+      "pedoman": "Kalorone trep (10)."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": false,
+      "soal": "Owahana ukara ngoko iki dadi basa krama alus kang trep: \"Bapak wis turu, dene aku isih maca buku.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bapak sampun sare, dene kula taksih maos buku.",
+      "pedoman": "Tembung sare & kula maos trep (10)."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": false,
+      "soal": "Benerna kaluputan unggah-ungguh ing ukara iki: \"Bu Guru, kula badhe tindak dhateng perpustakaan rumiyin.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Salah amarga \"tindak\" (krama inggil) kanggo awake dhewe. Bener: \"Bu Guru, kula badhe kesah/dhateng perpustakaan rumiyin.\"",
+      "pedoman": "Identifikasi salah (5), pembetulan trep (5)."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": false,
+      "soal": "Gawea tuladha purwaka basa cekak (2–3 ukara) kanggo sesorah pengetan Dina Lingkungan Hidup ing sekolah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Tuladha: \"Bapak Kepala Sekolah ingkang kinurmatan, Bapak saha Ibu Guru ingkang kula bektosi, lan kanca-kanca ingkang kula tresnani. Sumangga kita ngaturaken puji syukur dhumateng Gusti Allah SWT awit rahmatipun kita saged makempal kanthi sehat ing adicara pengetan Dina Lingkungan Hidup.\"",
+      "pedoman": "Ana pakurmatan (5) lan puji syukur krama (5)."
+    },
+    {
+      "id": "bjawa-bab-4-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Struktur Sesorah lan Unggah-Ungguh Basa Krama.",
+      "tipeTulisKembali": false,
+      "soal": "Gawea tuladha wasana basa cekak (2 ukara) nganggo basa krama alus!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Tuladha: \"Cekap semanten atur kula, matur nuwun awit kawigatosanipun. Mbok bilih wonten klenta-klentuning atur, kula nyuwun agunging samodra pangaksami.\"",
+      "pedoman": "Ana panuwun, nyuwun pangapura, lan basa krama trep (10)."
+    }
+  ]
+}

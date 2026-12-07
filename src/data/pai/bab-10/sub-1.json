@@ -1,0 +1,560 @@
+{
+  "key": "pai/bab-10/sub-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 10,
+  "babJudul": "Mengapresiasi Peradaban Daulah Syafawi dan India Mughal",
+  "subBabNo": 1,
+  "subBabJudul": "Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Sejarah Peradaban Islam Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik menghayati kemajuan peradaban Islam masa Daulah Syafawi di Persia dan Daulah Mughal di India."
+  ],
+  "atp": [
+    "Mengidentifikasi latar berdiri dan puncak kejayaan Daulah Syafawi (Persia/Iran) dan Daulah Mughal (India).",
+    "Menyebutkan peninggalan arsitektur, seni, dan ilmu pengetahuan kedua daulah.",
+    "Mengambil ibrah (pelajaran) dari faktor kemajuan dan kemunduran peradaban Islam."
+  ],
+  "petaBab": [
+    {
+      "subBab": "10.1 Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal",
+      "cp": "Elemen Sejarah Peradaban Islam Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik menghayati kemajuan peradaban Islam masa Daulah Syafawi di Persia dan Daulah Mughal di India.",
+      "tujuan": "Mengidentifikasi latar berdiri dan puncak kejayaan Daulah Syafawi (Persia/Iran) dan Daulah Mughal (India)."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Daulah Syafawi",
+      "arti": "Kerajaan Islam besar di Persia (kini Iran) yang berdiri pada 1501 M di bawah Shah Ismail I.",
+      "contohKalimat": "Ibu kota Isfahan berkembang megah pada masa Daulah Syafawi."
+    },
+    {
+      "istilah": "Daulah Mughal",
+      "arti": "Kerajaan Islam besar di anak benua India yang didirikan Zahiruddin Muhammad Babur pada 1526 M.",
+      "contohKalimat": "Taj Mahal adalah peninggalan terkenal Daulah Mughal."
+    },
+    {
+      "istilah": "Isfahan",
+      "arti": "Kota pusat seni dan arsitektur Daulah Syafawi yang dijuluki \"Nisf-e Jahan\" (separuh dunia).",
+      "contohKalimat": "Masjid Shah di Isfahan dihiasi keramik biru yang indah."
+    },
+    {
+      "istilah": "Taj Mahal",
+      "arti": "Monumen marmer putih di Agra, India, dibangun oleh Sultan Shah Jahan pada abad ke-17.",
+      "contohKalimat": "Taj Mahal diakui sebagai Situs Warisan Dunia UNESCO."
+    },
+    {
+      "istilah": "Ibrah",
+      "arti": "Pelajaran berharga dari peristiwa sejarah untuk perbaikan masa kini dan masa depan.",
+      "contohKalimat": "Persatuan dan kecintaan pada ilmu adalah ibrah utama sejarah peradaban."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu melihat foto Taj Mahal di India yang seluruh dindingnya dari marmer putih?",
+    "Apa yang membuat suatu kerajaan atau bangsa bisa maju pesat dalam ilmu pengetahuan, ekonomi, dan seni?",
+    "Pelajaran apa yang bisa kita ambil agar Indonesia menjadi negara maju dan damai?"
+  ],
+  "pengertian": {
+    "definisi": "Daulah Syafawi (1501–1736 M di Persia/Iran) dan Daulah Mughal (1526–1857 M di India) adalah dua dari tiga kerajaan besar Islam era pertengahan-modern (bersama Turki Usmani) yang memberikan warisan gemilang di bidang arsitektur, seni kerajinan, filsafat, dan tata pemerintahan.",
+    "contoh": [
+      "Di bidang arsitektur: Taj Mahal, Benteng Merah (Red Fort), dan Masjid Jama di India; Masjid Shah dan Lapangan Naqsh-e Jahan di Isfahan, Iran.",
+      "Di bidang ekonomi & kerajinan: kerajinan karpet Persia, keramik, tekstil, dan perdagangan lintas jalur darat-laut.",
+      "Konteks Sidoarjo: seperti halnya kota Isfahan dan Agra maju karena kerajinan unggul, Sidoarjo juga dikenal melalui sentra kerajinan Tanggulangin dan Batik Jetis yang perlu terus berinovasi."
+    ],
+    "penerapan": "Menghargai warisan sejarah dunia menumbuhkan wawasan global, semangat inovasi, dan kesadaran bahwa perpecahan internal dapat melemahkan bangsa yang besar.",
+    "kaitanKonsep": "Materi ini saling melengkapi dengan IPS (sejarah interaksi global dan jalur perdagangan Asia)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Perbandingan Daulah Syafawi dan Daulah Mughal"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan Sejarah Syafawi dan Mughal",
+      "kolom": [
+        "Aspek",
+        "Daulah Syafawi",
+        "Daulah Mughal"
+      ],
+      "baris": [
+        [
+          "Wilayah",
+          "Persia (Iran modern & sekitarnya)",
+          "Anak benua India (Agra, Delhi, dll.)"
+        ],
+        [
+          "Pendiri (Tahun)",
+          "Shah Ismail I (1501 M)",
+          "Zahiruddin Muhammad Babur (1526 M)"
+        ],
+        [
+          "Puncak Kejayaan",
+          "Shah Abbas I (1587–1629 M)",
+          "Sultan Akbar, Jahangir, Shah Jahan, Aurangzeb"
+        ],
+        [
+          "Ilmu & Seni",
+          "Filsuf Mulla Sadra, Bahauddin al-Amili, karpet & keramik Isfahan",
+          "Bahasa Urdu, sastra, lukisan miniatur, astronomi"
+        ],
+        [
+          "Arsitektur Ikonik",
+          "Masjid Shah, Masjid Syaikh Lutfullah, Jembatan Khaju (Isfahan)",
+          "Taj Mahal, Red Fort, Masjid Jama Delhi, Fatehpur Sikri"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Faktor Kemajuan dan Penyebab Kemunduran"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ibrah (Pelajaran Sejarah):",
+      "item": [
+        "Faktor kemajuan: kepemimpinan tegas dan visioner, stabilitas keamanan, dukungan terhadap ilmuwan/seniman, perdagangan aktif, dan toleransi sosial.",
+        "Faktor kemunduran: konflik perebutan takhta di internal keluarga kerajaan, melemahnya kepemimpinan generasi akhir, stagnasi ilmu/teknologi, serta tekanan kekuatan asing (seperti kolonialisme di India)."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tiga kerajaan besar Islam abad ke-16: Turki Usmani, Daulah Syafawi (Persia), dan Daulah Mughal (India).",
+    "Daulah Syafawi didirikan oleh Shah Ismail I (1501 M) di Persia; puncak kejayaan pada masa Shah Abbas I.",
+    "Ibu kota megah Syafawi adalah Isfahan (peninggalan: Masjid Shah, Lapangan Naqsh-e Jahan, kerajinan karpet).",
+    "Ilmuwan/filsuf terkenal masa Syafawi antara lain Bahauddin al-Amili dan Mulla Sadra.",
+    "Daulah Mughal didirikan oleh Zahiruddin Muhammad Babur (1526 M) di India setelah Pertempuran Panipat.",
+    "Penguasa terkenal Mughal: Akbar Agung (kebijakan toleransi), Jahangir, Shah Jahan (pembangun Taj Mahal), dan Aurangzeb.",
+    "Faktor kemunduran utama: konflik perebutan kekuasaan internal, lemahnya pemimpin penerus, dan intervensi asing."
+  ],
+  "tahukahKamu": "Pembangunan Taj Mahal di Agra memadukan unsur arsitektur Islam Persia, Turki, dan seni ukir lokal India, melibatkan ribuan pengrajin dan ahli bangunan selama sekitar dua dekade.",
+  "rangkuman": [
+    "Daulah Syafawi (Persia) dan Daulah Mughal (India) membuktikan tingginya kreativitas umat Islam dalam arsitektur, seni, dan ilmu.",
+    "Taj Mahal (Mughal) dan kota Isfahan (Syafawi) masih dikagumi dunia hingga hari ini.",
+    "Kemajuan bangsa lahir dari persatuan, ilmu pengetahuan, dan kepemimpinan adil; perpecahan memicu kemunduran."
+  ],
+  "gambar": [
+    {
+      "id": "pai-bab-10-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Peta ringkasan perbandingan Daulah Syafawi (Persia) dan Daulah Mughal (India).",
+      "alt": "Peta ringkasan perbandingan Daulah Syafawi (Persia) dan Daulah Mughal (India).",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Agama Islam dan Budi Pekerti grade 9 topic Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 10 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Agama Islam dan Budi Pekerti",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Di Bab 10 kita berpetualang menelusuri sejarah Daulah Syafawi di Persia dan Daulah Mughal di India! Dari megahnya kota Isfahan sampai Taj Mahal, banyak pelajaran berharga untuk masa depan kita.",
+  "pilgan": [
+    {
+      "id": "pai-bab-10-sub-1-pg-01",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (mudah).",
+      "soal": "Daulah Syafawi berkembang di wilayah ....",
+      "pilihan": {
+        "A": "Persia (Iran modern)",
+        "B": "Spanyol",
+        "C": "Maroko",
+        "D": "Mesir"
+      },
+      "kunci": "A",
+      "pembahasan": "Daulah Syafawi berpusat di Persia (wilayah Iran sekarang).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-02",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (mudah).",
+      "soal": "Pendiri Daulah Syafawi pada tahun 1501 M adalah ....",
+      "pilihan": {
+        "A": "Sultan Akbar",
+        "B": "Shah Ismail I",
+        "C": "Muhammad al-Fatih",
+        "D": "Salahuddin al-Ayyubi"
+      },
+      "kunci": "B",
+      "pembahasan": "Shah Ismail I memproklamasikan berdirinya Daulah Syafawi pada 1501 M.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-03",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (mudah).",
+      "soal": "Pendiri Daulah Mughal di India pada tahun 1526 M adalah ....",
+      "pilihan": {
+        "A": "Shah Abbas I",
+        "B": "Harun ar-Rasyid",
+        "C": "Zahiruddin Muhammad Babur",
+        "D": "Tariq bin Ziyad"
+      },
+      "kunci": "C",
+      "pembahasan": "Babur mendirikan Daulah Mughal setelah menang dalam Pertempuran Panipat (1526 M).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-04",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (mudah).",
+      "soal": "Monumen marmer putih ikonik peninggalan Daulah Mughal di Agra adalah ....",
+      "pilihan": {
+        "A": "Masjid Cordoba",
+        "B": "Istana Alhambra",
+        "C": "Hagia Sophia",
+        "D": "Taj Mahal"
+      },
+      "kunci": "D",
+      "pembahasan": "Taj Mahal dibangun di Agra pada masa Sultan Shah Jahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-05",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (mudah).",
+      "soal": "Sultan Mughal yang memprakarsai pembangunan Taj Mahal adalah ....",
+      "pilihan": {
+        "A": "Shah Jahan",
+        "B": "Babur",
+        "C": "Shah Ismail I",
+        "D": "Abbas I"
+      },
+      "kunci": "A",
+      "pembahasan": "Taj Mahal dibangun oleh Sultan Shah Jahan untuk mengenang permaisurinya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-06",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Puncak kejayaan Daulah Syafawi tercapai pada masa pemerintahan ....",
+      "pilihan": {
+        "A": "Shah Ismail II",
+        "B": "Shah Abbas I",
+        "C": "Sultan Humayun",
+        "D": "Sultan Aurangzeb"
+      },
+      "kunci": "B",
+      "pembahasan": "Shah Abbas I (1587–1629 M) membawa stabilitas ekonomi, militer, dan seni di Isfahan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-07",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Ibu kota Daulah Syafawi yang dibangun sangat indah hingga dijuluki \"separuh dunia\" adalah ....",
+      "pilihan": {
+        "A": "Delhi",
+        "B": "Baghdad",
+        "C": "Isfahan",
+        "D": "Damaskus"
+      },
+      "kunci": "C",
+      "pembahasan": "Isfahan dijuluki Nisf-e Jahan (separuh dunia) karena kemegahan arsitekturnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-08",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Selain Taj Mahal, peninggalan arsitektur terkenal Daulah Mughal di India adalah ....",
+      "pilihan": {
+        "A": "Piramida Giza",
+        "B": "Menara Pisa",
+        "C": "Candi Angkor Wat",
+        "D": "Benteng Merah (Red Fort) dan Masjid Jama Delhi"
+      },
+      "kunci": "D",
+      "pembahasan": "Red Fort dan Masjid Jama di Delhi merupakan warisan arsitektur Mughal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-09",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Salah satu filsuf dan ilmuwan besar yang lahir pada masa Daulah Syafawi adalah ....",
+      "pilihan": {
+        "A": "Mulla Sadra",
+        "B": "Galileo Galilei",
+        "C": "Charles Darwin",
+        "D": "Thomas Edison"
+      },
+      "kunci": "A",
+      "pembahasan": "Mulla Sadra dan Bahauddin al-Amili adalah tokoh intelektual besar era Syafawi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-10",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Produk kerajinan Daulah Syafawi yang terkenal hingga pasar Eropa adalah ....",
+      "pilihan": {
+        "A": "jam tangan digital",
+        "B": "karpet Persia dan keramik hias",
+        "C": "mesin uap kereta",
+        "D": "kompas plastik"
+      },
+      "kunci": "B",
+      "pembahasan": "Karpet tenun Persia dan keramik biru Isfahan sangat diminati dunia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-11",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Tiga kerajaan besar Islam pada abad ke-16 M adalah ....",
+      "pilihan": {
+        "A": "Umayyah, Abbasiyah, Fatimiyah",
+        "B": "Majapahit, Sriwijaya, Mataram",
+        "C": "Turki Usmani, Daulah Syafawi, dan Daulah Mughal",
+        "D": "Cordoba, Granada, Sicilia"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketiganya dikenal sejarawan sebagai tiga imperium besar Islam era awal modern.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-12",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Sultan Mughal yang dikenal membangun kebijakan toleransi luas terhadap masyarakat India yang beragam adalah ....",
+      "pilihan": {
+        "A": "Shah Ismail I",
+        "B": "Shah Tahmasp",
+        "C": "Nadir Shah",
+        "D": "Sultan Akbar Agung"
+      },
+      "kunci": "D",
+      "pembahasan": "Sultan Akbar Agung merangkul keragaman etnis dan agama di India untuk stabilitas kerajaan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-13",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Pelajaran berharga yang dipetik dari peristiwa sejarah disebut ....",
+      "pilihan": {
+        "A": "ibrah",
+        "B": "israf",
+        "C": "fasad",
+        "D": "ta’assub"
+      },
+      "kunci": "A",
+      "pembahasan": "Ibrah berarti mengambil hikmah/pelajaran dari sejarah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-14",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sedang).",
+      "soal": "Arsitektur Taj Mahal memadukan gaya Islam Persia-Turki dengan unsur ....",
+      "pilihan": {
+        "A": "gaya modern pencakar langit",
+        "B": "seni ukir dan arsitektur lokal India",
+        "C": "gaya rumah panggung Skandinavia",
+        "D": "gaya piramida Amerika Latin"
+      },
+      "kunci": "B",
+      "pembahasan": "Taj Mahal adalah bukti akulturasi harmonis arsitektur Islam dan lokal India.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-15",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sulit).",
+      "soal": "Faktor internal yang paling sering memicu kemunduran Daulah Syafawi maupun Mughal adalah ....",
+      "pilihan": {
+        "A": "terlalu banyak membangun perpustakaan",
+        "B": "perdagangan karpet yang terlalu laris",
+        "C": "konflik perebutan takhta dan melemahnya kepemimpinan penerus",
+        "D": "semangat toleransi antarwarga yang tinggi"
+      },
+      "kunci": "C",
+      "pembahasan": "Perselisihan internal keluarga kerajaan melemahkan pertahanan dan ekonomi.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-16",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sulit).",
+      "soal": "Mengapa kemegahan kota Isfahan dan Agra ikut mendorong kesejahteraan rakyat pada masa jayanya?",
+      "pilihan": {
+        "A": "Karena pajak dinaikkan sepuluh kali lipat setiap bulan",
+        "B": "Karena seluruh petani dilarang menanam padi",
+        "C": "Karena kerajaan menutup jalur perdagangan luar negeri",
+        "D": "Karena proyek seni, arsitektur, dan kerajinan membuka lapangan kerja serta menghidupkan perdagangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Seni dan kerajinan berkualitas tinggi menggerakkan ekonomi kreatif dan perdagangan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-17",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sulit).",
+      "soal": "Jika dihubungkan dengan Kabupaten Sidoarjo saat ini, strategi ekonomi kreatif yang dapat ditiru dari kejayaan kerajinan Syafawi adalah ....",
+      "pilihan": {
+        "A": "meningkatkan mutu desain, keunikan lokal, dan promosi produk UMKM (seperti tas Tanggulangin & Batik Jetis)",
+        "B": "menutup pasar tradisional seluruhnya",
+        "C": "berhenti memproduksi kerajinan tangan",
+        "D": "meniru persis barang pabrik luar negeri tanpa inovasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Kualitas dan identitas khas lokal membuat produk diminati pasar luas.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-18",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sulit).",
+      "soal": "Selain faktor internal, faktor eksternal yang mempercepat berakhirnya kekuasaan Daulah Mughal pada abad ke-19 adalah ....",
+      "pilihan": {
+        "A": "bencana salju abadi",
+        "B": "intervensi dan kolonialisme bangsa asing (Inggris)",
+        "C": "tidak adanya sungai di India",
+        "D": "penutupan semua sekolah agama oleh Mughal"
+      },
+      "kunci": "B",
+      "pembahasan": "Kelemahan internal dimanfaatkan kekuatan kolonial Inggris hingga 1857 M.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-19",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sulit).",
+      "soal": "Bagaimana cara pelajar kelas IX mengapresiasi warisan peradaban Islam secara bijak?",
+      "pilihan": {
+        "A": "Hanya membanggakan masa lalu tanpa mau belajar sekarang",
+        "B": "Meremehkan kemajuan ilmu pengetahuan modern",
+        "C": "Meneladani semangat keilmuan, kreativitas, dan toleransi untuk berkarya di masa kini",
+        "D": "Menghapus pelajaran sejarah dunia"
+      },
+      "kunci": "C",
+      "pembahasan": "Apresiasi sejati diwujudkan dengan meneladani etos ilmu dan berkarya nyata.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-10-sub-1-pg-20",
+      "indikator": "Menguasai konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal (sulit).",
+      "soal": "Persamaan utama antara kemajuan Daulah Syafawi dan Daulah Mughal terletak pada ....",
+      "pilihan": {
+        "A": "keduanya berdiri di Benua Amerika",
+        "B": "keduanya dipimpin oleh sultan yang sama",
+        "C": "keduanya menolak seni arsitektur masjid",
+        "D": "keduanya mencapai kejayaan lewat stabilitas pemerintahan, seni arsitektur megah, dan dukungan ilmu"
+      },
+      "kunci": "D",
+      "pembahasan": "Stabilitas politik, dukungan ilmu, dan arsitektur monumental menjadi ciri keduanya.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-bab-10-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pendiri, tahun berdiri, dan wilayah dari Daulah Syafawi dan Daulah Mughal!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Syafawi: Shah Ismail I, 1501 M, Persia (Iran). Mughal: Zahiruddin Muhammad Babur, 1526 M, India.",
+      "pedoman": "Masing-masing 6 poin (3 unsur × 2)."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 kerajaan besar Islam pada abad ke-16 M!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Turki Usmani, Daulah Syafawi (Persia), dan Daulah Mughal (India).",
+      "pedoman": "3 kerajaan × 3 poin = 9."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 2 peninggalan arsitektur terkenal Daulah Syafawi dan 2 dari Daulah Mughal!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "Syafawi: Masjid Shah, Lapangan Naqsh-e Jahan / Masjid Syaikh Lutfullah / Jembatan Khaju. Mughal: Taj Mahal, Red Fort / Masjid Jama Delhi / Fatehpur Sikri.",
+      "pedoman": "4 peninggalan × 3 poin = 12."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali siapa pemimpin puncak kejayaan Daulah Syafawi dan apa julukan ibu kota Isfahan!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Shah Abbas I; Isfahan dijuluki \"Nisf-e Jahan\" (separuh dunia).",
+      "pedoman": "Pemimpin = 4; julukan = 4."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 2 nama ilmuwan/filsuf terkenal pada masa Daulah Syafawi!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Mulla Sadra dan Bahauddin al-Amili.",
+      "pedoman": "2 tokoh × 4 poin = 8."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 faktor pendorong kemajuan Daulah Syafawi dan Mughal!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "1) Kepemimpinan tegas dan visioner; 2) Stabilitas keamanan & perdagangan aktif; 3) Dukungan terhadap ilmuwan, seniman, dan toleransi sosial.",
+      "pedoman": "3 faktor × 3 poin = 9."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 faktor penyebab kemunduran Daulah Syafawi dan Mughal!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "1) Konflik perebutan kekuasaan internal; 2) Melemahnya kepemimpinan penerus; 3) Tertinggalnya iptek & intervensi kolonial asing.",
+      "pedoman": "3 faktor × 3 poin = 9."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": false,
+      "soal": "Jelaskan mengapa Taj Mahal disebut sebagai bukti akulturasi budaya yang indah!",
+      "skor": 11,
+      "jumlahGaris": 4,
+      "kunci": "Karena pembangunannya memadukan gaya arsitektur Islam Persia dan Turki (kubah, lengkungan, kaligrafi) dengan seni ukir serta tradisi bangunan lokal India secara harmonis.",
+      "pedoman": "Penjelasan tepat = 11 poin."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa kebijakan toleransi Sultan Akbar Agung penting bagi wilayah India yang majemuk?",
+      "skor": 11,
+      "jumlahGaris": 4,
+      "kunci": "Karena penduduk India beragam agama dan suku; sikap adil dan toleran menciptakan stabilitas keamanan, mengurangi konflik, dan mendukung kemajuan ekonomi serta ilmu.",
+      "pedoman": "Analisis sebab-akibat = 11 poin."
+    },
+    {
+      "id": "pai-bab-10-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Kemajuan Ilmu dan Arsitektur Syafawi serta Mughal.",
+      "tipeTulisKembali": false,
+      "soal": "Sebutkan 2 ibrah (pelajaran) dari sejarah Syafawi dan Mughal yang dapat kamu terapkan sebagai pelajar Indonesia!",
+      "skor": 11,
+      "jumlahGaris": 4,
+      "kunci": "Contoh: menjaga persatuan tanpa mudah bertengkar, tekun belajar sains/seni agar tidak tertinggal zaman, serta mengembangkan inovasi produk lokal dengan jujur.",
+      "pedoman": "2 ibrah konkret = 11 poin."
+    }
+  ]
+}

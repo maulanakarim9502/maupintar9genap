@@ -1,0 +1,557 @@
+{
+  "key": "pai/bab-8/sub-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 8,
+  "babJudul": "Dengan Seni Islami, Kehidupan Semakin Harmoni",
+  "subBabNo": 1,
+  "subBabJudul": "Makna dan Adab Ekspresi Seni Islami",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Akhlak Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik meneladani akhlak mulia dan mengekspresikan keindahan secara santun sesuai nilai Islam."
+  ],
+  "atp": [
+    "Menjelaskan pengertian seni Islami dan prinsip keindahan (jamaliyah) dalam Islam.",
+    "Mengidentifikasi contoh seni Islami Nusantara (kaligrafi, hadrah, arsitektur masjid, batik motif flora/geometris).",
+    "Menerapkan adab dan batasan berkarya seni yang santun dan bermanfaat."
+  ],
+  "petaBab": [
+    {
+      "subBab": "8.1 Makna dan Adab Ekspresi Seni Islami",
+      "cp": "Elemen Akhlak Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik meneladani akhlak mulia dan mengekspresikan keindahan secara santun sesuai nilai Islam.",
+      "tujuan": "Menjelaskan pengertian seni Islami dan prinsip keindahan (jamaliyah) dalam Islam."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Seni Islami",
+      "arti": "Karya keindahan manusia yang selaras dengan nilai tauhid, akhlak mulia, dan syariat Islam.",
+      "contohKalimat": "Kaligrafi ayat Al-Qur’an adalah contoh seni Islami."
+    },
+    {
+      "istilah": "Kaligrafi (Khat)",
+      "arti": "Seni menulis indah huruf Arab menggunakan kaidah proporsi tertentu.",
+      "contohKalimat": "Lomba kaligrafi sering diadakan pada peringatan hari besar Islam."
+    },
+    {
+      "istilah": "Hadrah / Banjari",
+      "arti": "Seni musik perkusi rebana bernuansa selawat yang populer di Jawa Timur.",
+      "contohKalimat": "Ekstrakurikuler banjari sangat diminati pelajar SMP di Sidoarjo."
+    },
+    {
+      "istilah": "Jamaliyah",
+      "arti": "Nilai keindahan dan kerapian yang menenangkan hati serta mendekatkan diri kepada Allah.",
+      "contohKalimat": "Kebersihan taman masjid mencerminkan nilai jamaliyah."
+    },
+    {
+      "istilah": "Adab Berkarya",
+      "arti": "Tata krama dan batasan moral dalam menciptakan maupun menikmati karya seni.",
+      "contohKalimat": "Adab berkarya melarang konten yang merendahkan orang lain."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu mendengarkan lantunan selawat banjari atau melihat hiasan kaligrafi di masjid sekitar Porong?",
+    "Apakah Islam melarang semua bentuk seni, atau justru menyukai keindahan yang membawa kebaikan?",
+    "Bagaimana cara membuat konten seni digital yang tetap santun dan menginspirasi?"
+  ],
+  "pengertian": {
+    "definisi": "Seni Islami adalah ekspresi rasa keindahan manusia melalui suara, tulisan, gerak, rupa, maupun arsitektur yang bertujuan menumbuhkan kebaikan, memperkuat nilai tauhid, dan tidak melanggar norma akhlak serta syariat Islam.",
+    "contoh": [
+      "Di rumah: menata kamar dan ruang belajar dengan rapi serta memasang hiasan kaligrafi bertuliskan doa.",
+      "Di sekolah: mengikuti ekstrakurikuler hadrah/al-banjari, seni kaligrafi, atau membuat poster dakwah santun.",
+      "Di Sidoarjo/Porong: festival selawat al-banjari antar-SMP, arsitektur masjid berpadu ukiran lokal Jawa Timur, serta motif batik flora/geometris."
+    ],
+    "penerapan": "Seni Islami menjadi sarana dakwah yang lembut, mempererat persaudaraan, dan menyalurkan bakat kreatif remaja ke arah yang positif.",
+    "kaitanKonsep": "Sesuai hadis riwayat Imam Muslim: \"Sesungguhnya Allah Maha Indah dan mencintai keindahan\" (Innallaha jamilun yuhibbul jamal)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Ragam Seni Islami di Nusantara"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Jenis Seni Islami dan Contohnya",
+      "kolom": [
+        "Bidang Seni",
+        "Contoh Karya",
+        "Nilai Utama"
+      ],
+      "baris": [
+        [
+          "Seni Rupa / Tulis",
+          "Kaligrafi (Khat Naskhi, Tsuluts, Diwani), ornamen geometris & arabesque.",
+          "Ketekunan, kerapian, mengingat ayat suci."
+        ],
+        [
+          "Seni Suara / Musik",
+          "Tilawah Al-Qur’an, azan, nasyid, kasidah, hadrah/al-banjari.",
+          "Kelembutan hati, syiar selawat, kebersamaan."
+        ],
+        [
+          "Seni Arsitektur",
+          "Masjid Agung, atap tumpang masjid tua Nusantara (akulturasi).",
+          "Kenyamanan ibadah, harmoni dengan budaya lokal."
+        ],
+        [
+          "Seni Sastra",
+          "Syair pujian, puisi religius, tembang macapat bernuansa dakwah Walisongo.",
+          "Nasihat bijak yang mudah diingat masyarakat."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Lima Adab dan Kriteria Seni Islami"
+    },
+    {
+      "tipe": "daftar",
+      "urut": true,
+      "item": [
+        "Niat baik untuk menyebarkan kebaikan, bukan pamer (riya) atau kesombongan.",
+        "Tidak mengandung unsur syirik, pornografi, kekerasan, atau penghinaan terhadap pihak lain.",
+        "Tidak menggambarkan wujud fisik/wajah Allah Swt. maupun Nabi/Rasul sesuai kaidah adab Islam.",
+        "Tidak melalaikan kewajiban utama seperti salat lima waktu dan tugas belajar.",
+        "Menghargai karya orang lain dan tidak melakukan plagiarisme (menjiplak tanpa izin)."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Seni Islami adalah karya keindahan yang selaras dengan tauhid, akhlak mulia, dan syariat Islam.",
+    "Hadis HR. Muslim: \"Sesungguhnya Allah Maha Indah dan mencintai keindahan.\"",
+    "Contoh seni Islami: kaligrafi (khat), tilawah, hadrah/al-banjari, arsitektur masjid, dan sastra religius.",
+    "Walisongo memanfaatkan seni lokal (tembang, arsitektur, wayang yang disesuaikan) sebagai media dakwah damai di Jawa.",
+    "Adab berkarya seni: niat baik, bebas unsur syirik/kekerasan/hinaan, tidak melalaikan salat, dan tidak menjiplak (anti-plagiat).",
+    "Ragam jenis khat kaligrafi antara lain Naskhi, Tsuluts, Riq’ah, Kufi, dan Diwani."
+  ],
+  "tahukahKamu": "Di Jawa Timur termasuk Kabupaten Sidoarjo, seni hadrah al-banjari menjadi salah satu tradisi seni pelajar paling aktif yang memadukan kekompakan tabuhan rebana dan syair selawat.",
+  "rangkuman": [
+    "Islam mencintai keindahan selama tidak bertentangan dengan akidah dan akhlak mulia.",
+    "Kaligrafi, hadrah/banjari, tilawah, sastra, dan arsitektur masjid adalah wujud harmoni Islam dan budaya Nusantara.",
+    "Kreativitas pelajar wajib diiringi adab: niat baik, santun, anti-plagiat, dan tepat waktu beribadah."
+  ],
+  "gambar": [
+    {
+      "id": "pai-bab-8-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema bidang seni Islami Nusantara dan lima adab berkarya seni bagi pelajar.",
+      "alt": "Skema bidang seni Islami Nusantara dan lima adab berkarya seni bagi pelajar.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Agama Islam dan Budi Pekerti grade 9 topic Makna dan Adab Ekspresi Seni Islami, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 8 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Agama Islam dan Budi Pekerti",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Di Bab 8 kita mengenal seni Islami yang membuat kehidupan semakin indah dan harmonis! Islam sangat mencintai keindahan, mulai dari kaligrafi, tilawah, sampai hadrah al-banjari yang akrab di Sidoarjo.",
+  "pilgan": [
+    {
+      "id": "pai-bab-8-sub-1-pg-01",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (mudah).",
+      "soal": "Makna hadis \"Innallaha jamilun yuhibbul jamal\" (HR. Muslim) adalah ....",
+      "pilihan": {
+        "A": "Allah Maha Indah dan mencintai keindahan",
+        "B": "Seni dilarang dalam seluruh kegiatan",
+        "C": "Keindahan hanya ada pada emas",
+        "D": "Manusia tidak boleh menggambar bunga"
+      },
+      "kunci": "A",
+      "pembahasan": "Hadis tersebut menunjukkan bahwa keindahan yang baik dicintai Allah Swt.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-02",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (mudah).",
+      "soal": "Seni menulis indah huruf Arab disebut ....",
+      "pilihan": {
+        "A": "orasi",
+        "B": "kaligrafi (khat)",
+        "C": "fotografi",
+        "D": "koreografi"
+      },
+      "kunci": "B",
+      "pembahasan": "Kaligrafi/khat adalah seni rupa tulis Arab dengan kaidah proporsi tertentu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-03",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (mudah).",
+      "soal": "Seni musik rebana bernuansa selawat yang populer di Jawa Timur adalah ....",
+      "pilihan": {
+        "A": "orkestra simfoni",
+        "B": "jazz klasik",
+        "C": "hadrah / al-banjari",
+        "D": "rock metal"
+      },
+      "kunci": "C",
+      "pembahasan": "Hadrah/al-banjari sangat populer di sekolah dan pesantren Jawa Timur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-04",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (mudah).",
+      "soal": "Tokoh penyebar Islam di Pulau Jawa yang dikenal bijak memanfaatkan seni budaya lokal untuk dakwah adalah ....",
+      "pilihan": {
+        "A": "tentara kolonial",
+        "B": "pedagang Eropa",
+        "C": "pelaut Portugis",
+        "D": "Walisongo"
+      },
+      "kunci": "D",
+      "pembahasan": "Walisongo berdakwah secara damai melalui akulturasi seni dan tradisi setempat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-05",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (mudah).",
+      "soal": "Sikap mengambil karya seni orang lain lalu mengakuinya sebagai milik sendiri disebut ....",
+      "pilihan": {
+        "A": "plagiarisme",
+        "B": "apresiasi",
+        "C": "kurasi",
+        "D": "akulturasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Plagiarisme melanggar kejujuran dan adab berkarya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-06",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Jenis khat kaligrafi yang paling umum digunakan untuk menulis mushaf Al-Qur’an karena jelas dibaca adalah ....",
+      "pilihan": {
+        "A": "abstrak bebas",
+        "B": "Naskhi",
+        "C": "grafiti",
+        "D": "latin miring"
+      },
+      "kunci": "B",
+      "pembahasan": "Khat Naskhi memiliki bentuk huruf paling jelas dan mudah dibaca.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-07",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Berikut ini yang BUKAN termasuk kriteria seni Islami adalah ....",
+      "pilihan": {
+        "A": "menumbuhkan rasa syukur",
+        "B": "menggunakan bahasa yang santun",
+        "C": "melalaikan kewajiban salat dan mengandung ejekan",
+        "D": "mempererat silaturahmi"
+      },
+      "kunci": "C",
+      "pembahasan": "Seni Islami tidak boleh melalaikan ibadah wajib atau merendahkan orang lain.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-08",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Atap tumpang bersusun pada beberapa masjid kuno di Nusantara menunjukkan ....",
+      "pilihan": {
+        "A": "pertentangan budaya lokal",
+        "B": "larangan membangun tempat ibadah",
+        "C": "penghapusan seluruh tradisi Jawa",
+        "D": "akulturasi harmonis arsitektur Islam dan budaya lokal"
+      },
+      "kunci": "D",
+      "pembahasan": "Atap tumpang adalah bukti perpaduan damai budaya lokal dan nilai Islam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-09",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Ornamen khas seni rupa Islam yang banyak menghiasi dinding masjid berbentuk ....",
+      "pilihan": {
+        "A": "pola geometris dan motif tumbuhan (arabesque)",
+        "B": "gambar ejekan tokoh tertentu",
+        "C": "poster iklan komersial",
+        "D": "simbol kekerasan"
+      },
+      "kunci": "A",
+      "pembahasan": "Pola geometris dan flora menjadi ciri utama ornamen masjid.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-10",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Niat utama seorang pelajar ketika mengikuti lomba tilawah atau kaligrafi seharusnya adalah ....",
+      "pilihan": {
+        "A": "pamer agar dipuji seluruh sekolah",
+        "B": "syiar kebaikan, mengasah bakat, dan mencari rida Allah Swt.",
+        "C": "mengalahkan dan mempermalukan lawan",
+        "D": "menghindari tugas pelajaran di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Niat ikhlas menjaga nilai ibadah dalam berkarya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-11",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Contoh seni sastra Islami yang berkembang di Jawa adalah ....",
+      "pilihan": {
+        "A": "komik ejekan daring",
+        "B": "berita hoaks media sosial",
+        "C": "tembang macapat dan syair nasihat akhlak",
+        "D": "iklan pinjaman ilegal"
+      },
+      "kunci": "C",
+      "pembahasan": "Tembang macapat bernuansa dakwah menyampaikan nasihat moral secara indah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-12",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Ketika adzan Magrib berkumandang saat latihan band/hadrah sekolah, sikap yang tepat adalah ....",
+      "pilihan": {
+        "A": "mengeraskan suara tabuhan rebana",
+        "B": "melanjutkan latihan sampai malam tanpa salat",
+        "C": "mengabaikan panggilan azan",
+        "D": "menghentikan latihan sejenak untuk melaksanakan salat berjemaah"
+      },
+      "kunci": "D",
+      "pembahasan": "Seni tidak boleh melalaikan kewajiban ibadah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-13",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Nilai keindahan dan kerapian dalam Islam dikenal dengan istilah ....",
+      "pilihan": {
+        "A": "jamaliyah",
+        "B": "israf",
+        "C": "fasad",
+        "D": "takabur"
+      },
+      "kunci": "A",
+      "pembahasan": "Jamaliyah merujuk pada dimensi estetika/keindahan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-14",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sedang).",
+      "soal": "Contoh ekspresi seni Islami sederhana di era digital bagi siswa kelas IX adalah ....",
+      "pilihan": {
+        "A": "membuat meme yang menyindir teman sekelas",
+        "B": "mendesain poster infografis ajakan jujur dan hemat air dengan rapi",
+        "C": "mengunggah video berbahaya demi viral",
+        "D": "menyalin karya ilustrator tanpa mencantumkan sumber"
+      },
+      "kunci": "B",
+      "pembahasan": "Desain poster edukatif dan santun adalah dakwah kreatif masa kini.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-15",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sulit).",
+      "soal": "Mengapa dakwah Walisongo melalui seni dan budaya mudah diterima masyarakat Jawa pada masanya?",
+      "pilihan": {
+        "A": "Karena menggunakan paksaan senjata",
+        "B": "Karena menghapus bahasa daerah secara mendadak",
+        "C": "Karena disampaikan secara lembut, santun, dan menghargai kearifan lokal yang tidak bertentangan dengan tauhid",
+        "D": "Karena melarang masyarakat bekerja di sawah"
+      },
+      "kunci": "C",
+      "pembahasan": "Pendekatan kultural yang damai membuat nilai Islam menyatu harmonis.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-16",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sulit).",
+      "soal": "Temanmu mengunggah desain kaligrafi buatan sendiri ke mading sekolah. Bentuk apresiasi yang paling sesuai akhlak Islami adalah ....",
+      "pilihan": {
+        "A": "mencoret bagian sudutnya untuk bercanda",
+        "B": "menjiplaknya tanpa izin untuk lomba lain",
+        "C": "mengejek warna bingkainya di depan umum",
+        "D": "memuji keindahannya secara tulus dan memberi saran perbaikan dengan santun jika diminta"
+      },
+      "kunci": "D",
+      "pembahasan": "Apresiasi jujur dan santun memotivasi teman untuk terus berkarya.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-17",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sulit).",
+      "soal": "Seorang siswa membuat lagu bertema persahabatan, tetapi liriknya menyindir kelompok kelas lain. Evaluasi paling tepat adalah ....",
+      "pilihan": {
+        "A": "perlu merevisi lirik agar tetap santun dan mempererat persatuan",
+        "B": "lagu tersebut sudah sangat sempurna sebagai seni Islami",
+        "C": "lirik sindiran wajib ditambah supaya semakin ramai",
+        "D": "siswa dilarang menulis lagu selama satu tahun"
+      },
+      "kunci": "A",
+      "pembahasan": "Seni Islami harus menebarkan harmoni, bukan permusuhan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-18",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sulit).",
+      "soal": "Apa hubungan antara menjaga kebersihan/kerapian ruang kelas dengan hadis Allah mencintai keindahan?",
+      "pilihan": {
+        "A": "Tidak ada hubungannya sama sekali",
+        "B": "Ruang yang bersih dan rapi adalah bentuk nyata penerapan nilai keindahan (jamaliyah) sehari-hari",
+        "C": "Keindahan hanya berlaku pada lukisan mahal di museum",
+        "D": "Kerapian hanya tugas petugas kebersihan sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Keindahan dalam Islam tampak dari kebersihan, keteraturan, dan kesantunan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-19",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sulit).",
+      "soal": "Saat menggunakan musik latar atau gambar dari internet untuk proyek video dakwah sekolah, tindakan yang bebas plagiarisme adalah ....",
+      "pilihan": {
+        "A": "menghapus nama pembuat asli",
+        "B": "mengakui seluruh aset buatan sendiri",
+        "C": "menggunakan karya berlisensi bebas/izin serta mencantumkan kredit sumber",
+        "D": "mengambil karya berbayar secara ilegal"
+      },
+      "kunci": "C",
+      "pembahasan": "Menghargai hak cipta dan mencantumkan sumber adalah wujud amanah.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-bab-8-sub-1-pg-20",
+      "indikator": "Menguasai konsep Makna dan Adab Ekspresi Seni Islami (sulit).",
+      "soal": "Pesan utama Bab 8 \"Dengan Seni Islami, Kehidupan Semakin Harmoni\" bagi pelajar SMP adalah ....",
+      "pilihan": {
+        "A": "meninggalkan pelajaran IPA dan Matematika demi musik",
+        "B": "menghindari semua bentuk kreativitas modern",
+        "C": "mengutamakan viralitas di atas etika",
+        "D": "menyalurkan kreativitas estetika secara santun untuk memperkuat iman, akhlak, dan persaudaraan"
+      },
+      "kunci": "D",
+      "pembahasan": "Seni Islami menyelaraskan keindahan, akhlak, dan harmoni sosial.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-bab-8-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian seni Islami dengan bahasamu sendiri!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Seni Islami adalah ekspresi keindahan manusia (suara, tulisan, rupa, sastra, arsitektur) yang selaras dengan nilai tauhid, akhlak mulia, dan syariat Islam.",
+      "pedoman": "Pengertian lengkap = 10 poin."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali arti hadis riwayat Imam Muslim tentang keindahan!",
+      "skor": 8,
+      "jumlahGaris": 3,
+      "kunci": "Sesungguhnya Allah Swt. Maha Indah dan mencintai keindahan (Innallaha jamilun yuhibbul jamal).",
+      "pedoman": "Arti tepat = 8 poin."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 bidang seni Islami beserta masing-masing 1 contoh karyanya!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "1) Rupa/tulis: kaligrafi/arabesque; 2) Suara/musik: tilawah/hadrah al-banjari; 3) Arsitektur: masjid beratap tumpang; 4) Sastra: syair/tembang macapat dakwah.",
+      "pedoman": "4 bidang × 3 poin = 12."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 adab atau kriteria dalam berkarya seni Islami!",
+      "skor": 12,
+      "jumlahGaris": 4,
+      "kunci": "1) Niat baik bukan riya; 2) Bebas unsur syirik/kekerasan/hinaan; 3) Tidak melalaikan kewajiban ibadah/belajar; 4) Tidak menjiplak (anti-plagiarisme).",
+      "pedoman": "4 adab × 3 poin = 12."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 3 nama jenis khat kaligrafi Arab!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Naskhi, Tsuluts, Riq’ah, Kufi, Diwani (pilih 3).",
+      "pedoman": "3 jenis × 3 poin = 9."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali arti dari istilah jamaliyah dan plagiarisme!",
+      "skor": 9,
+      "jumlahGaris": 3,
+      "kunci": "Jamaliyah: nilai keindahan dan kerapian yang menenangkan hati. Plagiarisme: menjiplak karya orang lain dan mengakuinya sebagai milik sendiri.",
+      "pedoman": "Jamaliyah = 4; plagiarisme = 5 (total 9)."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": false,
+      "soal": "Bagaimana cara Walisongo memanfaatkan seni lokal untuk menyebarkan Islam secara damai di Jawa?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Dengan memadukan nilai Islam ke dalam seni yang sudah akrab di masyarakat (seperti tembang macapat, arsitektur masjid, dan pertunjukan budaya) tanpa paksaan.",
+      "pedoman": "Penjelasan runtut = 10 poin."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": false,
+      "soal": "Berikan 2 contoh kegiatan seni Islami yang berkembang di sekolah atau masyarakat Sidoarjo!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: ekstrakurikuler hadrah al-banjari, lomba kaligrafi/MTQ pelajar, seni tilawah di musala/TPQ, desain poster dakwah digital.",
+      "pedoman": "2 contoh × 5 poin = 10."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": false,
+      "soal": "Jika temanmu berlatih hadrah terlalu keras hingga mengganggu warga yang sedang istirahat siang, saran santun apa yang kamu berikan?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Mengingatkan dengan sopan agar menyesuaikan volume/jadwal latihan sehingga tetap menjaga kenyamanan dan hak tetangga.",
+      "pedoman": "Saran empatik & santun = 10 poin."
+    },
+    {
+      "id": "pai-bab-8-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Makna dan Adab Ekspresi Seni Islami.",
+      "tipeTulisKembali": false,
+      "soal": "Rancanglah 1 ide karya seni Islami (poster, puisi, atau kaligrafi) untuk dipajang di mading kelas!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Memuat jenis karya, tema pesan kebaikan (mis. jujur saat ujian / jaga kebersihan), media yang dipakai, dan alasan pemilihan tema.",
+      "pedoman": "4 unsur lengkap = 10 poin."
+    }
+  ]
+}

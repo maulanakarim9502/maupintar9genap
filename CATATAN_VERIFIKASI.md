@@ -39,13 +39,19 @@
   GEMINI_API_KEY="KUNCI_ANDA" node scripts/generate-audio.mjs
   ```
 
-## 6. STATUS PROGRES PENULISAN KONTEN (TAHAP 2)
-- **SELESAI & LULUS VALIDASI (6 Sub Bab = 120 Soal PG + 60 Soal Uraian):**
-  1. `pai/bab-6/sub-1` — Menjaga Alam dan Lingkungan sebagai Khalifatullah fil Ard
-  2. `pancasila/bab-4/sub-1` — Menjaga Tradisi, Kearifan Lokal, dan Budaya dalam Bhinneka Tunggal Ika
-  3. `bindo/bab-4/sub-1` — Memahami Teks Eksplanasi dan Ide Pokok
-  4. `matematika/bab-3/sub-1` — Translasi (Pergeseran) dan Refleksi (Pencerminan)
-  5. `ipa/bab-5/sub-1` — Reaksi Kimia, Ciri-Ciri, dan Jenis-Jenisnya
-  6. `ips/bab-3/sub-1` — Perkembangan Ekonomi Digital dan Literasi Finansial
-- **TERPETAKAN (SIAP DILANJUTKAN SAAT PENGGUNA MENGETIK `LANJUT`):**
-  - Sisa sub bab PAI (Bab 6.2, Bab 7–10), Pendidikan Pancasila (Bab 4.2, Bab 5), Bahasa Indonesia (Bab 5–6), Matematika (Bab 3.2, Bab 4), IPA (Bab 5.2, Bab 6–7), IPS (Bab 4), Bahasa Inggris (Chapter 4–5), PJOK (Bab 5–7), Informatika (Bab 6–7), Seni Budaya (Bab 3), Prakarya (Bab 3), dan Bahasa Jawa (Wulangan 4–5).
+## 6. STATUS PROGRES PENULISAN KONTEN (LENGKAP 100% TERBUKA)
+- **SELESAI, TERBUKA PENUH & LULUS VALIDASI (31/31 Sub Bab · 12/12 Mapel = 620 Soal PG + 310 Soal Uraian · 0 Galat):**
+  - **PAI (6 sub bab):** `pai/bab-6/sub-1`, `pai/bab-6/sub-2`, `pai/bab-7/sub-1`, `pai/bab-8/sub-1`, `pai/bab-9/sub-1`, `pai/bab-10/sub-1`
+  - **Pendidikan Pancasila (3 sub bab):** `pancasila/bab-4/sub-1`, `pancasila/bab-4/sub-2`, `pancasila/bab-5/sub-1`
+  - **Bahasa Indonesia (3 sub bab):** `bindo/bab-4/sub-1`, `bindo/bab-5/sub-1`, `bindo/bab-6/sub-1`
+  - **Matematika (3 sub bab):** `matematika/bab-3/sub-1`, `matematika/bab-3/sub-2`, `matematika/bab-4/sub-1`
+  - **IPA (4 sub bab):** `ipa/bab-5/sub-1`, `ipa/bab-5/sub-2`, `ipa/bab-6/sub-1`, `ipa/bab-7/sub-1`
+  - **IPS (2 sub bab):** `ips/bab-3/sub-1`, `ips/bab-4/sub-1`
+  - **Bahasa Inggris (2 sub bab):** `binggris/bab-4/sub-1`, `binggris/bab-5/sub-1`
+  - **PJOK (2 sub bab):** `pjok/bab-5/sub-1`, `pjok/bab-7/sub-1`
+  - **Informatika (2 sub bab):** `informatika/bab-6/sub-1`, `informatika/bab-7/sub-1`
+  - **Seni Budaya — Seni Rupa (1 sub bab):** `seni/bab-3/sub-1`
+  - **Prakarya — Pengolahan (1 sub bab):** `prakarya/bab-3/sub-1`
+  - **Muatan Lokal Bahasa Jawa Jatim (2 sub bab):** `bjawa/bab-4/sub-1`, `bjawa/bab-5/sub-1`
+- Seluruh 31 sub bab tervalidasi `20 PG` (kunci seimbang `A:5 B:5 C:5 D:5`, bebas duplikat Jaccard `< 0.82`), `10 uraian` (total skor `100`, `≥ 6` soal tulis kembali), naskah pengantar suara di `src/data/suara.json`, serta tidak ada satu pun materi yang terkunci di antarmuka.
+

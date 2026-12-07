@@ -1,0 +1,562 @@
+{
+  "key": "binggris/bab-5/sub-1",
+  "mapelId": "binggris",
+  "mapel": "Bahasa Inggris",
+  "babNo": 5,
+  "babJudul": "Chapter 5: Digital Life",
+  "subBabNo": 1,
+  "subBabJudul": "Procedure Text: Using Digital Tools Safely",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Fase D Bahasa Inggris (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami dan menyusun teks prosedur (tips/manual) sederhana terkait penggunaan perangkat digital dan keamanan internet."
+  ],
+  "atp": [
+    "Mengidentifikasi tujuan, struktur (goal, materials/tools, steps), dan ciri kebahasaan teks prosedur.",
+    "Menggunakan kalimat imperatif (positive & negative imperatives) serta kata penghubung urutan (sequence markers).",
+    "Menyusun tips berinternet aman (online safety tips) dalam bahasa Inggris sederhana."
+  ],
+  "petaBab": [
+    {
+      "subBab": "5.1 Procedure Text: Using Digital Tools Safely",
+      "cp": "Fase D Bahasa Inggris (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu memahami dan menyusun teks prosedur (tips/manual) sederhana terkait penggunaan perangkat digital dan keamanan internet.",
+      "tujuan": "Mengidentifikasi tujuan, struktur (goal, materials/tools, steps), dan ciri kebahasaan teks prosedur."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Procedure Text",
+      "arti": "Teks yang menjelaskan langkah-langkah melakukan atau mengoperasikan sesuatu secara berurutan.",
+      "contohKalimat": "We read a procedure text on how to set up two-factor authentication."
+    },
+    {
+      "istilah": "Imperative Sentence",
+      "arti": "Kalimat perintah/anjuran yang diawali kata kerja dasar (V1) atau \"Don’t + V1\".",
+      "contohKalimat": "Use a strong password and never share your OTP code."
+    },
+    {
+      "istilah": "Sequence Markers",
+      "arti": "Penanda urutan langkah seperti First, Second, Next, Then, After that, Finally.",
+      "contohKalimat": "First, open the settings menu on your phone."
+    },
+    {
+      "istilah": "Privacy Settings",
+      "arti": "Pengaturan privasi untuk mengendalikan siapa yang boleh melihat informasi akun.",
+      "contohKalimat": "Check your privacy settings regularly."
+    },
+    {
+      "istilah": "Suspicious Link",
+      "arti": "Tautan mencurigakan yang berpotensi menipu (phishing) atau menyebarkan virus.",
+      "contohKalimat": "Do not click on suspicious links from unknown senders."
+    },
+    {
+      "istilah": "Log out",
+      "arti": "Keluar dari akun setelah selesai menggunakan perangkat bersama.",
+      "contohKalimat": "Always log out from your email at the school computer lab."
+    }
+  ],
+  "pemantik": [
+    "How do you protect your social media or email account from strangers?",
+    "What words usually appear at the beginning of a step in a manual or tutorial?",
+    "Mengapa kita selalu diminta \"Log out\" setelah memakai komputer di laboratorium sekolah?"
+  ],
+  "pengertian": {
+    "definisi": "Procedure text adalah teks berbahasa Inggris yang memberikan panduan, tips, atau instruksi langkah demi langkah agar pembaca dapat mencapai suatu tujuan tertentu (misalnya menggunakan aplikasi belajar dengan aman atau melindungi akun digital).",
+    "contoh": [
+      "How to create a strong and memorable password.",
+      "Steps to turn on two-step verification on a messaging app.",
+      "Tips to spot fake news (hoaxes) before sharing on social media."
+    ],
+    "penerapan": "Membantu siswa membaca buku panduan gawai, mengikuti tutorial belajar daring berbahasa Inggris, serta menjaga keamanan diri di dunia maya.",
+    "kaitanKonsep": "Berhubungan langsung dengan Informatika Bab 7 (Keamanan Data, Privasi, dan Etika Bermedia Digital)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Generic Structure of a Procedure Text (Tips / Tutorial)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Struktur Teks Prosedur Digital",
+      "kolom": [
+        "Bagian",
+        "Penjelasan",
+        "Contoh"
+      ],
+      "baris": [
+        [
+          "Goal / Title",
+          "Tujuan yang ingin dicapai pembaca",
+          "How to Stay Safe on Social Media"
+        ],
+        [
+          "Materials / Tools (opsional)",
+          "Perangkat atau akun yang diperlukan",
+          "A smartphone, an active email, internet connection"
+        ],
+        [
+          "Steps / Tips",
+          "Urutan instruksi konkret dari awal hingga akhir",
+          "First, open Settings. Next, turn on 2FA. Finally, save changes."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Language Features (Ciri Kebahasaan)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Positive Imperative (V1 + object): \"Tap the security icon.\", \"Update your app regularly.\", \"Verify the source.\"",
+        "Negative Imperative (Don’t / Never + V1): \"Don’t share your password.\", \"Never click unknown links.\"",
+        "Sequence Markers: First, Second, Next, Then, After that, Finally.",
+        "Action Verbs: open, click, tap, type, choose, enable, check, verify, block, report, log out.",
+        "Adverbs of manner/frequency: carefully, politely, regularly, immediately, always."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Think Before You Post (T.H.I.N.K.)",
+      "isi": "Before posting online, ask yourself: Is it True? Helpful? Inspiring? Necessary? Kind?"
+    }
+  ],
+  "hafalkan": [
+    "Tujuan procedure text: to tell/explain how to do or make something step by step.",
+    "Struktur procedure text: Goal (tujuan), Materials/Tools (opsional pada tips), dan Steps (langkah-langkah).",
+    "Positive imperative diawali kata kerja dasar (V1): \"Open the menu.\", \"Use a strong password.\"",
+    "Negative imperative memakai \"Don’t / Do not / Never + V1\": \"Don’t share your OTP code.\"",
+    "Sequence markers: First, Second, Next, Then, After that, Finally.",
+    "Action verbs digital: tap, click, type, download, update, enable, verify, block, report, log out."
+  ],
+  "tahukahKamu": "Banyak pesan penipuan daring menggunakan bahasa mendesak seperti \"Click now or your account will be closed!\". Membaca dengan tenang dan memeriksa alamat situs adalah langkah keamanan pertama.",
+  "rangkuman": [
+    "Procedure text memandu pembaca menyelesaikan suatu tugas atau menerapkan tips keamanan digital secara runtut.",
+    "Teks prosedur digital memakai struktur Goal, Tools (bila perlu), dan Steps.",
+    "Kalimat imperatif (V1 dan Don’t + V1) serta penanda urutan (First, Then, Finally) adalah ciri bahasa utamanya.",
+    "Etika digital mencakup melindungi privasi, memeriksa fakta, dan berkomunikasi sopan di internet."
+  ],
+  "gambar": [
+    {
+      "id": "binggris-bab-5-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Procedure Text: Using Digital Tools Safely.",
+      "alt": "Ilustrasi dan skema konsep Procedure Text: Using Digital Tools Safely.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Bahasa Inggris grade 9 topic Procedure Text: Using Digital Tools Safely, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "English for Nusantara untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 5 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Bahasa Inggris",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Hi friends! Welcome to Chapter 5: Digital Life. Sekarang kita belajar procedure text untuk memberikan tips menggunakan perangkat digital secara aman dalam bahasa Inggris. Gunakan kalimat perintah yang jelas seperti \"Always log out\" dan \"Never share your password\"!",
+  "pilgan": [
+    {
+      "id": "binggris-bab-5-sub-1-pg-01",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "What is the main social function of a procedure text titled \"How to Protect Your Email Account\"?",
+      "pilihan": {
+        "A": "To instruct readers step by step on securing their email",
+        "B": "To entertain readers with a fairy tale",
+        "C": "To describe a tourist beach in East Java",
+        "D": "To retell a funny holiday last year"
+      },
+      "kunci": "A",
+      "pembahasan": "Fungsi sosial procedure text adalah memandu pembaca melakukan sesuatu secara bertahap.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-02",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "The generic structure of a procedure text consists of ....",
+      "pilihan": {
+        "A": "Orientation – Events – Reorientation",
+        "B": "Goal – Materials/Tools – Steps",
+        "C": "Identification – Description",
+        "D": "Thesis – Arguments – Conclusion"
+      },
+      "kunci": "B",
+      "pembahasan": "Struktur baku procedure text adalah Goal, Materials/Tools (opsional), dan Steps.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-03",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "Which sentence is a POSITIVE IMPERATIVE?",
+      "pilihan": {
+        "A": "She updates her phone every month.",
+        "B": "They are typing a password now.",
+        "C": "Enable two-step verification on your account.",
+        "D": "Do you like using this application?"
+      },
+      "kunci": "C",
+      "pembahasan": "Imperatif positif diawali langsung kata kerja bentuk pertama (Enable).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-04",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "Choose the correct NEGATIVE IMPERATIVE for online safety:",
+      "pilihan": {
+        "A": "Not clicking that link.",
+        "B": "Doesn’t share your OTP code.",
+        "C": "No sharing password please tomorrow.",
+        "D": "Never share your OTP code with anyone."
+      },
+      "kunci": "D",
+      "pembahasan": "Imperatif negatif menggunakan \"Don’t / Never + V1\" (Never share).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-05",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "\"___, open the Settings menu. Next, select Security. Finally, tap Change Password.\" The best word to fill in the blank is ....",
+      "pilihan": {
+        "A": "First",
+        "B": "Finally",
+        "C": "However",
+        "D": "Because"
+      },
+      "kunci": "A",
+      "pembahasan": "Langkah paling awal ditandai dengan sequence marker \"First\".",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-06",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "What should you do after using a shared computer in the school lab?",
+      "pilihan": {
+        "A": "Leave your email open for the next student",
+        "B": "Log out from all your accounts",
+        "C": "Save your password on a sticky note on the monitor",
+        "D": "Turn off the antivirus permanently"
+      },
+      "kunci": "B",
+      "pembahasan": "Selalu log out agar akun tidak disalahgunakan pengguna berikutnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-07",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "Which one is a SEQUENCE MARKER?",
+      "pilihan": {
+        "A": "carefully",
+        "B": "password",
+        "C": "after that",
+        "D": "download"
+      },
+      "kunci": "C",
+      "pembahasan": "\"After that\" menunjukkan urutan langkah berikutnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-08",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "\"___ the sender’s email address carefully before replying.\"",
+      "pilihan": {
+        "A": "Checking",
+        "B": "Checked",
+        "C": "Checks",
+        "D": "Check"
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat perintah selalu dimulai dengan kata kerja dasar V1 (Check).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-09",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "Which action verb means \"laporkan\" when you see cyberbullying online?",
+      "pilihan": {
+        "A": "report",
+        "B": "bookmark",
+        "C": "print",
+        "D": "zoom"
+      },
+      "kunci": "A",
+      "pembahasan": "Report berarti melaporkan akun/konten berbahaya kepada pengelola platform.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-10",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "\"Always ___ your comments politely in class discussion groups.\"",
+      "pilihan": {
+        "A": "wrote",
+        "B": "write",
+        "C": "writing",
+        "D": "writes"
+      },
+      "kunci": "B",
+      "pembahasan": "Setelah \"Always\" pada kalimat imperatif tetap menggunakan V1 (write).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-11",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "A strong password should include ....",
+      "pilihan": {
+        "A": "your exact birthday only (e.g. 01012012)",
+        "B": "the word \"password123\"",
+        "C": "a mix of uppercase, lowercase, numbers, and symbols",
+        "D": "your first name repeated twice"
+      },
+      "kunci": "C",
+      "pembahasan": "Kombinasi huruf besar-kecil, angka, dan simbol membuat kata sandi sulit ditebak.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-12",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (sedang).",
+      "soal": "Read the tip: \"Think before you click! Do not open suspicious attachments.\" The word \"suspicious\" is closest in meaning to ....",
+      "pilihan": {
+        "A": "safe",
+        "B": "popular",
+        "C": "helpful",
+        "D": "doubtful / untrustworthy"
+      },
+      "kunci": "D",
+      "pembahasan": "Suspicious berarti mencurigakan atau patut diragukan keamanannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-13",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "In the title \"5 Tips to Spot Fake News\", this part represents the ___ of the procedure text.",
+      "pilihan": {
+        "A": "Goal",
+        "B": "Materials",
+        "C": "Closing",
+        "D": "Reorientation"
+      },
+      "kunci": "A",
+      "pembahasan": "Judul menyatakan tujuan (Goal) dari teks prosedur tips tersebut.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-14",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "Which adverb of manner best completes: \"Read the privacy policy ___ before clicking Agree.\"",
+      "pilihan": {
+        "A": "loudly",
+        "B": "carefully",
+        "C": "angrily",
+        "D": "heavily"
+      },
+      "kunci": "B",
+      "pembahasan": "Carefully (dengan teliti) paling tepat untuk membaca kebijakan privasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-15",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (sedang).",
+      "soal": "Arrange the steps to send a polite email to a teacher: (1) Type a clear subject. (2) Open your email app. (3) Click Send. (4) Write your message politely.",
+      "pilihan": {
+        "A": "1 – 2 – 3 – 4",
+        "B": "2 – 4 – 3 – 1",
+        "C": "2 – 1 – 4 – 3",
+        "D": "4 – 2 – 1 – 3"
+      },
+      "kunci": "C",
+      "pembahasan": "Buka aplikasi (2) → tulis subjek jelas (1) → tulis pesan sopan (4) → klik kirim (3).",
+      "level": "sedang"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-16",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "Which personal information should you KEEP PRIVATE on public social media?",
+      "pilihan": {
+        "A": "Your favorite soccer team",
+        "B": "A photo of a flower in the park",
+        "C": "Your favorite book title",
+        "D": "Your home address and student ID number"
+      },
+      "kunci": "D",
+      "pembahasan": "Alamat rumah dan nomor identitas bersifat sensitif dan harus dijaga privasinya.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-17",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "What does \"Finally\" signal in a procedure text?",
+      "pilihan": {
+        "A": "The last step of the instructions",
+        "B": "The list of ingredients",
+        "C": "The first step of the tutorial",
+        "D": "A warning to buy a new phone"
+      },
+      "kunci": "A",
+      "pembahasan": "\"Finally\" menandai langkah penutup/terakhir.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-18",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "\"Don’t ___ unverified rumors to your family chat group.\"",
+      "pilihan": {
+        "A": "forwarded",
+        "B": "forward",
+        "C": "forwarding",
+        "D": "forwards"
+      },
+      "kunci": "B",
+      "pembahasan": "Setelah \"Don’t\", kata kerja kembali ke bentuk dasar V1 (forward).",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-19",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (mudah).",
+      "soal": "When someone receives a message: \"Congrats! You won a new phone, click bit.ly/free-prize now!\", the safest action is ....",
+      "pilihan": {
+        "A": "click it immediately and enter bank details",
+        "B": "share it with twenty friends first",
+        "C": "ignore, delete, or verify through official channels",
+        "D": "send your photo and home address"
+      },
+      "kunci": "C",
+      "pembahasan": "Tautan hadiah mendadak yang tidak dikenal merupakan ciri umum phishing.",
+      "level": "mudah"
+    },
+    {
+      "id": "binggris-bab-5-sub-1-pg-20",
+      "indikator": "Menguasai konsep Procedure Text: Using Digital Tools Safely (sedang).",
+      "soal": "In the T.H.I.N.K. rule for posting online, the letter \"K\" reminds us to ask whether our post is ....",
+      "pilihan": {
+        "A": "Known",
+        "B": "Kept",
+        "C": "Keen",
+        "D": "Kind"
+      },
+      "kunci": "D",
+      "pembahasan": "T.H.I.N.K. = True, Helpful, Inspiring, Necessary, Kind.",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "binggris-bab-5-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali tujuan (social function) dan 3 bagian struktur teks prosedur dalam bahasa Inggris!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Social function: to explain how to do/make something step by step. Structure: Goal, Materials/Tools (optional), and Steps.",
+      "pedoman": "Fungsi (4), 3 struktur (6)."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 6 contoh sequence markers (penanda urutan) dalam bahasa Inggris!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "First, Second, Third, Next, Then, After that, Finally.",
+      "pedoman": "Minimal 6 tepat (10)."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali rumus positive imperative dan negative imperative beserta masing-masing 1 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Positive: V1 + object (Open the app.). Negative: Don’t / Never + V1 + object (Don’t share your password.).",
+      "pedoman": "Keduanya benar lengkap contoh (10)."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 5 action verbs bertema digital dalam bahasa Inggris beserta artinya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: open (buka), click/tap (klik/ketuk), type (ketik), update (perbarui), verify (periksa kebenaran), log out (keluar akun), block (blokir), report (laporkan).",
+      "pedoman": "Setiap pasangan benar 2 poin."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali kepanjangan akronim T.H.I.N.K. sebelum mengunggah sesuatu ke internet!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "True, Helpful, Inspiring, Necessary, Kind.",
+      "pedoman": "Setiap kata benar bernilai 2 poin."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 4 hal yang sebaiknya dijaga kerahasiaannya (kept private) di media sosial!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Password, OTP code, home address, phone number / ID number / live location.",
+      "pedoman": "Setiap butir benar bernilai 2,5 poin."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": false,
+      "soal": "Ubahlah pernyataan berikut menjadi negative imperative berbahasa Inggris: \"Kamu tidak boleh mengeklik tautan mencurigakan.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Don’t click on suspicious links! / Never click suspicious links!",
+      "pedoman": "Tata bahasa tepat (10)."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": false,
+      "soal": "Lengkapi teks prosedur singkat ini dengan sequence markers yang tepat: \"___, open the browser. ___, type the official school address. ___, press Enter.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "First, ... Next/Then, ... Finally, ...",
+      "pedoman": "Tiga penanda urutan tepat (10)."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": false,
+      "soal": "Perbaiki kesalahan tata bahasa pada kalimat imperatif berikut: a) \"Always checks your privacy settings.\" b) \"Don’t sharing your email password.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "a) Always check your privacy settings. b) Don’t share your email password.",
+      "pedoman": "Masing-masing perbaikan benar 5 poin."
+    },
+    {
+      "id": "binggris-bab-5-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Procedure Text: Using Digital Tools Safely.",
+      "tipeTulisKembali": false,
+      "soal": "Write a short procedure text titled \"How to Create a Safe Password\" containing 4 clear steps in English!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: 1) First, think of an easy-to-remember phrase. 2) Second, mix uppercase and lowercase letters. 3) Next, add numbers and at least one symbol. 4) Finally, avoid using your birthday or real name, and keep it secret.",
+      "pedoman": "Judul/tujuan sesuai (2), 4 langkah imperatif runtut & benar (8)."
+    }
+  ]
+}

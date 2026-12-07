@@ -1,0 +1,570 @@
+{
+  "key": "bindo/bab-5/sub-1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 5,
+  "babJudul": "Menuju Laut (Teks Laporan)",
+  "subBabNo": 1,
+  "subBabJudul": "Menelaah dan Menulis Teks Laporan",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen Membaca & Menulis Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menelaah dan menulis teks laporan hasil pengamatan atau analisis secara objektif, logis, dan sistematis."
+  ],
+  "atp": [
+    "Mengidentifikasi ciri, tujuan, dan struktur teks laporan yang baik.",
+    "Membedakan kalimat objektif berbasis data dengan kalimat subjektif berbasis perasaan.",
+    "Menyusun kerangka serta paragraf laporan pengamatan lingkungan dengan bahasa baku dan tanda baca tepat."
+  ],
+  "petaBab": [
+    {
+      "subBab": "5.1 Menelaah dan Menulis Teks Laporan",
+      "cp": "Elemen Membaca & Menulis Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menelaah dan menulis teks laporan hasil pengamatan atau analisis secara objektif, logis, dan sistematis.",
+      "tujuan": "Mengidentifikasi ciri, tujuan, dan struktur teks laporan yang baik."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Objektif",
+      "arti": "Berdasarkan kenyataan dan data yang dapat dibuktikan, tanpa dipengaruhi perasaan pribadi.",
+      "contohKalimat": "Teks laporan ditulis secara objektif sesuai hasil pengamatan lapangan."
+    },
+    {
+      "istilah": "Klasifikasi",
+      "arti": "Pengelompokan objek berdasarkan ciri, jenis, atau sifat yang sama.",
+      "contohKalimat": "Paragraf pertama laporan memuat klasifikasi umum hutan mangrove."
+    },
+    {
+      "istilah": "Fakta",
+      "arti": "Keadaan atau peristiwa yang benar-benar terjadi dan dapat diverifikasi.",
+      "contohKalimat": "Jumlah bibit bakau yang ditanam siswa tercatat sebanyak 150 batang."
+    },
+    {
+      "istilah": "Sistematis",
+      "arti": "Tersusun rapi mengikuti urutan logis dari umum ke khusus.",
+      "contohKalimat": "Laporan kunjungan tambak disajikan secara sistematis agar mudah dipahami."
+    },
+    {
+      "istilah": "Data Kuantitatif",
+      "arti": "Data berupa angka atau hasil pengukuran yang dapat dihitung.",
+      "contohKalimat": "Tinggi rata-rata tanaman mangrove mencapai 120 sentimeter."
+    },
+    {
+      "istilah": "Kalimat Definisi",
+      "arti": "Kalimat yang menjelaskan makna suatu istilah menggunakan verba kopula seperti adalah atau merupakan.",
+      "contohKalimat": "Mangrove adalah tumbuhan pesisir yang mampu hidup di perairan payau."
+    }
+  ],
+  "pemantik": [
+    "Apa bedanya bercerita tentang liburan ke pantai dengan menulis laporan pengamatan pantai?",
+    "Mengapa pembaca lebih percaya pada laporan yang menyertakan angka pengukuran dan tanggal pengamatan?",
+    "Jika kamu mengamati kebersihan sungai atau tambak di Sidoarjo, data apa saja yang perlu dicatat?"
+  ],
+  "pengertian": {
+    "definisi": "Teks laporan adalah tulisan faktual yang menyajikan informasi mengenai suatu objek, peristiwa, atau hasil kegiatan secara objektif, sistematis, dan dapat dipertanggungjawabkan berdasarkan pengamatan langsung maupun sumber data tepercaya.",
+    "contoh": [
+      "Laporan hasil observasi ekosistem mangrove di pesisir timur Sidoarjo.",
+      "Laporan kegiatan kerja bakti Jumat bersih dan pemilahan sampah di sekolah.",
+      "Laporan analisis sederhana buku bacaan atau film dokumenter tentang kelautan Indonesia."
+    ],
+    "penerapan": "Kemampuan menulis laporan sangat berguna untuk tugas praktikum IPA, laporan kegiatan OSIS/Pramuka, hingga penulisan karya ilmiah remaja (KIR).",
+    "kaitanKonsep": "Berbeda dengan teks eksplanasi (Bab 4) yang fokus menjelaskan proses sebab-akibat, teks laporan fokus memaparkan hasil pengamatan dan klasifikasi objek secara utuh."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Struktur Umum Teks Laporan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Bagian-Bagian Teks Laporan Hasil Observasi / Kegiatan",
+      "kolom": [
+        "Bagian Struktur",
+        "Fungsi Utama",
+        "Contoh Singkat"
+      ],
+      "baris": [
+        [
+          "Definisi / Pernyataan Umum",
+          "Memperkenalkan objek dan klasifikasi awalnya",
+          "Tambak adalah kolam buatan di pesisir untuk budidaya ikan air payau."
+        ],
+        [
+          "Deskripsi Bagian",
+          "Merinci ciri fisik, jenis, proses, atau temuan pengamatan",
+          "Komoditas utama di tambak tersebut meliputi bandeng dan udang windu."
+        ],
+        [
+          "Deskripsi Manfaat / Simpulan",
+          "Menjelaskan kegunaan objek atau ringkasan hasil",
+          "Budidaya tambak menopang ekonomi warga serta menjaga ketahanan pangan."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Kaidah Kebahasaan Teks Laporan"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Menggunakan kalimat definisi (adalah, ialah, merupakan, yaitu) dan kalimat deskripsi.",
+        "Menggunakan kata baku sesuai KBBI dan ejaan sesuai EYD Edisi V.",
+        "Memakai istilah teknis/ilmiah sesuai bidang (misalnya: salinitas, ekosistem, abrasi, sedimentasi).",
+        "Menghindari kata ganti emosional atau opini pribadi seperti “menurut saya sangat keren sekali”.",
+        "Menyertakan data konkret (angka, satuan ukur, waktu, lokasi, atau tabel ringkas)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Membedakan Laporan Objektif dan Opini Subjektif"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Contoh kalimat subjektif: “Pantai itu kotor banget dan bikin sedih siapa pun yang datang.” Contoh kalimat objektif: “Pada pengamatan pukul 08.00 WIB, ditemukan sekitar 4 kg sampah plastik kemasan di sepanjang 50 meter garis pantai.” Kalimat kedua memberi informasi yang jelas dan dapat dicek ulang."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Menulis Angka dan Satuan",
+      "isi": "Dalam laporan baku, pisahkan angka dan satuan dengan satu spasi, misalnya 50 m, 4 kg, atau 32 °C. Hindari menambahkan titik di akhir singkatan satuan kecuali berada di akhir kalimat."
+    }
+  ],
+  "hafalkan": [
+    "Ciri utama teks laporan: objektif, faktual, sistematis, lengkap, dan menggunakan bahasa baku.",
+    "Struktur teks laporan observasi: pernyataan umum/klasifikasi, deskripsi bagian, dan deskripsi manfaat/simpulan.",
+    "Kalimat definisi memakai penanda adalah, ialah, merupakan, atau yaitu.",
+    "Data kuantitatif berbentuk angka hasil pengukuran, sedangkan data kualitatif berupa uraian ciri.",
+    "Langkah menulis laporan: tentukan objek, lakukan pengamatan & catat data, susun kerangka, tulis draf, lalu sunting ejaan.",
+    "Teks laporan menghindari opini emosional dan tidak boleh mengarang data yang tidak diamati."
+  ],
+  "tahukahKamu": "Indonesia memiliki sekitar 20% lebih ekosistem mangrove dunia. Laporan pengamatan pelajar dapat membantu memetakan titik penanaman kembali bibit bakau untuk menahan abrasi pantai.",
+  "rangkuman": [
+    "Teks laporan menyajikan fakta hasil pengamatan atau kegiatan secara objektif dan sistematis.",
+    "Struktur bakunya terdiri atas pernyataan umum, deskripsi bagian, serta deskripsi manfaat atau simpulan.",
+    "Bahasa laporan berciri baku, memakai istilah teknis, kalimat definisi/deskripsi, dan didukung data terukur.",
+    "Proses penyuntingan (memeriksa fakta, kalimat efektif, dan EYD V) wajib dilakukan sebelum laporan dikumpulkan."
+  ],
+  "gambar": [
+    {
+      "id": "bindo-bab-5-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Menelaah dan Menulis Teks Laporan.",
+      "alt": "Ilustrasi dan skema konsep Menelaah dan Menulis Teks Laporan.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Bahasa Indonesia grade 9 topic Menelaah dan Menulis Teks Laporan, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 5 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Bahasa Indonesia",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Halo sobat MauPintar! Di Bab 5 Bahasa Indonesia kita belajar menelaah dan menulis teks laporan. Teks laporan harus objektif, artinya ditulis berdasarkan fakta dan data pengamatan, bukan sekadar tebakan. Ayo pahami struktur, kaidah kebahasaan, dan cara menyajikan laporan yang rapi serta mudah dibaca.",
+  "pilgan": [
+    {
+      "id": "bindo-bab-5-sub-1-pg-01",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Tujuan utama penulisan teks laporan hasil pengamatan adalah ....",
+      "pilihan": {
+        "A": "menyampaikan informasi faktual tentang suatu objek secara objektif dan sistematis",
+        "B": "menghibur pembaca dengan kisah tokoh khayalan",
+        "C": "membujuk pembeli agar segera memesan barang promo",
+        "D": "meluapkan kekesalan pribadi kepada pihak tertentu"
+      },
+      "kunci": "A",
+      "pembahasan": "Teks laporan bertujuan memaparkan fakta hasil pengamatan secara objektif dan terstruktur.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-02",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Bagian teks laporan yang berisi pengenalan objek serta pengelompokan secara umum disebut ....",
+      "pilihan": {
+        "A": "resolusi",
+        "B": "pernyataan umum atau klasifikasi",
+        "C": "komplikasi",
+        "D": "koda"
+      },
+      "kunci": "B",
+      "pembahasan": "Pernyataan umum membuka teks laporan dengan definisi dan klasifikasi awal objek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-03",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Manakah kalimat berikut yang paling objektif untuk dimasukkan ke dalam laporan pengamatan?",
+      "pilihan": {
+        "A": "Sungai dekat sekolah sungguh menjijikkan dan bikin mual.",
+        "B": "Menurut perasaanku air tambak hari ini agak aneh warnanya.",
+        "C": "Air saluran tampak keruh kecokelatan dan terdapat 12 botol plastik tersangkut di pintu air.",
+        "D": "Pemandangan laut sore itu terasa paling indah sedunia."
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat C memuat pengamatan indrawi dan jumlah terukur tanpa penilaian emosional.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-04",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Contoh kalimat definisi yang tepat adalah ....",
+      "pilihan": {
+        "A": "Siswa kelas IX berjalan menuju dermaga sejak pagi.",
+        "B": "Akar bakau menjulang di atas permukaan lumpur.",
+        "C": "Banyak burung air hinggap di dahan pohon.",
+        "D": "Abrasi merupakan proses pengikisan pantai oleh tenaga gelombang laut."
+      },
+      "kunci": "D",
+      "pembahasan": "Kata \"merupakan\" menandai kalimat definisi yang menjelaskan arti istilah abrasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-05",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Data berikut yang termasuk data kuantitatif adalah ....",
+      "pilihan": {
+        "A": "luas area penanaman bibit bakau mencapai 250 meter persegi",
+        "B": "daun mangrove berwarna hijau tua mengilap",
+        "C": "tekstur tanah di tepi tambak terasa lembut dan berlumpur",
+        "D": "suasana pagi di pesisir terasa sejuk"
+      },
+      "kunci": "A",
+      "pembahasan": "Data kuantitatif dinyatakan dalam bentuk angka dan satuan pengukuran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-06",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Penulisan bentuk kata baku yang tepat untuk teks laporan resmi adalah ....",
+      "pilihan": {
+        "A": "aktifitas dan analisa",
+        "B": "aktivitas dan analisis",
+        "C": "aktipitas dan analis",
+        "D": "aktiviti dan analisa"
+      },
+      "kunci": "B",
+      "pembahasan": "Menurut KBBI, bentuk baku yang benar adalah aktivitas dan analisis.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-07",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "“Selain mencegah abrasi, hutan mangrove menjadi tempat berkembang biak udang, kepiting, dan ikan kecil.” Kutipan tersebut cocok ditempatkan pada bagian ....",
+      "pilihan": {
+        "A": "identitas pengamat",
+        "B": "daftar pustaka",
+        "C": "deskripsi manfaat",
+        "D": "lampiran foto"
+      },
+      "kunci": "C",
+      "pembahasan": "Paragraf tersebut menjelaskan kegunaan ekosistem mangrove bagi alam dan biota.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-08",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Salah satu sifat yang wajib dihindari saat menyusun laporan hasil pengamatan adalah ....",
+      "pilihan": {
+        "A": "mencatat tanggal dan lokasi pengamatan",
+        "B": "menggunakan istilah teknis yang tepat",
+        "C": "memeriksa ulang ketepatan angka",
+        "D": "merekayasa data yang tidak pernah diamati"
+      },
+      "kunci": "D",
+      "pembahasan": "Laporan harus jujur dan faktual; mengarang data melanggar etika ilmiah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-09",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "Penulisan angka dan satuan pengukuran yang sesuai kaidah EYD V adalah ....",
+      "pilihan": {
+        "A": "35 kg dan 120 cm",
+        "B": "35kg. dan 120cm.",
+        "C": "35-kg dan 120-cm",
+        "D": "35 Kg. dan 120 Cm."
+      },
+      "kunci": "A",
+      "pembahasan": "Antara angka dan simbol satuan diberi spasi, huruf kecil untuk kg/cm, tanpa titik di tengah kalimat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-10",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "Perhatikan paragraf: \"Terumbu karang terdiri atas berbagai jenis, antara lain karang batu keras dan karang lunak. Karang keras membentuk kerangka kapur yang kuat.\" Paragraf ini tergolong ....",
+      "pilihan": {
+        "A": "kalimat perintah",
+        "B": "deskripsi bagian",
+        "C": "dialog tokoh",
+        "D": "penutup pidato"
+      },
+      "kunci": "B",
+      "pembahasan": "Paragraf merinci jenis-jenis dan ciri bagian dari terumbu karang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-11",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "Kata istilah \"salinitas\" dalam laporan pengamatan air tambak memiliki arti ....",
+      "pilihan": {
+        "A": "kecepatan arus angin di darat",
+        "B": "kedalaman lumpur di dasar sungai",
+        "C": "tingkat kadar garam yang terlarut dalam air",
+        "D": "jumlah perahu nelayan yang berlabuh"
+      },
+      "kunci": "C",
+      "pembahasan": "Salinitas adalah ukuran kadar garam dalam air laut atau air payau.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-12",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Urutan langkah menyusun teks laporan yang paling runtut adalah ....",
+      "pilihan": {
+        "A": "mencetak laporan — menentukan objek — mengamati — menyunting",
+        "B": "menyunting — menulis draf — mengamati — membuat judul",
+        "C": "menulis simpulan — mencari foto — menghapus data — menentukan judul",
+        "D": "menentukan objek — mengamati dan mencatat data — menyusun kerangka — menulis dan menyunting"
+      },
+      "kunci": "D",
+      "pembahasan": "Penulisan laporan diawali perencanaan objek, pengumpulan data, kerangka, penulisan draf, lalu penyuntingan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-13",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "Manakah kalimat berikut yang paling efektif (tidak bertele-tele)?",
+      "pilihan": {
+        "A": "Para siswa mengamati jenis sampah di pesisir selama dua jam.",
+        "B": "Para siswa-siswa semua sedang melakukan pengamatan terhadap berbagai macam jenis sampah.",
+        "C": "Seluruh banyak peserta didik mengamati sangat amat lama sekali.",
+        "D": "Mereka-mereka itu mencatat data-data yang sudah dicatat kemarin."
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat A hemat kata, jelas subjek-predikatnya, dan bebas pleonasme.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-14",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Fungsi menyertakan tabel atau grafik sederhana dalam teks laporan adalah ....",
+      "pilihan": {
+        "A": "mengisi halaman kosong agar laporan terlihat tebal",
+        "B": "memudahkan pembaca memahami perbandingan data secara cepat",
+        "C": "menggantikan seluruh paragraf penjelasan",
+        "D": "menyembunyikan kesalahan pengukuran"
+      },
+      "kunci": "B",
+      "pembahasan": "Visualisasi tabel/grafik membantu pembaca menangkap pola angka lebih ringkas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-15",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "Penggunaan huruf kapital yang benar pada judul laporan adalah ....",
+      "pilihan": {
+        "A": "Laporan Pengamatan Ekosistem Mangrove Di Pesisir Sidoarjo",
+        "B": "Laporan pengamatan ekosistem mangrove di pesisir sidoarjo",
+        "C": "Laporan Pengamatan Ekosistem Mangrove di Pesisir Sidoarjo",
+        "D": "LAPORAN pengamatan Ekosistem Mangrove di Pesisir Sidoarjo"
+      },
+      "kunci": "C",
+      "pembahasan": "Kata depan \"di\" pada judul ditulis huruf kecil, sedangkan kata utama diawali huruf kapital.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-16",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sulit).",
+      "soal": "Apa perbedaan utama antara teks laporan observasi dan teks eksplanasi?",
+      "pilihan": {
+        "A": "Teks laporan selalu berbentuk puisi, eksplanasi berbentuk dialog",
+        "B": "Teks laporan fiksi, eksplanasi nonfiksi",
+        "C": "Keduanya tidak memerlukan fakta sama sekali",
+        "D": "Teks laporan mendeskripsikan hasil pengamatan/klasifikasi objek, eksplanasi menjelaskan proses sebab-akibat fenomena"
+      },
+      "kunci": "D",
+      "pembahasan": "Fokus laporan adalah pemaparan ciri/klasifikasi objek, sedangkan eksplanasi menyoroti mengapa dan bagaimana proses terjadi.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-17",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Dalam laporan kegiatan sekolah, informasi waktu, tempat, dan jumlah peserta sebaiknya ditulis di bagian ....",
+      "pilihan": {
+        "A": "pendahuluan atau rincian pelaksanaan kegiatan",
+        "B": "daftar pustaka buku asing",
+        "C": "biodata kepala desa",
+        "D": "glosarium istilah kedokteran"
+      },
+      "kunci": "A",
+      "pembahasan": "Data waktu, lokasi, dan peserta memberi konteks akurat pelaksanaan kegiatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-18",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "Ketika mengutip data luas hutan mangrove dari situs resmi kementerian, penulis laporan wajib ....",
+      "pilihan": {
+        "A": "menghapus nama lembaga agar terlihat hasil sendiri",
+        "B": "mencantumkan sumber data dan tahun publikasinya",
+        "C": "mengubah angkanya agar lebih besar",
+        "D": "mengganti istilah ilmiah dengan bahasa sandi"
+      },
+      "kunci": "B",
+      "pembahasan": "Pencantuman sumber menjaga kejujuran akademik dan memudahkan pembaca memeriksa ulang data.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-19",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (sedang).",
+      "soal": "Kalimat yang menggunakan kata kerja (verba) material atau pengamatan adalah ....",
+      "pilihan": {
+        "A": "Pelestarian laut adalah tanggung jawab bersama.",
+        "B": "Bandeng termasuk ikan air payau.",
+        "C": "Tim mencatat suhu air menggunakan termometer batang.",
+        "D": "Pesisir timur Sidoarjo memiliki banyak tambak."
+      },
+      "kunci": "C",
+      "pembahasan": "Kata \"mencatat\" menyatakan tindakan nyata yang dilakukan subjek.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-bab-5-sub-1-pg-20",
+      "indikator": "Menguasai konsep Menelaah dan Menulis Teks Laporan (mudah).",
+      "soal": "Tahap pemeriksaan kembali ejaan, tanda baca, kohesi paragraf, dan ketepatan data sebelum laporan diserahkan disebut ....",
+      "pilihan": {
+        "A": "plagiasi",
+        "B": "improvisasi",
+        "C": "ilustrasi",
+        "D": "penyuntingan"
+      },
+      "kunci": "D",
+      "pembahasan": "Penyuntingan (editing) memastikan laporan bersih dari salah ketik, kalimat ambigu, atau data keliru.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-bab-5-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian teks laporan secara jelas dan lengkap!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Teks laporan adalah tulisan faktual yang menyajikan informasi mengenai suatu objek, peristiwa, atau hasil kegiatan secara objektif, sistematis, dan dapat dipertanggungjawabkan berdasarkan pengamatan atau data tepercaya.",
+      "pedoman": "Faktual/objektif (5), sistematis & berbasis data (5)."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan tiga bagian utama struktur teks laporan hasil observasi beserta fungsinya!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Pernyataan umum/klasifikasi: mengenalkan dan mengelompokkan objek; 2) Deskripsi bagian: merinci ciri atau temuan pengamatan; 3) Deskripsi manfaat/simpulan: menjelaskan kegunaan objek atau ringkasan hasil.",
+      "pedoman": "Ketiga struktur lengkap dengan fungsi (10)."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali lima ciri teks laporan yang baik!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Objektif, faktual (berbasis data), sistematis, lengkap, dan menggunakan bahasa baku.",
+      "pedoman": "Setiap ciri benar bernilai 2 poin."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan perbedaan data kuantitatif dan data kualitatif, lalu beri masing-masing satu contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Data kuantitatif berupa angka hasil pengukuran (contoh: tinggi tanaman 120 cm). Data kualitatif berupa uraian ciri/sifat (contoh: daun berwarna hijau tua mengilap).",
+      "pedoman": "Perbedaan (4), dua contoh tepat (6)."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali 4 penanda kata kerja yang sering dipakai dalam kalimat definisi!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Adalah, ialah, merupakan, dan yaitu.",
+      "pedoman": "Setiap penanda tepat bernilai 2,5 poin."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan urutan langkah-langkah menyusun teks laporan hasil pengamatan!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Menentukan objek dan tujuan, 2) Melakukan pengamatan dan mencatat data, 3) Menyusun kerangka laporan, 4) Mengembangkan draf dengan bahasa baku, 5) Menyunting isi dan ejaan.",
+      "pedoman": "Urutan logis dan lengkap (10)."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": false,
+      "soal": "Ubahlah kalimat subjektif berikut menjadi kalimat objektif: \"Halaman belakang sekolah kotor banget dan bikin malas lewat!\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: \"Pada pengamatan pagi pukul 07.15 WIB, di halaman belakang sekolah terdapat tumpukan daun kering serta 8 bungkus plastik makanan di luar tempat sampah.\"",
+      "pedoman": "Bebas kata emosional (5), memuat rincian faktual (5)."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": false,
+      "soal": "Perbaikilah penulisan judul dan kalimat berikut sesuai EYD V: \"laporan kunjungan ke tambak bandeng di kecamatan porong\" dan \"Berat ikan mencapai 2Kg.\"",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Judul: \"Laporan Kunjungan ke Tambak Bandeng di Kecamatan Porong\". Kalimat: \"Berat ikan mencapai 2 kg.\"",
+      "pedoman": "Judul benar (5), angka-satuan benar (5)."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": false,
+      "soal": "Buatlah 1 paragraf pernyataan umum (3–4 kalimat) untuk laporan tentang perpustakaan sekolahmu!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: \"Perpustakaan sekolah merupakan fasilitas pusat sumber belajar bagi seluruh warga sekolah. Ruangan ini terletak di lantai satu di samping ruang guru. Koleksi yang tersedia meliputi buku pelajaran, karya fiksi, kamus, serta majalah edukasi.\"",
+      "pedoman": "Ada kalimat definisi (4), objektif & baku (3), minimal 3 kalimat (3)."
+    },
+    {
+      "id": "bindo-bab-5-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Menelaah dan Menulis Teks Laporan.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa penulis laporan wajib mencantumkan sumber apabila mengambil angka dari buku atau internet?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Untuk menghargai karya penulis asli (menghindari plagiarisme), menjaga kejujuran ilmiah, serta memungkinkan pembaca memverifikasi keakuratan data.",
+      "pedoman": "Minimal 2 alasan kuat (10)."
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "key": "pancasila/bab-5/sub-1",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 5,
+  "babJudul": "Menjaga Keutuhan Wilayah Negara Kesatuan Republik Indonesia",
+  "subBabNo": 1,
+  "subBabJudul": "Komitmen Menjaga Keutuhan dan Kedaulatan NKRI",
+  "persiapanAsesmenAkhir": true,
+  "verifikasi": true,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "Elemen NKRI Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menunjukkan komitmen menjaga keutuhan wilayah dan kedaulatan Negara Kesatuan Republik Indonesia."
+  ],
+  "atp": [
+    "Menjelaskan dasar hukum bentuk negara kesatuan dan kedaulatan rakyat dalam UUD NRI Tahun 1945.",
+    "Mengidentifikasi ancaman terhadap keutuhan NKRI baik dari aspek militer maupun nonmiliter.",
+    "Menerapkan wujud bela negara sesuai peran dan kemampuan pelajar SMP."
+  ],
+  "petaBab": [
+    {
+      "subBab": "5.1 Komitmen Menjaga Keutuhan dan Kedaulatan NKRI",
+      "cp": "Elemen NKRI Fase D (SK BSKAP No. 046/H/KR/2025): Peserta didik mampu menunjukkan komitmen menjaga keutuhan wilayah dan kedaulatan Negara Kesatuan Republik Indonesia.",
+      "tujuan": "Menjelaskan dasar hukum bentuk negara kesatuan dan kedaulatan rakyat dalam UUD NRI Tahun 1945."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "NKRI",
+      "arti": "Negara Kesatuan Republik Indonesia sebagai bentuk negara final yang diproklamasikan 17 Agustus 1945.",
+      "contohKalimat": "Pasal 1 ayat (1) menegaskan Indonesia adalah negara kesatuan berbentuk republik."
+    },
+    {
+      "istilah": "Kedaulatan",
+      "arti": "Kekuasaan tertinggi dalam suatu negara untuk mengatur pemerintahan dan rakyatnya sendiri.",
+      "contohKalimat": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD."
+    },
+    {
+      "istilah": "Bela Negara",
+      "arti": "Tekad, sikap, dan perilaku warga negara yang dijiwai kecintaan kepada NKRI untuk menjaga kelangsungan bangsa.",
+      "contohKalimat": "Belajar sungguh-sungguh adalah wujud bela negara bagi pelajar SMP."
+    },
+    {
+      "istilah": "Wawasan Nusantara",
+      "arti": "Cara pandang bangsa Indonesia tentang diri dan lingkungannya sebagai satu kesatuan yang utuh.",
+      "contohKalimat": "Wawasan Nusantara menyatukan darat, laut, dan udara dari Sabang sampai Merauke."
+    },
+    {
+      "istilah": "Sishankamrata",
+      "arti": "Sistem pertahanan dan keamanan rakyat semesta dengan TNI/Polri sebagai kekuatan utama dan rakyat sebagai pendukung.",
+      "contohKalimat": "Keamanan negara dibangun bersama melalui prinsip Sishankamrata."
+    },
+    {
+      "istilah": "Disintegrasi",
+      "arti": "Perpecahan atau hilangnya persatuan di dalam suatu bangsa dan negara.",
+      "contohKalimat": "Penyebaran hoaks bernuansa SARA dapat memicu disintegrasi bangsa."
+    }
+  ],
+  "pemantik": [
+    "Mengapa bentuk negara Indonesia ditegaskan tidak dapat diubah dalam UUD NRI Tahun 1945?",
+    "Apakah bela negara hanya bisa dilakukan oleh tentara yang memanggul senjata?",
+    "Ancaman apa saja di era digital yang dapat meretakkan persatuan warga Indonesia?"
+  ],
+  "pengertian": {
+    "definisi": "Komitmen menjaga keutuhan dan kedaulatan NKRI adalah kesadaran, kesetiaan, dan tindakan nyata seluruh warga negara untuk mempertahankan wilayah, persatuan bangsa, ideologi Pancasila, serta kemandirian Indonesia dari segala bentuk ancaman, tantangan, hambatan, dan gangguan.",
+    "contoh": [
+      "Di sekolah: mengikuti upacara bendera dengan khidmat, menaati tata tertib, dan menolak perundungan.",
+      "Di lingkungan rumah/RT: ikut ronda atau kerja bakti bersama warga Porong menjaga kebersihan saluran air dan keamanan lingkungan.",
+      "Di media sosial: tidak menyebarkan berita bohong (hoaks), ujaran kebencian, atau konten pemecah belah SARA."
+    ],
+    "penerapan": "Melalui pendidikan kewarganegaraan, pramuka, prestasi akademik/olahraga, dan kepedulian sosial, pelajar sudah berpartisipasi aktif dalam upaya bela negara.",
+    "kaitanKonsep": "Bab ini mengikat seluruh elemen Pancasila—terutama sila ketiga Persatuan Indonesia—dengan tanggung jawab nyata warga negara dalam UUD NRI Tahun 1945."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Dasar Hukum Bentuk Negara dan Bela Negara"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Pasal Penting UUD NRI Tahun 1945 tentang NKRI",
+      "kolom": [
+        "Pasal UUD 1945",
+        "Isi Pokok",
+        "Makna bagi Warga Negara"
+      ],
+      "baris": [
+        [
+          "Pasal 1 ayat (1)",
+          "Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik",
+          "Satu pemerintahan pusat berdaulat; kepala negara dipilih"
+        ],
+        [
+          "Pasal 1 ayat (2)",
+          "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD",
+          "Rakyat pemegang kekuasaan tertinggi secara konstitusional"
+        ],
+        [
+          "Pasal 27 ayat (3)",
+          "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara",
+          "Bela negara adalah hak sekaligus kewajiban semua warga"
+        ],
+        [
+          "Pasal 30 ayat (1)–(2)",
+          "Pertahanan dan keamanan negara melalui Sishankamrata",
+          "TNI & Polri kekuatan utama, rakyat kekuatan pendukung"
+        ],
+        [
+          "Pasal 37 ayat (5)",
+          "Khusus mengenai bentuk NKRI tidak dapat dilakukan perubahan",
+          "Bentuk NKRI bersifat final dan permanen"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Wilayah Negara dan Deklarasi Djuanda 1957"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Pasal 25A UUD NRI Tahun 1945 menyatakan NKRI adalah sebuah negara kepulauan yang berciri Nusantara. Tonggak penting penyatuan laut Indonesia adalah Deklarasi Djuanda tanggal 13 Desember 1957, yang menegaskan bahwa laut di antara pulau-pulau bukan pemisah, melainkan penghubung wilayah Indonesia."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Lima Nilai Dasar Bela Negara"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Cinta tanah air: menjaga kebersihan lingkungan, bangga berbahasa Indonesia, dan mencintai produk lokal.",
+        "Sadar berbangsa dan bernegara: menaati hukum, membayar pajak (bagi wajib pajak), dan menjaga kerukunan.",
+        "Setia pada Pancasila sebagai ideologi negara: mengamalkan nilai lima sila dalam kehidupan sehari-hari.",
+        "Rela berkorban untuk bangsa dan negara: mendahulukan kepentingan umum di atas kepentingan pribadi.",
+        "Kemampuan awal bela negara: menjaga kesehatan fisik/mental, giat belajar, dan terampil bekerja sama."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Ancaman Nonmiliter di Era Modern",
+      "isi": "Selain ancaman fisik, keutuhan negara juga menghadapi ancaman nonmiliter seperti serangan siber, penyalahgunaan narkoba, penyelundupan barang ilegal, pencurian ikan (illegal fishing), kerusakan lingkungan, dan penyebaran hoaks."
+    }
+  ],
+  "hafalkan": [
+    "Pasal 1 ayat (1) UUD 1945: Indonesia ialah Negara Kesatuan yang berbentuk Republik.",
+    "Pasal 37 ayat (5) UUD 1945 menegaskan bentuk NKRI tidak dapat diubah.",
+    "Pasal 27 ayat (3) UUD 1945: setiap warga negara berhak dan wajib ikut serta dalam bela negara.",
+    "Deklarasi Djuanda (13 Desember 1957) menegaskan laut sebagai penghubung antar-pulau, bukan pemisah.",
+    "Sishankamrata menempatkan TNI dan Polri sebagai kekuatan utama, sedangkan rakyat sebagai kekuatan pendukung.",
+    "5 nilai dasar bela negara: cinta tanah air, sadar berbangsa-bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara."
+  ],
+  "tahukahKamu": "Tanggal 13 Desember setiap tahunnya diperingati sebagai Hari Nusantara untuk mengenang Deklarasi Djuanda 1957 yang memperluas wilayah kedaulatan Indonesia secara damai hingga diakui PBB dalam UNCLOS 1982.",
+  "rangkuman": [
+    "NKRI adalah bentuk negara final yang dijamin secara tegas oleh Pasal 1 ayat (1) dan Pasal 37 ayat (5) UUD NRI Tahun 1945.",
+    "Deklarasi Djuanda 1957 mengukuhkan Indonesia sebagai negara kepulauan yang utuh (darat, laut, dan udara).",
+    "Pertahanan negara dijalankan melalui Sishankamrata yang melibatkan TNI, Polri, dan seluruh rakyat Indonesia.",
+    "Pelajar melaksanakan bela negara lewat prestasi belajar, ketaatan aturan, kerukunan, kepramukaan, dan literasi digital anti-hoaks."
+  ],
+  "gambar": [
+    {
+      "id": "pancasila-bab-5-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "alt": "Ilustrasi dan skema konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Pendidikan Pancasila grade 9 topic Komitmen Menjaga Keutuhan dan Kedaulatan NKRI, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas IX",
+      "penerbit": "Pusat Perbukuan Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 5 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Pendidikan Pancasila",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Selamat datang di Bab 5 Pendidikan Pancasila! Mari kita pelajari komitmen menjaga keutuhan dan kedaulatan NKRI. Menjaga Indonesia bukan hanya tugas TNI dan Polri, tetapi tanggung jawab kita semua termasuk pelajar SMP. Dengan belajar tekun, menaati aturan, dan menolak hoaks, kamu sudah melakukan bela negara setiap hari.",
+  "pilgan": [
+    {
+      "id": "pancasila-bab-5-sub-1-pg-01",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Ketentuan bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan tercantum dalam ....",
+      "pilihan": {
+        "A": "Pasal 37 ayat (5) UUD 1945",
+        "B": "Pasal 28A UUD 1945",
+        "C": "Pasal 29 ayat (1) UUD 1945",
+        "D": "Pasal 33 ayat (3) UUD 1945"
+      },
+      "kunci": "A",
+      "pembahasan": "Pasal 37 ayat (5) mengunci bentuk NKRI agar tidak dapat diubah melalui amendemen.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-02",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Dalam sistem pertahanan dan keamanan rakyat semesta (Sishankamrata), posisi rakyat adalah sebagai ....",
+      "pilihan": {
+        "A": "kekuatan utama tempur",
+        "B": "kekuatan pendukung",
+        "C": "pengganti lembaga peradilan",
+        "D": "penonton di wilayah aman"
+      },
+      "kunci": "B",
+      "pembahasan": "Menurut Pasal 30 ayat (2) UUD 1945, TNI dan Polri adalah kekuatan utama, sedangkan rakyat adalah kekuatan pendukung.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-03",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Makna terpenting dari Deklarasi Djuanda tanggal 13 Desember 1957 bagi wilayah Indonesia adalah ....",
+      "pilihan": {
+        "A": "memisahkan laut Jawa dari pulau-pulau sekitarnya",
+        "B": "membuka semua perairan pedalaman tanpa batas bagi kapal asing",
+        "C": "menegaskan laut di antara pulau-pulau sebagai penghubung satu kesatuan wilayah",
+        "D": "menghapus batas darat dengan negara tetangga"
+      },
+      "kunci": "C",
+      "pembahasan": "Deklarasi Djuanda menyatukan daratan dan perairan Nusantara menjadi satu wilayah utuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-04",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Hak dan kewajiban setiap warga negara untuk ikut serta dalam upaya pembelaan negara diatur pada ....",
+      "pilihan": {
+        "A": "Pasal 26 ayat (1)",
+        "B": "Pasal 25A",
+        "C": "Pasal 31 ayat (1)",
+        "D": "Pasal 27 ayat (3)"
+      },
+      "kunci": "D",
+      "pembahasan": "Pasal 27 ayat (3) UUD NRI Tahun 1945 secara tegas mengatur hak dan kewajiban bela negara.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-05",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Contoh ancaman nonmiliter di bidang informasi yang dapat memicu perpecahan antarwarga adalah ....",
+      "pilihan": {
+        "A": "penyebaran hoaks dan ujaran kebencian bernuansa SARA",
+        "B": "pelaksanaan lomba kebersihan antarkampung",
+        "C": "pertukaran pelajar tingkat ASEAN",
+        "D": "kerja sama penanggulangan bencana alam"
+      },
+      "kunci": "A",
+      "pembahasan": "Hoaks SARA merusak kepercayaan sosial dan dapat memicu disintegrasi bangsa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-06",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Wujud bela negara yang paling sesuai dilaksanakan oleh siswa kelas IX SMP adalah ....",
+      "pilihan": {
+        "A": "ikut berpatroli membawa senjata di perbatasan",
+        "B": "belajar tekun, berprestasi, dan menjaga kerukunan di sekolah",
+        "C": "meninggalkan sekolah untuk berdebat di media sosial",
+        "D": "menolak mengikuti kegiatan upacara bendera"
+      },
+      "kunci": "B",
+      "pembahasan": "Sesuai UU Pertahanan Negara, pelajar melaksanakan bela negara melalui pendidikan dan pengabdian sesuai profesinya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-07",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Menurut Pasal 1 ayat (2) UUD NRI Tahun 1945, kedaulatan berada di tangan rakyat dan dilaksanakan menurut ....",
+      "pilihan": {
+        "A": "kehendak satu golongan saja",
+        "B": "keputusan sepihak pejabat daerah",
+        "C": "Undang-Undang Dasar",
+        "D": "kebiasaan negara asing"
+      },
+      "kunci": "C",
+      "pembahasan": "Indonesia menganut kedaulatan rakyat yang dijalankan berdasarkan konstitusi (UUD).",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-08",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Tugas pokok Kepolisian Negara Republik Indonesia (Polri) menurut Pasal 30 ayat (4) UUD 1945 adalah ....",
+      "pilihan": {
+        "A": "menyusun undang-undang anggaran belanja negara",
+        "B": "memutus sengketa hasil pemilihan umum",
+        "C": "mencetak mata uang rupiah setiap tahun",
+        "D": "menjaga keamanan, ketertiban masyarakat, dan menegakkan hukum"
+      },
+      "kunci": "D",
+      "pembahasan": "Polri bertugas memelihara kamtibmas, melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-09",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Berikut ini yang merupakan salah satu dari lima nilai dasar bela negara adalah ....",
+      "pilihan": {
+        "A": "rela berkorban untuk bangsa dan negara",
+        "B": "mengutamakan kepentingan pribadi di atas umum",
+        "C": "bersikap acuh terhadap peraturan lalu lintas",
+        "D": "meremehkan suku dan agama lain"
+      },
+      "kunci": "A",
+      "pembahasan": "Lima nilai dasar bela negara mencakup cinta tanah air, sadar berbangsa-bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-10",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Pencurian ikan secara ilegal (illegal fishing) oleh kapal asing di perairan Natuna merupakan ancaman terhadap ....",
+      "pilihan": {
+        "A": "kedaulatan bahasa daerah",
+        "B": "kedaulatan wilayah dan sumber daya ekonomi maritim",
+        "C": "sistem kalender nasional",
+        "D": "kurikulum olahraga sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Illegal fishing merugikan nelayan nasional dan melanggar kedaulatan laut Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-11",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sulit).",
+      "soal": "Konvensi hukum laut PBB tahun 1982 yang akhirnya mengakui konsep negara kepulauan Indonesia dikenal dengan singkatan ....",
+      "pilihan": {
+        "A": "UNESCO",
+        "B": "UNICEF",
+        "C": "UNCLOS",
+        "D": "WHO"
+      },
+      "kunci": "C",
+      "pembahasan": "UNCLOS (United Nations Convention on the Law of the Sea) 1982 mengakui prinsip negara kepulauan dari Deklarasi Djuanda.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-12",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Saat melihat berita mengejutkan tentang konflik antardaerah di grup pesan singkat, langkah pelajar yang cinta NKRI adalah ....",
+      "pilihan": {
+        "A": "langsung meneruskan ke seluruh kontak agar cepat viral",
+        "B": "menambahkan komentar bernada provokatif",
+        "C": "menghapus pertemanan dengan warga daerah lain",
+        "D": "memeriksa kebenaran sumber berita terlebih dahulu sebelum percaya"
+      },
+      "kunci": "D",
+      "pembahasan": "Verifikasi fakta (saring sebelum sharing) mencegah penyebaran fitnah dan perpecahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-13",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Pasal 25A UUD NRI Tahun 1945 menyebut Indonesia sebagai sebuah negara kepulauan yang berciri ....",
+      "pilihan": {
+        "A": "Nusantara",
+        "B": "federasi",
+        "C": "serikat",
+        "D": "monarki"
+      },
+      "kunci": "A",
+      "pembahasan": "Pasal 25A menegaskan NKRI sebagai negara kepulauan yang berciri Nusantara dengan wilayah yang batas dan haknya ditetapkan undang-undang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-14",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Keikutsertaan siswa dalam kegiatan Palang Merah Remaja (PMR) dan Pramuka menumbuhkan nilai bela negara berupa ....",
+      "pilihan": {
+        "A": "persaingan tidak sehat antarkelas",
+        "B": "kemampuan awal bela negara, disiplin, dan kepedulian sosial",
+        "C": "kebiasaan bergantung penuh pada orang lain",
+        "D": "sikap tertutup terhadap lingkungan"
+      },
+      "kunci": "B",
+      "pembahasan": "PMR dan Pramuka melatih ketangguhan fisik, mental, kepemimpinan, serta tolong-menolong.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-15",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Mengapa penyalahgunaan narkoba dikategorikan sebagai ancaman serius bagi keutuhan NKRI?",
+      "pilihan": {
+        "A": "Karena menambah pemasukan kas desa",
+        "B": "Karena mempercepat pertumbuhan penduduk",
+        "C": "Karena merusak kesehatan, moral, dan masa depan generasi penerus bangsa",
+        "D": "Karena hanya terjadi di negara beriklim dingin"
+      },
+      "kunci": "C",
+      "pembahasan": "Generasi muda yang rusak oleh narkoba melemahkan ketahanan nasional jangka panjang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-16",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Semangat rela berkorban di lingkungan masyarakat sekitar saat terjadi banjir di suatu wilayah ditunjukkan dengan ....",
+      "pilihan": {
+        "A": "mengambil barang milik pengungsi",
+        "B": "membuat konten lelucon di lokasi bencana",
+        "C": "membuang sampah ke saluran air yang tersumbat",
+        "D": "membantu dapur umum atau menyalurkan donasi sesuai kemampuan"
+      },
+      "kunci": "D",
+      "pembahasan": "Empati dan aksi sosial meringankan penderitaan sesama warga negara.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-17",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Perbedaan utama antara tugas TNI dan Polri berdasarkan Pasal 30 UUD 1945 adalah ....",
+      "pilihan": {
+        "A": "TNI menjaga pertahanan dan kedaulatan negara, Polri menjaga kamtibmas dan penegakan hukum",
+        "B": "TNI hanya bertugas di kota besar, Polri hanya di perairan",
+        "C": "TNI mengurus pendidikan dasar, Polri mengurus rumah sakit",
+        "D": "keduanya memiliki tugas identik tanpa pembagian peran"
+      },
+      "kunci": "A",
+      "pembahasan": "Pasal 30 ayat (3) dan (4) membedakan secara jelas fungsi pertahanan (TNI) dan keamanan/ketertiban (Polri).",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-18",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Sikap memaksakan kehendak agar satu daerah memisahkan diri dari wilayah sah Indonesia disebut ....",
+      "pilihan": {
+        "A": "patriotisme",
+        "B": "separatisme",
+        "C": "pluralisme",
+        "D": "koperasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Separatisme bertentangan dengan keutuhan NKRI dan konstitusi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-19",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (sedang).",
+      "soal": "Hari Nusantara yang diperingati setiap tanggal 13 Desember dilatarbelakangi oleh peristiwa ....",
+      "pilihan": {
+        "A": "Sumpah Pemuda 1928",
+        "B": "Konferensi Asia Afrika 1955",
+        "C": "Deklarasi Djuanda 1957",
+        "D": "Proklamasi Kemerdekaan 1945"
+      },
+      "kunci": "C",
+      "pembahasan": "Deklarasi Djuanda dicetuskan pada 13 Desember 1957 oleh Perdana Menteri Djuanda Kartawidjaja.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-pg-20",
+      "indikator": "Menguasai konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI (mudah).",
+      "soal": "Wawasan Nusantara mengajarkan bahwa keberagaman pulau, suku, dan bahasa di Indonesia harus dipandang sebagai ....",
+      "pilihan": {
+        "A": "hambatan utama kemajuan ekonomi",
+        "B": "alasan untuk membentuk negara kecil-kecil",
+        "C": "tanda lemahnya persatuan masyarakat",
+        "D": "kekayaan dan satu kesatuan yang saling melengkapi"
+      },
+      "kunci": "D",
+      "pembahasan": "Wawasan Nusantara memandang seluruh aspek kehidupan bangsa sebagai satu kesatuan utuh.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-bab-5-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali pengertian bela negara menurut pemahamanmu berdasarkan Pancasila dan UUD 1945!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Bela negara adalah tekad, sikap, dan perilaku warga negara yang dijiwai kecintaan kepada NKRI berdasarkan Pancasila dan UUD NRI Tahun 1945 dalam menjamin kelangsungan hidup bangsa dan negara.",
+      "pedoman": "Memuat tekad/sikap/perilaku (4), cinta NKRI & dasar hukum (3), tujuan (3)."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan 5 nilai dasar bela negara secara lengkap!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "1) Cinta tanah air, 2) Sadar berbangsa dan bernegara, 3) Setia pada Pancasila sebagai ideologi negara, 4) Rela berkorban untuk bangsa dan negara, 5) Kemampuan awal bela negara.",
+      "pedoman": "Setiap nilai bernilai 2 poin."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali isi pokok Pasal 1 ayat (1) dan Pasal 37 ayat (5) UUD NRI Tahun 1945!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Pasal 1 ayat (1): Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik. Pasal 37 ayat (5): Khusus mengenai bentuk NKRI tidak dapat dilakukan perubahan.",
+      "pedoman": "Masing-masing pasal bernilai 5 poin."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": true,
+      "soal": "Jelaskan makna Deklarasi Djuanda tanggal 13 Desember 1957 bagi keutuhan wilayah Indonesia!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Deklarasi Djuanda menegaskan bahwa segala perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau Indonesia merupakan bagian sah wilayah NKRI sehingga laut menjadi penghubung, bukan pemisah.",
+      "pedoman": "Konsep laut sebagai penghubung (6), keutuhan wilayah kepulauan (4)."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali susunan kekuatan dalam sistem Sishankamrata menurut Pasal 30 ayat (2) UUD 1945!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "TNI dan Polri berperan sebagai kekuatan utama, sedangkan seluruh rakyat Indonesia berperan sebagai kekuatan pendukung.",
+      "pedoman": "Kekuatan utama tepat (5), kekuatan pendukung tepat (5)."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutkan pengertian Wawasan Nusantara secara ringkas dan jelas!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Wawasan Nusantara adalah cara pandang dan sikap bangsa Indonesia mengenai diri dan lingkungannya yang beragam sebagai satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan.",
+      "pedoman": "Cara pandang (4), satu kesatuan utuh (6)."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": false,
+      "soal": "Bedakan ancaman militer dan ancaman nonmiliter, lalu berikan masing-masing 2 contoh!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Ancaman militer menggunakan kekuatan bersenjata (contoh: agresi, pelanggaran wilayah bersenjata). Ancaman nonmiliter tidak bersenjata namun membahayakan ketahanan bangsa (contoh: serangan siber, narkoba, hoaks SARA, pencurian ikan).",
+      "pedoman": "Perbedaan (4), 2 contoh militer (3), 2 contoh nonmiliter (3)."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": false,
+      "soal": "Berikan 4 contoh tindakan bela negara yang dapat dilakukan pelajar kelas IX di sekolah dan rumah!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Contoh: belajar sungguh-sungguh, tertib saat upacara bendera, menaati aturan sekolah/lalu lintas, aktif di Pramuka/PMR, menjaga kebersihan lingkungan, serta membantu orang tua.",
+      "pedoman": "Setiap contoh relevan bernilai 2,5 poin."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": false,
+      "soal": "Mengapa berita bohong (hoaks) bernuansa SARA sangat berbahaya bagi persatuan NKRI?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Karena hoaks SARA memicu prasangka, kebencian, pertikaian antarkelompok, dan merusak rasa saling percaya sehingga mengancam disintegrasi bangsa.",
+      "pedoman": "Alasan logis dan mengaitkan ke persatuan bangsa (10)."
+    },
+    {
+      "id": "pancasila-bab-5-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Komitmen Menjaga Keutuhan dan Kedaulatan NKRI.",
+      "tipeTulisKembali": false,
+      "soal": "Bagaimana sikapmu jika ada teman sekolah yang berasal dari luar Pulau Jawa kesulitan beradaptasi dengan bahasa daerah setempat?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Berkomunikasi menggunakan bahasa Indonesia yang ramah, mengajaknya belajar dan bermain bersama, membantunya mengenal lingkungan sekolah, serta mengenalkan kosakata daerah secara santun.",
+      "pedoman": "Sikap inklusif dan konkret (10)."
+    }
+  ]
+}

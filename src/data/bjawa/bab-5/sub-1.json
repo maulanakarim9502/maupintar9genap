@@ -1,0 +1,610 @@
+{
+  "key": "bjawa/bab-5/sub-1",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa (Jawa Timur)",
+  "babNo": 5,
+  "babJudul": "Wulangan 5: Teks Drama Tradhisional/Modheren lan Aksara Jawa",
+  "subBabNo": 1,
+  "subBabJudul": "Sandiwara Basa Jawa lan Maca Aksara Jawa",
+  "persiapanAsesmenAkhir": false,
+  "verifikasi": false,
+  "modulPorong": "belum tersedia",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase D: Peserta didik mampu menelaah unsur intrinsik teks drama tradhisional/modheren Jawa (ludruk, kethoprak, sandiwara) serta membaca dan menulis aksara Jawa menggunakan sandhangan lan pasangan."
+  ],
+  "atp": [
+    "Mengidentifikasi ciri drama tradhisional Jawa Timur (ludruk) dan unsur intrinsik teks sandiwara.",
+    "Menjelaskan bagian struktur naskah drama (prolog, dialog, epilog, kramagung/wawancang).",
+    "Mengenali 20 aksara legena (dentawyanjana), sandhangan swara/panyigeg, dan fungsi pasangan aksara Jawa."
+  ],
+  "petaBab": [
+    {
+      "subBab": "5.1 Sandiwara Basa Jawa lan Maca Aksara Jawa",
+      "cp": "CP Mulok Bahasa Jawa Jatim Fase D: Peserta didik mampu menelaah unsur intrinsik teks drama tradhisional/modheren Jawa (ludruk, kethoprak, sandiwara) serta membaca dan menulis aksara Jawa menggunakan sandhangan lan pasangan.",
+      "tujuan": "Mengidentifikasi ciri drama tradhisional Jawa Timur (ludruk) dan unsur intrinsik teks sandiwara."
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Sandiwara (Drama)",
+      "arti": "Karya sastra awujud pacelathon (dialog) lan tumindak kang dipentasake ing panggung.",
+      "contohKalimat": "Kelas IX mentasake sandiwara basa Jawa babagan kejujuran."
+    },
+    {
+      "istilah": "Ludruk",
+      "arti": "Kesenian drama tradhisional khas Jawa Timur (Surabaya, Sidoarjo, Mojokerto) kang nggambarake urip wong cilik.",
+      "contohKalimat": "Ludruk biyasane dibukani tari Remo lan kidungan jula-juli."
+    },
+    {
+      "istilah": "Wawancang",
+      "arti": "Ukara pacelathon kang kudu diucapake dening paraga (tokoh) drama.",
+      "contohKalimat": "Paraga ngapalake wawancang kanthi ekspresi kang pas."
+    },
+    {
+      "istilah": "Kramagung",
+      "arti": "Pituduh laku utawa ekspresi paraga ing naskah drama kang ditulis ing jero tandha kurung.",
+      "contohKalimat": "Tuladha kramagung: (mlaku alon karo mesem)."
+    },
+    {
+      "istilah": "Aksara Legena",
+      "arti": "20 aksara Jawa dhasar (ha na ca ra ka ... nga) kang durung oleh sandhangan, munine vokal \"a/o\".",
+      "contohKalimat": "Aksara carakan cacahe ana rong puluh."
+    },
+    {
+      "istilah": "Pasangan",
+      "arti": "Aksara khusus kanggo mateni vokal aksara Jawa ing sangarepe tanpa nggunakake pangkon ing tengah ukara.",
+      "contohKalimat": "Pasangan digunakake supaya aksara bisa disambung terus."
+    }
+  ],
+  "pemantik": [
+    "Apa kowe tau nonton pagelaran ludruk utawa tari Remo ing Sidoarjo utawa liwat video?",
+    "Geneya naskah drama mbutuhake pituduh laku (kramagung) kajaba dialog?",
+    "Apa fungsine sandhangan wulu, suku, taling, pepet, lan taling tarung ing aksara Jawa?"
+  ],
+  "pengertian": {
+    "definisi": "Sandiwara basa Jawa yaiku pementasan lakon adhedhasar naskah pacelathon lan unggah-ungguh basa kang ngemot piwulang budi pekerti. Dene aksara Jawa (hanacaraka/carakan) yaiku sistem tulisan tradhisional warisan leluhur kang dumadi saka 20 aksara legena, sandhangan, lan pasangan.",
+    "contoh": [
+      "Drama tradhisional Jatim: Ludruk (diawali tari Remo, dhagelan/lawak, lan lakon sosial) sarta Kethoprak (lakon sejarah/babad).",
+      "Sandiwara modheren sekolah: drama cekak babagan anti-perundungan nganggo basa Jawa ngoko lan krama.",
+      "Aksara Jawa: maca papan jeneng dalan, kantor dinas, lan sekolah ing Kabupaten Sidoarjo kang ditulis nganggo aksara Jawa."
+    ],
+    "penerapan": "Melu pentas drama ngasah empati, kerja tim, lan basa krama; maca aksara Jawa njaga kelestarian warisan literasi Nusantara.",
+    "kaitanKonsep": "Nglengkapi Wulangan 4 (Sesorah) lan Pendidikan Pancasila Bab 4 (Kearifan Lokal)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Unsur Intrinsik lan Struktur Teks Drama"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Tema: gagasan pokok crita; Amanat: piwulang becik kang bisa dijupuk.",
+        "Paraga (tokoh) lan Watak: protagonis (watak becik), antagonis (mungsuh/pamicu konflik), tritagonis (panengah).",
+        "Alur (plot): orientasi → komplikasi (konflik) → klimaks → resolusi.",
+        "Latar (setting): panggonan, wektu, lan swasana.",
+        "Bagian naskah: Prolog (pambuka), Dialog (wawancang + kramagung), lan Epilog (panutup)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. 20 Aksara Jawa Legena (Dentawyanjana)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "ꦲ (ha) ꦤ (na) ꦕ (ca) ꦫ (ra) ꦏ (ka) | ꦢ (da) ꦠ (ta) ꦱ (sa) ꦮ (wa) ꦭ (la) | ꦥ (pa) ꦝ (dha) ꦗ (ja) ꦪ (ya) ꦚ (nya) | ꦩ (ma) ꦒ (ga) ꦧ (ba) ꦛ (tha) ꦔ (nga)."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Sandhangan Swara lan Panyigeg Wanda"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Sandhangan Swara & Panyigeg kang Kerep Metu",
+      "kolom": [
+        "Jeneng Sandhangan",
+        "Wujud",
+        "Swara / Fungsi",
+        "Tuladha"
+      ],
+      "baris": [
+        [
+          "Wulu",
+          "ꦶ",
+          "Swara /i/",
+          "si, ki, ri"
+        ],
+        [
+          "Suku",
+          "ꦸ",
+          "Swara /u/",
+          "bu, ku, tu"
+        ],
+        [
+          "Pepet",
+          "ꦼ",
+          "Swara /e/ (sega)",
+          "se, ke, pe"
+        ],
+        [
+          "Taling",
+          "ꦺ",
+          "Swara /é/ (lele)",
+          "le, me, re"
+        ],
+        [
+          "Taling tarung",
+          "ꦺꦴ",
+          "Swara /o/ (soto)",
+          "so, to, ko"
+        ],
+        [
+          "Wignyan",
+          "ꦃ",
+          "Patèn -h",
+          "omah, sekolah"
+        ],
+        [
+          "Layar",
+          "ꦂ",
+          "Patèn -r",
+          "pasar, layar"
+        ],
+        [
+          "Cecak",
+          "ꦁ",
+          "Patèn -ng",
+          "porong, bandeng"
+        ],
+        [
+          "Pangkon",
+          "꧀",
+          "Mateni aksara ing pungkasaning ukara",
+          "manuk, bapak"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Ludruk Khas Jawa Timur",
+      "isi": "Beda karo kethoprak kang kerep nyritakake kraton lan sejarah, ludruk khas Jawa Timur (kalebu Sidoarjo!) nyritakake panguripan rakyat padinan, nganggo basa Jawa Arekan/Timuran, lan dibukani tari Remo sarta kidungan jula-juli."
+    }
+  ],
+  "hafalkan": [
+    "Urutan 20 aksara legena: ha na ca ra ka, da ta sa wa la, pa dha ja ya nya, ma ga ba tha nga.",
+    "5 sandhangan swara: wulu (i), suku (u), pepet (ê), taling (é/è), taling tarung (o).",
+    "3 sandhangan panyigeg wanda: wignyan (-h), layar (-r), cecak (-ng), lan pangkon (patèn pungkasan).",
+    "Pasangan aksara Jawa digunakake kanggo mateni aksara ing TENGAH tembung/ukara (dudu pangkon).",
+    "Ludruk iku drama tradhisional khas Jawa Timur kang dibukani tari Remo lan kidungan jula-juli.",
+    "Wawancang = ukara dialog kang diucapake; Kramagung = pituduh laku/ekspresi ing jero tandha kurung."
+  ],
+  "tahukahKamu": "Ing aksara Jawa, aksara \"ra\" ora oleh diwenehi pepet (rê), nanging diganti pa cerek (ꦉ); semono uga \"la\" + pepet (lê) diganti nga lelet (ꦊ)!",
+  "rangkuman": [
+    "Teks sandiwara dumadi saka prolog, dialog (wawancang lan kramagung), sarta epilog kanthi unsur intrinsik kang jangkep.",
+    "Ludruk minangka kesenian drama tradhisional kebanggaan Jawa Timur kang nyritakake urip wong cilik.",
+    "Aksara Jawa nduweni 20 aksara legena, sandhangan swara, sandhangan panyigeg wanda, lan pasangan.",
+    "Pangkon mung dienggo mateni aksara ing pungkasaning ukara, dene ing tengah ukara nggunakake pasangan."
+  ],
+  "gambar": [
+    {
+      "id": "bjawa-bab-5-sub-1-fig1",
+      "file": "svg-inline:peta-konsep",
+      "caption": "Skema ringkasan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "alt": "Ilustrasi dan skema konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "prompt": "Clean semi-realistic educational textbook illustration for Muatan Lokal Bahasa Jawa (Jawa Timur) grade 9 topic Sandiwara Basa Jawa lan Maca Aksara Jawa, no text.",
+      "model": "SVG Skema Konsep Terverifikasi",
+      "dibuatAI": false,
+      "statusCek": "svg-matematika"
+    }
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pedoman Muatan Lokal Bahasa Jawa SMP/MTs Provinsi Jawa Timur (Kirtya Basa Kelas IX)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2023,
+      "halaman": "Bab 5 (nomor halaman edisi cetak perlu dicocokkan guru)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Fase D — Muatan Lokal Bahasa Jawa (Jawa Timur)",
+      "tanggalAkses": "2026-12-07"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping siswa Kecamatan Porong",
+      "penerbit": "Belum tersedia",
+      "tahun": "-",
+      "halaman": "belum tersedia"
+    }
+  ],
+  "naskahSuaraPengantar": "Sugeng sinau sobat MauPintar! Ing Wulangan 5 Basa Jawa kita nyinau sandiwara basa Jawa lan aksara Jawa. Kita bakal ngenal bedane ludruk khas Jawa Timur, unsur drama, sarta sandhangan lan pasangan aksara Jawa. Ayo sinau kanthi seneng supaya warisan budaya Jawa tetep lestari!",
+  "pilgan": [
+    {
+      "id": "bjawa-bab-5-sub-1-pg-01",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Kesenian drama tradhisional khas Jawa Timur kang biyasane dibukani tari Remo lan kidungan jula-juli yaiku ....",
+      "pilihan": {
+        "A": "ludruk",
+        "B": "lenong",
+        "C": "randai",
+        "D": "mamanda"
+      },
+      "kunci": "A",
+      "pembahasan": "Ludruk minangka teater rakyat khas Jawa Timur (Surabaya, Sidoarjo, Jombang, lsp.).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-02",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Pituduh laku utawa ekspresi paraga sajrone naskah drama kang ditulis ing jero tandha kurung diarani ....",
+      "pilihan": {
+        "A": "wawancang",
+        "B": "kramagung",
+        "C": "epilog",
+        "D": "tema"
+      },
+      "kunci": "B",
+      "pembahasan": "Kramagung nuduhake tumindak utawa polatan paraga, ora melu diwaca banter.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-03",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Ukara pacelathon kang kudu diucapake dening paraga drama ing panggung disebut ....",
+      "pilihan": {
+        "A": "prolog",
+        "B": "setting",
+        "C": "wawancang",
+        "D": "amanat"
+      },
+      "kunci": "C",
+      "pembahasan": "Wawancang yaiku teks dialog kang diucapake dening aktor.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-04",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Paraga ing sandiwara kang nduweni watak becik lan asring dadi punjering crita diarani ....",
+      "pilihan": {
+        "A": "antagonis",
+        "B": "figuran",
+        "C": "narator",
+        "D": "protagonis"
+      },
+      "kunci": "D",
+      "pembahasan": "Protagonis mujudake tokoh utama kanthi watak positif; antagonis dadi pamicu konflik.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-05",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Cacahe aksara Jawa legena (carakan/dentawyanjana) ana ....",
+      "pilihan": {
+        "A": "20 aksara",
+        "B": "18 aksara",
+        "C": "24 aksara",
+        "D": "26 aksara"
+      },
+      "kunci": "A",
+      "pembahasan": "Ha na ca ra ka nganti ma ga ba tha nga cacahe tepat 20 aksara.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-06",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Sandhangan swara kanggo ngowahi swara aksara Jawa dadi vokal /i/ diarani ....",
+      "pilihan": {
+        "A": "suku",
+        "B": "wulu",
+        "C": "pepet",
+        "D": "taling"
+      },
+      "kunci": "B",
+      "pembahasan": "Wulu (ꦶ) manggon ing dhuwur aksara lan menehi swara /i/.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-07",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Sandhangan kanggo menehi swara patèn /-ng/ (upamane ing tembung \"Porong\" lan \"bandeng\") yaiku ....",
+      "pilihan": {
+        "A": "layar",
+        "B": "wignyan",
+        "C": "cecak",
+        "D": "pangkon"
+      },
+      "kunci": "C",
+      "pembahasan": "Cecak (ꦁ) minangka sandhangan panyigeg wanda kanggo bunyi -ng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-08",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Sandhangan \"layar\" (ꦂ) ing aksara Jawa menehi swara patèn ....",
+      "pilihan": {
+        "A": "-h",
+        "B": "-ng",
+        "C": "-k",
+        "D": "-r"
+      },
+      "kunci": "D",
+      "pembahasan": "Layar dienggo patèn -r, upamane ing tembung \"pasar\" utawa \"segar\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-09",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (sedang).",
+      "soal": "Fungsi utama PASANGAN ing panulisan aksara Jawa yaiku ....",
+      "pilihan": {
+        "A": "mateni vokal aksara ing sangarepe ana ing tengah tembung/ukara",
+        "B": "ngganti tandha titik pungkasan",
+        "C": "nulis angka taun masehi",
+        "D": "menehi swara /o/ ing dhuwur aksara"
+      },
+      "kunci": "A",
+      "pembahasan": "Ing tengah ukara ora kena nganggo pangkon, mula kudu nganggo pasangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-10",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Perangan panutup sajrone naskah drama kang isine dudutan utawa piwulang crita diarani ....",
+      "pilihan": {
+        "A": "prolog",
+        "B": "epilog",
+        "C": "klimaks",
+        "D": "orientasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Prolog ing awal, epilog ing pungkasan drama.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-11",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Sandhangan swara kanggo nulis tembung \"soto\" (vokal /o/) yaiku ....",
+      "pilihan": {
+        "A": "wulu",
+        "B": "pepet",
+        "C": "taling tarung",
+        "D": "suku"
+      },
+      "kunci": "C",
+      "pembahasan": "Taling tarung (ꦺꦴ) ngapit aksara kanggo ngasilake swara /o/.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-12",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Sandhangan \"wignyan\" (ꦃ) digunakake kanggo mateni swara ....",
+      "pilihan": {
+        "A": "-r",
+        "B": "-ng",
+        "C": "-m",
+        "D": "-h"
+      },
+      "kunci": "D",
+      "pembahasan": "Wignyan menehi bunyi patèn -h, tuladhane \"omah\", \"sawah\", \"sekolah\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-13",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Puncak reruwet (masalah paling tegang) ing alur crita sandiwara diarani ....",
+      "pilihan": {
+        "A": "klimaks",
+        "B": "orientasi",
+        "C": "resolusi",
+        "D": "prolog"
+      },
+      "kunci": "A",
+      "pembahasan": "Klimaks yaiku puncak konflik sadurunge tumuju pangudhare masalah (resolusi).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-14",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Tulisan aksara Jawa \"ꦧꦸꦏꦸ\" diwaca ....",
+      "pilihan": {
+        "A": "bapak",
+        "B": "buku",
+        "C": "batu",
+        "D": "baku"
+      },
+      "kunci": "B",
+      "pembahasan": "ꦧ (ba) + ꦸ (suku) = bu; ꦏ (ka) + ꦸ (suku) = ku → buku.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-15",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (sedang).",
+      "soal": "Tulisan aksara Jawa \"ꦱꦺꦒ\" beda karo \"ꦱꦼꦒ\". Tembung \"sega\" (nasi) kang bener nggunakake sandhangan ....",
+      "pilihan": {
+        "A": "wulu",
+        "B": "taling tarung",
+        "C": "pepet (ꦱꦼꦒ)",
+        "D": "suku"
+      },
+      "kunci": "C",
+      "pembahasan": "Swara /ê/ ing tembung \"sega\" nganggo pepet (ꦼ).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-16",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (sedang).",
+      "soal": "Bedane utama ludruk karo kethoprak dumunung ana ing ....",
+      "pilihan": {
+        "A": "ludruk ora nganggo dialog",
+        "B": "kethoprak asale saka luar negeri",
+        "C": "ludruk mung dipentasake esuk",
+        "D": "ludruk nyritakake urip wong cilik khas Jawa Timur, dene kethoprak kerep njupuk crita sejarah/kraton"
+      },
+      "kunci": "D",
+      "pembahasan": "Tema sosial padinan lan basa Jawa Timuran dadi ciri khas ludruk.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-17",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (sulit).",
+      "soal": "Aksara khusus pengganti \"ra\" + pepet (rê) ing aksara Jawa diarani ....",
+      "pilihan": {
+        "A": "pa cerek (ꦉ)",
+        "B": "nga lelet (ꦊ)",
+        "C": "aksara murda",
+        "D": "aksara swara"
+      },
+      "kunci": "A",
+      "pembahasan": "Ing paugeran aksara Jawa, rê ditulis nganggo pa cerek (ꦉ).",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-18",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (sedang).",
+      "soal": "Wacan Latin kang trep kanggo tembung aksara Jawa mawa sandhangan layar \"ꦥꦱꦂ\" yaiku ....",
+      "pilihan": {
+        "A": "papan",
+        "B": "pasar",
+        "C": "pajar",
+        "D": "pakar"
+      },
+      "kunci": "B",
+      "pembahasan": "ꦥ (pa) + ꦱ (sa) + ꦂ (layar/-r) = pasar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-19",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Paraga ing drama kang tugase dadi panengah lan ngrukunake antarane protagonis lan antagonis yaiku ....",
+      "pilihan": {
+        "A": "antagonis",
+        "B": "sutradara",
+        "C": "tritagonis",
+        "D": "penata lampu"
+      },
+      "kunci": "C",
+      "pembahasan": "Tritagonis nduweni watak wicaksana minangka penengah konflik.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-pg-20",
+      "indikator": "Menguasai konsep Sandiwara Basa Jawa lan Maca Aksara Jawa (mudah).",
+      "soal": "Ing ngisor iki kang kalebu sandhangan SWARA kabeh yaiku ....",
+      "pilihan": {
+        "A": "layar, cecak, wignyan",
+        "B": "pangkon, pada lingsa, pada lungsi",
+        "C": "cakra, keret, pengkal",
+        "D": "wulu, suku, pepet, taling, taling tarung"
+      },
+      "kunci": "D",
+      "pembahasan": "Kalima sandhangan kasebut ngowahi vokal dhasar aksara Jawa.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-bab-5-sub-1-ur-01",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": true,
+      "soal": "Tuliskan kembali urutan 20 aksara Jawa legena (latin) kanthi bener lan jangkep!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "ha, na, ca, ra, ka; da, ta, sa, wa, la; pa, dha, ja, ya, nya; ma, ga, ba, tha, nga.",
+      "pedoman": "Patang larik jangkep lan urut (10)."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-02",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutna 5 sandhangan swara aksara Jawa lengkap karo swara vokale!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Wulu (i), suku (u), pepet (ê), taling (é/è), lan taling tarung (o).",
+      "pedoman": "Saben sandhangan bener 2 poin."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-03",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutna 3 sandhangan panyigeg wanda lan fungsine, sarta fungsine pangkon!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Wignyan (patèn -h), layar (patèn -r), cecak (patèn -ng). Pangkon kanggo mateni aksara ing pungkasaning ukara.",
+      "pedoman": "Saben butir bener 2,5 poin."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-04",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": true,
+      "soal": "Jlentrehna bedane wawancang lan kramagung ing teks drama!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Wawancang yaiku dialog kang diucapake paraga. Kramagung yaiku pituduh laku/ekspresi paraga ing jero tandha kurung lan ora diucapake.",
+      "pedoman": "Kalorone trep (10)."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-05",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutna 5 unsur intrinsik teks sandiwara/drama!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Tema, paraga lan watake (penokohan), alur (plot), latar (setting), lan amanat (piwulang).",
+      "pedoman": "Saben unsur bener 2 poin."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-06",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": true,
+      "soal": "Sebutna 3 ciri khas kesenian ludruk Jawa Timur!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Dibukani tari Remo, ana kidungan jula-juli/dhagelan, nyritakake panguripan rakyat padinan (wong cilik), lan nganggo basa Jawa Timuran/Arekan.",
+      "pedoman": "Minimal 3 ciri tepat (10)."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-07",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": false,
+      "soal": "Wacanen tulisan aksara Jawa iki menyang aksara Latin: a) ꦧꦸꦏꦸ  b) ꦥꦱꦂ  c) ꦱꦼꦒ  d) ꦱꦺꦴꦠꦺꦴ",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "a) buku, b) pasar, c) sega, d) soto.",
+      "pedoman": "Saben tembung bener 2,5 poin."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-08",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": false,
+      "soal": "Geneya ing tengah ukara aksara Jawa ora kena nggunakake pangkon kanggo mateni aksara?",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Amarga pangkon mung kanggo mateni aksara ing pungkasaning ukara (utawa nyegah tumpuk telu); ing tengah ukara kudu nggunakake pasangan supaya ukara tetep sambung.",
+      "pedoman": "Alesan paugeran aksara Jawa bener (10)."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-09",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": false,
+      "soal": "Jlentrehna tegese paraga protagonis, antagonis, lan tritagonis ing sandiwara!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Protagonis: watak becik/tokoh utama. Antagonis: watak ala/pamicu konflik. Tritagonis: paraga panengah kang wicaksana.",
+      "pedoman": "Katelune bener (10)."
+    },
+    {
+      "id": "bjawa-bab-5-sub-1-ur-10",
+      "indikator": "Menjelaskan konsep Sandiwara Basa Jawa lan Maca Aksara Jawa.",
+      "tipeTulisKembali": false,
+      "soal": "Gawea pacelathon (dialog) cekak 4 baris antarane Siswa (nganggo krama alus) lan Ibu Guru (nganggo ngoko) lengkap nganggo kramagung!",
+      "skor": 10,
+      "jumlahGaris": 3,
+      "kunci": "Tuladha: Siswa: (nuthuk lawang alon) \"Nuwun sewu Bu, kula badhe ngempalaken tugas.\" Bu Guru: (mesem) \"Iya, lebokna wae ing meja kene, Nak.\" Siswa: (nyelehake buku kanthi sopan) \"Inggih Bu, matur nuwun.\" Bu Guru: \"Padha-padha, sregep sinau ya.\"",
+      "pedoman": "Ana unggah-ungguh basa trep (5), ana kramagung & 4 baris (5)."
+    }
+  ]
+}

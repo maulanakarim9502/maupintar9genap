@@ -14,7 +14,13 @@
       "warna": "#15803d",
       "ikon": "pai",
       "agamaDefault": "Islam",
-      "agamaSiap": ["Kristen", "Katolik", "Hindu", "Buddha", "Konghucu"],
+      "agamaSiap": [
+        "Kristen",
+        "Katolik",
+        "Hindu",
+        "Buddha",
+        "Konghucu"
+      ],
       "bukuUtama": {
         "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas IX",
         "penulis": "Iis Suryatini & Hasyim Asy'ari",
@@ -52,7 +58,7 @@
               "halamanBuku": "Bagian lanjutan Bab 6 (perlu cek nomor halaman cetak)",
               "cp": "Elemen Al-Qur'an dan Hadis Fase D: membaca Al-Qur'an sesuai kaidah tajwid.",
               "atp": "Membedakan jenis bacaan mad tabi'i dan mad far'i pada QS. al-Baqarah/2: 30 dan QS. al-Qasas/28: 77.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -74,7 +80,7 @@
               "halamanBuku": "Bagian awal Bab 7",
               "cp": "Elemen Akidah Fase D: mendalami enam rukun iman termasuk iman kepada qada dan qadar.",
               "atp": "Menjelaskan perbedaan takdir mubram dan mu'allaq serta hubungan ikhtiar, doa, dan tawakal.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -95,7 +101,7 @@
               "halamanBuku": "Bagian awal Bab 8",
               "cp": "Elemen Akhlak Fase D: meneladani akhlak mulia dalam kehidupan bermasyarakat.",
               "atp": "Mengidentifikasi seni yang selaras dengan nilai Islam dan budaya lokal Nusantara.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -117,7 +123,7 @@
               "halamanBuku": "Bagian awal Bab 9",
               "cp": "Elemen Fikih Fase D: memahami pengertian mazhab dan sikap menghargai perbedaan fikih.",
               "atp": "Mengenal biografi singkat Imam Hanafi, Maliki, Syafi'i, dan Hanbali serta sikap saling menghormati.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -138,7 +144,7 @@
               "halamanBuku": "Bagian awal Bab 10",
               "cp": "Elemen Sejarah Peradaban Islam Fase D: menghayati peradaban Islam masa modern/pertengahan.",
               "atp": "Mendeskripsikan warisan ilmu pengetahuan dan seni pada masa Syafawi dan Mughal.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -189,7 +195,7 @@
               "halamanBuku": "Bagian lanjutan Bab 4",
               "cp": "Elemen Bhinneka Tunggal Ika Fase D: menjaga kebinekaan dalam masyarakat global.",
               "atp": "Menganalisis tantangan pelestarian budaya di era digital dan strategi penyaringan budaya asing.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -211,7 +217,7 @@
               "halamanBuku": "Bagian awal Bab 5",
               "cp": "Elemen NKRI Fase D: berpartisipasi aktif menjaga keutuhan wilayah NKRI.",
               "atp": "Menjelaskan makna kedaulatan rakyat dan upaya bela negara sesuai peran pelajar SMP.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -272,7 +278,7 @@
               "halamanBuku": "Bagian awal Bab 5",
               "cp": "Elemen Menulis Fase D: menyampaikan laporan hasil pengamatan secara objektif dan sistematis.",
               "atp": "Menyusun laporan pengamatan lingkungan dengan bahasa baku dan data terverifikasi.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -294,7 +300,7 @@
               "halamanBuku": "Bagian awal Bab 6",
               "cp": "Elemen Berbicara & Menulis Fase D: menyampaikan gagasan argumentatif disertai bukti.",
               "atp": "Membedakan fakta dan opini serta menyusun paragraf argumentasi yang santun.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -345,7 +351,7 @@
               "halamanBuku": "Bagian lanjutan Bab 3",
               "cp": "Elemen Geometri Fase D: menerapkan rotasi dan dilatasi pada bidang Kartesius.",
               "atp": "Menentukan bayangan hasil rotasi 90°/180° dan dilatasi dengan faktor skala k.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -367,7 +373,7 @@
               "halamanBuku": "Bagian awal Bab 4",
               "cp": "Elemen Analisis Data dan Peluang Fase D: menjelaskan pengertian peluang dan frekuensi relatif.",
               "atp": "Menghitung peluang kejadian tunggal serta membedakan populasi dan sampel representatif.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -418,7 +424,7 @@
               "halamanBuku": "Bagian lanjutan Bab 5",
               "cp": "Elemen Pemahaman IPA Fase D: menentukan sifat asam-basa larutan dengan indikator.",
               "atp": "Membedakan larutan asam dan basa serta menganalisis pengaruh suhu, luas permukaan, dan konsentrasi terhadap laju reaksi.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -440,7 +446,7 @@
               "halamanBuku": "Bagian awal Bab 6",
               "cp": "Elemen Pemahaman IPA Fase D: mengidentifikasi pewarisan sifat dan penerapan bioteknologi.",
               "atp": "Menjelaskan persilangan monohibrid dan contoh bioteknologi konvensional (tempe, tapai, kecap, petis fermentasi).",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -461,7 +467,7 @@
               "halamanBuku": "Bagian awal Bab 7",
               "cp": "Elemen Pemahaman IPA Fase D: menganalisis isu lingkungan dan solusi berkelanjutan.",
               "atp": "Merancang solusi sederhana pengurangan jejak karbon dan sampah plastik di lingkungan sekolah.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -523,7 +529,7 @@
               "halamanBuku": "Bagian awal Tema 4",
               "cp": "Elemen Pemahaman Konsep IPS Fase D: menganalisis peran Indonesia dalam kerja sama internasional.",
               "atp": "Membedakan bentuk kerja sama internasional serta peran Indonesia di ASEAN dan PBB.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -563,7 +569,7 @@
               "halamanBuku": "Unit 1 Chapter 4",
               "cp": "Fase D Bahasa Inggris: menggunakan teks deskripsi & prosedur sederhana tentang barang daur ulang.",
               "atp": "Mendeskripsikan benda hasil upcycling menggunakan passive voice sederhana dan urutan kata sifat.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -584,7 +590,7 @@
               "halamanBuku": "Unit 1 Chapter 5",
               "cp": "Fase D Bahasa Inggris: memahami dan menyusun teks prosedur tentang keamanan digital.",
               "atp": "Menggunakan kalimat imperatif dalam tips berinternet aman berbahasa Inggris.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -623,7 +629,7 @@
               "halamanBuku": "Bagian awal Bab 6",
               "cp": "Elemen Pemanfaatan Gerak Fase D: merancang latihan kebugaran jasmani terukur.",
               "atp": "Menjelaskan daya tahan jantung-paru, kekuatan otot, kelenturan, dan cara mengukurnya.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -644,7 +650,7 @@
               "halamanBuku": "Bagian awal Bab 7",
               "cp": "Elemen Pemanfaatan Gerak Fase D: menerapkan perilaku hidup sehat dan pertolongan pertama.",
               "atp": "Mengidentifikasi prinsip P3K dasar dan peran aktivitas fisik bagi kesehatan remaja.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -684,7 +690,7 @@
               "halamanBuku": "Bagian awal Bab 6",
               "cp": "Elemen Algoritma dan Pemrograman Fase D: menulis program visual/prosedural modular yang aman.",
               "atp": "Menyusun pseudokode sederhana menggunakan fungsi, percabangan, dan perulangan.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -705,7 +711,7 @@
               "halamanBuku": "Bagian awal Bab 8",
               "cp": "Elemen Dampak Sosial Informatika Fase D: memahami keamanan data dan privasi di internet.",
               "atp": "Mengidentifikasi ancaman phishing, menjaga kata sandi kuat, dan mencegah hoaks.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -744,7 +750,7 @@
               "halamanBuku": "Unit 4",
               "cp": "Fase D Seni Rupa: merefleksikan dan mempresentasikan karya seni rupa secara kreatif.",
               "atp": "Merencanakan pameran sederhana karya kelas dan menyusun ulasan apresiasi karya.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -784,7 +790,7 @@
               "halamanBuku": "Unit 3",
               "cp": "Fase D Prakarya Pengolahan: merancang dan membuat produk olahan pangan higienis.",
               "atp": "Mengidentifikasi teknik pengawetan, pengemasan, dan perhitungan biaya sederhana produk lokal.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -824,7 +830,7 @@
               "halamanBuku": "Bagian awal Wulangan 4",
               "cp": "CP Mulok Bahasa Jawa Jatim Fase D: memahami struktur teks sesorah dan menggunakan unggah-ungguh basa secara santun.",
               "atp": "Mengidentifikasi salam pambuka, purwaka, surasa, pangarep-arep, dan wasana basa dalam sesorah.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
@@ -845,7 +851,7 @@
               "halamanBuku": "Bagian awal Wulangan 5",
               "cp": "CP Mulok Bahasa Jawa Jatim Fase D: mengapresiasi teks drama serta membaca/menulis aksara Jawa.",
               "atp": "Menelaah unsur intrinsik drama dan menerapkan pasangan/sandhangan aksara Jawa.",
-              "tersedia": false,
+              "tersedia": true,
               "verifikasi": false,
               "modulPorong": "belum tersedia"
             }
